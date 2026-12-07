@@ -79,15 +79,21 @@ internal sealed class MonitoringService : IDisposable
             foreach (IHardware hardware in computer.Hardware)
                 Walk(hardware, snapshot);
 
-            (float? reading, string source) = (null, string.Empty);
-            if (snapshot.CpuName.Contains("AMD", StringComparison.OrdinalIgnoreCase))
+            CpuTemperature.Reading cpu = CpuTemperature.Select(
+                snapshot.CpuTemperatureCandidates, snapshot.Temperatures);
+            float? reading = cpu.Value;
+            string source = cpu.Source;
+
+            // Prefer the AMD SMU die temperature only when LibreHardwareMonitor
+            // has no die-level reading, so ryzenadj.exe is spawned as rarely as
+            // possible (it conflicts with anti-cheat software).
+            if (snapshot.CpuName.Contains("AMD", StringComparison.OrdinalIgnoreCase) &&
+                cpu.Confidence != TemperatureConfidence.High)
             {
                 float? smu = ReadRyzenAdjTemperature();
                 if (smu is > 0 and < 120)
                     (reading, source) = (smu, "AMD SMU (RyzenAdj)");
             }
-            if (reading is null)
-                (reading, source) = SelectCpuTemperature(snapshot);
             if (reading is null)
                 (reading, source) = (ReadWmiCpuTemperature(), "ACPI firmware (low confidence)");
             // Some systems only expose a stale-looking ACPI thermal zone. It is
@@ -204,56 +210,6 @@ internal sealed class MonitoringService : IDisposable
             if (sensor.SensorType == SensorType.Fan)
                 snapshot.FanRpm = Max(snapshot.FanRpm, value);
         }
-    }
-
-    private static (float? Value, string Source) SelectCpuTemperature(SensorSnapshot snapshot)
-    {
-        var valid = snapshot.CpuTemperatureCandidates
-            .Where(c => c.Value > 0 && c.Value < 120)
-            .ToList();
-        if (valid.Count == 0)
-            return (null, string.Empty);
-
-        static int Score(string name)
-        {
-            string n = name.ToLowerInvariant();
-            if (n.Contains("package") || n.Contains("tctl") || n.Contains("tdie") || n.Contains("socket"))
-                return 5;
-            if (n.Contains("ccd") || n.Contains("core"))
-                return 4;
-            if (n.Contains("cpu"))
-                return 3;
-            if (n.Contains("ambient") || n.Contains("system") || n.Contains("board"))
-                return -3;
-            return 1;
-        }
-
-        var best = valid.OrderByDescending(c => Score(c.Name))
-                        .ThenByDescending(c => c.Value)
-                        .First();
-
-        // Cross-check against other device sensors: a CPU reading far below
-        // every GPU/SSD sensor is almost certainly an ambient/ACPI value.
-        var others = snapshot.Temperatures
-            .Where(t => !t.Name.Contains("CPU", StringComparison.OrdinalIgnoreCase))
-            .Select(t => t.Value)
-            .OrderBy(v => v)
-            .ToList();
-        if (others.Count > 0)
-        {
-            float otherMedian = others[others.Count / 2];
-            if (best.Value < otherMedian - 12)
-            {
-                var alternative = valid.Where(c => Score(c.Name) > 0)
-                                       .OrderByDescending(c => c.Value)
-                                       .FirstOrDefault();
-                if (alternative.Name is not null && alternative.Value > otherMedian - 12)
-                    best = alternative;
-                else
-                    return (null, string.Empty);
-            }
-        }
-        return (best.Value, best.Name);
     }
 
     private float? Smooth(float? value)

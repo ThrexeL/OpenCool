@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\src\OpenCool\Settings.cs" Link="Settings.cs" />
+    <Compile Include="..\..\src\OpenCool\PowerScheme.cs" Link="PowerScheme.cs" />
+    <Compile Include="..\..\src\OpenCool\CoolingController.cs" Link="CoolingController.cs" />
+    <Compile Include="..\..\src\OpenCool\MonitoringService.cs" Link="MonitoringService.cs" />
+    <Compile Include="..\..\src\OpenCool\CpuTemperature.cs" Link="CpuTemperature.cs" />
+    <Compile Include="..\..\src\OpenCool\AntiCheatGuard.cs" Link="AntiCheatGuard.cs" />
+    <Compile Include="..\..\src\OpenCool\SensorSelection.cs" Link="SensorSelection.cs" />
+    <Compile Include="..\..\src\OpenCool\Theme.cs" Link="Theme.cs" />
+    <Compile Include="..\..\src\OpenCool\GraphControl.cs" Link="GraphControl.cs" />
+    <Compile Include="..\..\src\OpenCool\BufferedPanel.cs" Link="BufferedPanel.cs" />
+    <Compile Include="..\..\src\OpenCool\GlassPanel.cs" Link="GlassPanel.cs" />
+    <Compile Include="..\..\src\OpenCool\Glyph.cs" Link="Glyph.cs" />
+    <Compile Include="..\..\src\OpenCool\NavButton.cs" Link="NavButton.cs" />
+    <Compile Include="..\..\src\OpenCool\StartupHelper.cs" Link="StartupHelper.cs" />
+    <Compile Include="..\..\src\OpenCool\ToggleSwitch.cs" Link="ToggleSwitch.cs" />
+    <Compile Include="..\..\src\OpenCool\PopupForm.cs" Link="PopupForm.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="LibreHardwareMonitorLib" Version="0.9.6" />
+    <None Include="..\..\src\OpenCool\RyzenAdj\**\*" Link="RyzenAdj\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

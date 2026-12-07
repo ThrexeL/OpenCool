@@ -3,13 +3,14 @@
     <OutputType>WinExe</OutputType>
     <TargetFramework>net10.0-windows</TargetFramework>
     <UseWindowsForms>true</UseWindowsForms>
-    <Nullable>enable</Nullable>
-    <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>OpenCoolSetup</AssemblyName>
     <RootNamespace>OpenCoolInstaller</RootNamespace>
-    <Version>0.9.2</Version>
     <ApplicationIcon />
   </PropertyGroup>
+  <ItemGroup>
+    <!-- Shared cleanup logic: one implementation for app and setup. -->
+    <Compile Include="..\OpenCool\Uninstaller.cs" Link="Uninstaller.cs" />
+  </ItemGroup>
   <ItemGroup>
     <!-- Run the publish command in README first to refresh the embedded app. -->
     <EmbeddedResource Include="..\OpenCool\publish\OpenCool.exe" LogicalName="OpenCool.exe" />
