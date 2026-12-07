@@ -2,22 +2,35 @@ using System.Diagnostics;
 using System.Security.Principal;
 using System.Text;
 using System.Windows.Forms;
+using Microsoft.Win32;
 
 namespace OpenCool;
 
 /// <summary>
 /// "Start with Windows" is an elevated logon scheduled task rather than a Run
 /// registry value: a Run entry for an administrator app shows a UAC prompt at
-/// every logon, while a task with RunLevel Highest starts silently.
+/// every logon, while a task with RunLevel Highest starts silently. Legacy Run
+/// entries from older versions are migrated and removed.
 /// </summary>
 internal static class StartupHelper
 {
     internal const string TaskName = "OpenCool";
+    private const string RunKeyPath = @"Software\Microsoft\Windows\CurrentVersion\Run";
+    private const string RunValueName = "OpenCool";
 
     public static bool IsEnabled()
     {
-        var (exitCode, _) = Run("schtasks.exe", "/Query", "/TN", TaskName);
-        return exitCode == 0;
+        if (Run("schtasks.exe", "/Query", "/TN", TaskName).ExitCode == 0)
+            return true;
+        try
+        {
+            using RegistryKey? key = Registry.CurrentUser.OpenSubKey(RunKeyPath);
+            return key?.GetValue(RunValueName) is not null;
+        }
+        catch
+        {
+            return false;
+        }
     }
 
     public static void Set(bool enabled)
@@ -26,6 +39,7 @@ internal static class StartupHelper
         {
             // Deleting a task that does not exist is not an error worth showing.
             Run("schtasks.exe", "/Delete", "/TN", TaskName, "/F");
+            DeleteLegacyRunEntry();
             return;
         }
 
@@ -38,12 +52,24 @@ internal static class StartupHelper
             if (exitCode != 0)
                 throw new InvalidOperationException(
                     $"Could not create the startup task: {output.Trim()}");
+            DeleteLegacyRunEntry();
         }
         finally
         {
             try { File.Delete(file); }
             catch { /* best effort */ }
         }
+    }
+
+    /// <summary>Removes the Run entry that older OpenCool versions created.</summary>
+    private static void DeleteLegacyRunEntry()
+    {
+        try
+        {
+            using RegistryKey? key = Registry.CurrentUser.OpenSubKey(RunKeyPath, writable: true);
+            key?.DeleteValue(RunValueName, throwOnMissingValue: false);
+        }
+        catch { /* best effort */ }
     }
 
     private static string BuildTaskXml()
