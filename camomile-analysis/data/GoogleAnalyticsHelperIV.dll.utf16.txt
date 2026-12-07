@@ -1,0 +1,248 @@
+ 2016-2026 Outbyte Computing Pty Ltd
+%0:s_ver_%1:s
+%d.%d
+%dx%d
+%s%d
+(\d{10}_)
+.xdata
+00D6A7F9D43278553C4FF16E8800CED6D8
+013BAA2C5C24A6FC5648FC7085072396
+0239AE126E563A13BD3478998B1BA43E
+040904E4
+0415CD7681E230AC9520CF35B12C0897
+04218E3EA81AF4A2E398C8EFBBA27816
+07FE855B05884C6F201935BFFAA01B9D
+08D14F2ABD8CADBF13143B271CE7CCB1
+0A181D465EFED799F4C488481B747228
+0A1C93375017BCF94E5457A1370E46C2
+0B8EACF53669F141288E54CB9C06DFF7
+0C1FCA992FF447CA61AD5B16F5A9BF09
+0C9D29444A35D17A4189107B5F56415D
+0CE3393B656B06DD15D58A60C4C05DD7
+0D2E5D062ECF5CB6A763EEC5EA54415A
+0D5D8BB9E571C93C8907735D5D1CF1EA
+0E797A0FF7788EFAF36B81F8D09D6D54
+0E969A4B35F1D90CB6AB5A4CB5682C61
+0F52D729DDF774030AFEC8D1082949C5
+0F8B5DC18DB7BFA03BFA363757355BE4
+15-30
+194B7BC0449D1AE4D16D7DA1D5330D6F
+31-45
+46-60
+5.1.1.0
+61-85
+7-14
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789
+Application.GAIV.FunnelDate
+Application.GAIV.UniqueEvents
+AxComponentsRTL.bpl
+AxComponentsVCL.bpl
+B0ADA
+BHBsB
+B`ApA
+BeginUpdate
+Bjjj
+BlockCustomKey
+BlockKey
+CALIBRATE
+Camomile                  
+CampaignId
+Check data field failed
+Check success field failed
+Chrome
+ClearEverything
+CollapseTrial
+Comments
+CommonForms.Routine.dll
+CommonForms.Routine2.dll
+CommonForms.Site.dll
+CommonForms.dll
+CompanyName
+Content-Type: application/json
+Copyright 
+CreateToolhelp32Snapshot
+DFDB67FEF4AC08A64D70ADFEF69F3FF4
+DVCLAL
+DigiCert EV Code Signing CA (SHA2)
+DigiCert SHA2 Assured ID Code Signing CA
+DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1
+DoneLibrary
+EXCEPT
+Edge
+EndUpdate
+ExpandTrial
+FileDescription
+FileVersion
+FixTrial
+From URL
+General.TrackingIV.CID
+General.TrackingIV.Raw
+General.TrackingIV.SID
+GetAdvancedInfo
+GetAdvancedKeyInfo
+GetComputerID
+GetIsKeyInstalled
+GetIsOneTimeKey
+GetKey
+GetKeyInstallDate
+GetKeyIsOneTime
+GetKeyIsSubscription
+GetKeySubscriptionTillDays
+GetProtectionString
+GetServerLastResult
+GetTillDays
+GetTrialDays
+GetUsedDays
+GetUserData
+Google Analytics IV Library
+Google Chrome
+GoogleAnalyticsHelperIV.dll
+Heap32First
+Heap32ListFirst
+Heap32ListNext
+Heap32Next
+High Scores
+Incorrect PE file specified
+InitLibrary
+InstallKey
+Internal
+InternalName
+IsContentBlocked
+IsProductRegistered
+IsRegistered
+IsSubscriptionExpired
+IsTrialMode
+LegalCopyright
+LegalTrademarks
+LoadByIP
+LoadByRegistry
+LoadBySID
+MEIBIG
+MEICANTCONTINUE
+MEICLOSE
+MEICONTINUE
+MEIPLWAIT
+MEIPRINT
+MEIRESTART
+MEISAVE
+MEISEND
+MEISEND32
+MEISHOW
+MarkersAdd
+MarkersClear
+MarkersContains
+MarkersDelete
+Microsoft Edge
+Module32First
+Module32FirstW
+Module32Next
+Module32NextW
+Msctf.dll
+No type info!
+OriginalFilename
+Outbyte
+OutbyteTestRootCert
+PACKAGEINFO
+PLATFORMTARGETS
+POST
+Part of Outbyte Camomile
+Process32First
+Process32FirstW
+Process32Next
+Process32NextW
+ProductName
+ProductVersion
+Read headers failed
+SID: %0:s, Loaded: %1:s
+Sectigo Public Code Signing CA R36
+Sectigo RSA Code Signing CA
+Section wasn't previously injected
+ServerActivateKey
+ServerCheckKey
+ServerStartAutoCheck
+SetUserData
+StringFileInfo
+SwitchToTrial
+Symantec Class 3 SHA256 Code Signing CA
+TMADEXCEPT
+TMECONTACTFORM
+TMEDETAILSFORM
+TMESCRSHOTFORM
+Thread32First
+Thread32Next
+Toolhelp32ReadProcessMemory
+Translation
+Unable to decrypt
+Unable to initialize image
+Unable to initialize library
+UninstallKey
+VS_VERSION_INFO
+VarFileInfo
+VerifyKey
+VerifyPreviousVersionKey
+WM_PROTECTION_CHANGED_07A98DB5-47CC-4653-84EE-9AD1732005A9
+WinVerifyTrustEx
+Yandex
+Yandex Browser
+aHR0cHM6Ly93d3cuZ29vZ2xlLWFuYWx5dGljcy5jb20vZGVidWcvbXAvY29sbGVjdD9tZWFzdXJlbWVudF9pZD0lMDpzJmFwaV9zZWNyZXQ9JTE6cw==
+aHR0cHM6Ly93d3cuZ29vZ2xlLWFuYWx5dGljcy5jb20vbXAvY29sbGVjdD9tZWFzdXJlbWVudF9pZD0lMDpzJmFwaV9zZWNyZXQ9JTE6cw==
+activated
+app_id
+app_name
+app_version
+auid
+browser
+clientId
+client_id
+clkid
+content
+country_id
+data
+days_in_funnel
+downloadReferrer
+events
+expired_key
+fbclid
+first
+free
+gclid
+google-analytics-iv-library
+jjjjj
+jjjjjjj
+kernel32.dll
+keyword
+keyword_
+language_code
+marker
+marker_id
+more86
+msclkid
+name
+no_activated
+operating_system
+operating_system_version
+params
+product
+rtl250.bpl
+screen_name
+screen_resolution
+softwareVersions
+status
+success
+test
+test_marker_id
+trial
+unknown
+unsubscribed
+userAgent
+user_cohort
+user_properties
+utm_campaign
+utm_content
+utm_medium
+utm_source
+utm_term
+value
+vcl250.bpl
+vclimg250.bpl
+wintrust.dll

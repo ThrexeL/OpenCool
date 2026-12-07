@@ -1,0 +1,96 @@
+ !/.
+ 1997-2017 Embarcadero Technologies, Inc.
+ Description: BThe "Portable Network Graphics" image contains an invalid palette.
+#&$%
+(IHDR chunk is not the first);The png file could not be loaded because it does not exist.
+,Unsupported Application Extension block size
+040904E4
+1.564
+25.0
+25.0.27659.1188
+91188000
+BORLAND_SIG
+Cannot save empty GIF
+Circular decoder table entry
+Color not in color table
+Color table is empty
+Color table overflow
+CompanyName
+Converting
+Copying
+Copyright 
+DESCRIPTION
+Decoder bit buffer under-run
+Embarcadero Delphi image support library
+Embarcadero Imaging Package
+Embarcadero Technologies, Inc.
+FileDescription
+FileVersion
+GIF Image
+IDAT
+IEND
+IHDR
+IIt's not allowed to add a new chunk because the current image is invalid.7The png image could not be loaded from the resource ID.oSome operation could not be performed because the system is out of resources. Close some windows and try again.
+Image has no DIB
+Image is empty
+InternalName
+InternalRevision
+Invalid Bits Per Pixel value
+Invalid GIF data
+Invalid GIF signature7Invalid number of colors specified in Screen Descriptor6Invalid number of colors specified in Image Descriptor
+Invalid Image trailerAInternal error: Extension Instance does not match Extension Labelj
+Invalid bitmap list
+Invalid color index(Invalid color index - color map expanded
+Invalid extension introducer%Failed to allocate memory for GIF DIB Failed to create DIB from Bitmap
+Invalid image dimensions
+Invalid image size Failed to store GIF on clipboardAAnother TGIFImage class has already been registered with TPicture!Image exceeds Logical Screen size&No global or local color table defined
+Invalid pixel coordinates
+Invalid reduction method8Frame contains multiple Graphic Control Extension blocks!Missing, invalid or empty palette
+Invalid stream operation
+JPEG Image File
+JPEG error #%d
+LegalCopyright
+Loading
+Msctf.dll
+OptimizingjThis "Portable Network Graphics" image is not valid because it contains invalid pieces of data (crc error)yThe "Portable Network Graphics" image could not be loaded because one of its main piece of data (ihdr) might be corrupted
+OriginalFilename
+PACKAGEINFO
+PACKAGEOPTIONS
+PLATFORMTARGETS
+Package Library
+Portable Network Graphics
+Premature end of data
+ProductName
+ProductVersion
+Rendering
+Saving
+Setting bit transparency color is not allowed for png images containing alpha value for each pixel (COLOR_RGBALPHA and COLOR_GRAYSCALEALPHA)OThis operation is not valid because the current image contains no valid header.4The new size provided for image resizing is invalid.oThe "Portable Network Graphics" could not be created because invalid image type parameters have being provided.&Cannot change the size of a JPEG image
+StringFileInfo
+The file being read is not a valid "Portable Network Graphics" image because it contains an invalid header. This file may be corrupted, try obtaining it againnThis "Portable Network Graphics" image is not supported or it might be invalid.
+There is no such palette entry.dThis "Portable Network Graphics" could not be loaded because it uses a color table which is missing.dThis "Portable Network Graphics" image contains an unknown critical part which could not be decoded.pThis "Portable Network Graphics" image is encoded with an unknown compression scheme which could not be decoded.cThis "Portable Network Graphics" image uses an unknown interlace scheme which could not be decoded.-The chunks must be compatible to be assigned.jThis "Portable Network Graphics" image is invalid because the decoder found an unexpected end of the file.8This "Portable Network Graphics" image contains no data.]The program tried to add a existent critical chunk to the current image which is not allowed.
+This "Portable Network Graphics" image is not supported because either its width or height exceeds the maximum size of 65535 pixels.
+Translation
+UThis "Portable Network Graphics" image is invalid because it has missing image parts.[Could not decompress the image because it contains invalid compressed data.
+Unknown GIF block type'Object type not supported for operation
+Unknown extension type
+Unsupported PixelFormat
+Unsupported bitmap format
+VCLIMG250
+VCLIMG250.BPL
+VS_VERSION_INFO
+VarFileInfo
+buffer error (-5)
+cHRM
+data error (-3)
+file error (-1)
+incompatible version (-6)
+insufficient memory (-4)
+jiJ<=Qh6M57EKL^`bOc9d8IHFDeGg;PNfUVTS:R[ZY]_a\BCXWA@?4>
+jjjjj
+jjjjjjj
+jpeg
+need dictionary (2)
+stream end (1)
+stream error (-2)
+vclimg250.bpl
+yx|{zqvutsrponmlkw

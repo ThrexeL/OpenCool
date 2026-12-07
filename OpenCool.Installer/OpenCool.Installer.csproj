@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>OpenCoolSetup</AssemblyName>
+    <RootNamespace>OpenCoolInstaller</RootNamespace>
+    <Version>0.9.2</Version>
+    <ApplicationIcon />
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Run the publish command in README first to refresh the embedded app. -->
+    <EmbeddedResource Include="..\OpenCool\publish\OpenCool.exe" LogicalName="OpenCool.exe" />
+    <EmbeddedResource Include="..\OpenCool\RyzenAdj\ryzenadj.exe" LogicalName="ryzenadj.exe" />
+    <EmbeddedResource Include="..\OpenCool\RyzenAdj\libryzenadj.dll" LogicalName="libryzenadj.dll" />
+    <EmbeddedResource Include="..\OpenCool\RyzenAdj\inpoutx64.dll" LogicalName="inpoutx64.dll" />
+    <EmbeddedResource Include="..\OpenCool\RyzenAdj\WinRing0x64.dll" LogicalName="WinRing0x64.dll" />
+    <EmbeddedResource Include="..\OpenCool\RyzenAdj\WinRing0x64.sys" LogicalName="WinRing0x64.sys" />
+    <EmbeddedResource Include="..\OpenCool\licenses\RyzenAdj-LGPL-3.0.txt" LogicalName="RyzenAdj-LGPL-3.0.txt" />
+    <EmbeddedResource Include="..\OpenCool\licenses\LibreHardwareMonitor-MPL-2.0.txt" LogicalName="LibreHardwareMonitor-MPL-2.0.txt" />
+  </ItemGroup>
+</Project>

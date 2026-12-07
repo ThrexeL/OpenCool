@@ -1,0 +1,159 @@
+  > Core Clock Max
+  > Core Clock Min
+  > FanCount
+  > GPU
+  > Memory Clock Max
+  > Memory Clock Min
+  > PcieRx
+  > PcieTx
+  > PercentMax[
+  > PercentMin[
+  > Percent[
+  > Power
+  > RPM[
+  > TDP
+  > TjMax
+  > TjMax_GPU_MAX
+  > TjMax_SHUTDOWN
+  > TjMax_SLOWDOWN
+  >> 
+ 2016-2026 Outbyte Computing Pty Ltd
+ >> BEGIN:
+ >> END.
++Inf
+-Inf
+. Size: 
+.CreateFileMapping(). Error. Code:
+.MapViewOfFile(). Error. Code:
+0123456789
+040904E4
+1.4.0.54322
+==========================================
+ACTION_FAN.
+ACTION_INFO.
+ACTION_POWER.
+ACTION_SPEED.
+ACTION_TEMP.
+Actions : 
+Camomile  
+Cmd: 
+Comments
+CompanyName
+ControlLib.dll
+Copyright 
+DVCLAL
+DevId   : 
+Done. Code: 
+Fail
+File: 
+FileDescription
+FileVersion
+HWHelper64
+HWHelper64.exe
+IDLE. 
+IntelControlLib.dll
+InternalName
+LegalCopyright
+LegalTrademarks
+OriginalFilename
+Outbyte
+PACKAGEINFO
+PATH
+Part of Outbyte Camomile
+ProductName
+ProductVersion
+Result: 
+StringFileInfo
+Translation
+VS_VERSION_INFO
+VarFileInfo
+\NVIDIA Corporation\NVSMI
+_HWH64
+_HWH64_EVT_HH
+_HWH64_EVT_T
+_HWH64_MTX
+_HWH64_MTX_CL
+_HWH64_MTX_HH
+ctlCheckDriverVersion
+ctlClose
+ctlEngineGetActivity
+ctlEngineGetProperties
+ctlEnumEngineGroups
+ctlEnumFans
+ctlEnumFrequencyDomains
+ctlEnumMemoryModules
+ctlEnumPowerDomains
+ctlEnumTemperatureSensors
+ctlEnumerateDevices
+ctlEnumerateFirmwareComponents
+ctlEnumerateI2CPinPairs
+ctlFanGetConfig
+ctlFanGetProperties
+ctlFanGetState
+ctlFrequencyGetAvailableClocks
+ctlFrequencyGetProperties
+ctlFrequencyGetRange
+ctlFrequencyGetState
+ctlFrequencyGetThrottleTime
+ctlGetDeviceProperties
+ctlGetFirmwareComponentProperties
+ctlGetFirmwareProperties
+ctlGetZeDevice
+ctlInit
+ctlMemoryGetBandwidth
+ctlMemoryGetProperties
+ctlMemoryGetState
+ctlOverclockGetProperties
+ctlOverclockGpuFrequencyOffsetGet
+ctlOverclockGpuFrequencyOffsetGetV2
+ctlOverclockGpuLockGet
+ctlOverclockGpuMaxVoltageOffsetGetV2
+ctlOverclockGpuVoltageOffsetGet
+ctlOverclockPowerLimitGet
+ctlOverclockPowerLimitGetV2
+ctlOverclockTemperatureLimitGet
+ctlOverclockTemperatureLimitGetV2
+ctlOverclockVramFrequencyOffsetGet
+ctlOverclockVramMemSpeedLimitGetV2
+ctlOverclockVramVoltageOffsetGet
+ctlPciGetProperties
+ctlPciGetState
+ctlPowerGetEnergyCounter
+ctlPowerGetLimits
+ctlPowerGetProperties
+ctlPowerTelemetryGet
+ctlTemperatureGetProperties
+ctlTemperatureGetState
+idle
+kernel32.dll
+ms. Exit.
+nvml.dll
+nvmlDeviceGetCount
+nvmlDeviceGetCount_v2
+nvmlDeviceGetEncoderStats
+nvmlDeviceGetEncoderUtilization
+nvmlDeviceGetEnforcedPowerLimit
+nvmlDeviceGetFBCStats
+nvmlDeviceGetFanSpeed
+nvmlDeviceGetFanSpeedRPM
+nvmlDeviceGetFanSpeed_v2
+nvmlDeviceGetHandleByIndex
+nvmlDeviceGetHandleByIndex_v2
+nvmlDeviceGetHandleByPciBusId
+nvmlDeviceGetHandleByPciBusId_v2
+nvmlDeviceGetIndex
+nvmlDeviceGetMaxClockInfo
+nvmlDeviceGetMinMaxClockOfPState
+nvmlDeviceGetMinMaxFanSpeed
+nvmlDeviceGetNumFans
+nvmlDeviceGetPciInfo
+nvmlDeviceGetPciInfo_v2
+nvmlDeviceGetPciInfo_v3
+nvmlDeviceGetPcieThroughput
+nvmlDeviceGetPowerManagementLimit
+nvmlDeviceGetPowerUsage
+nvmlDeviceGetTemperature
+nvmlDeviceGetTemperatureThreshold
+nvmlInit
+nvmlInit_v2
+nvmlShutdown

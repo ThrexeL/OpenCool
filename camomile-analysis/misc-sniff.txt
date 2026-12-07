@@ -1,0 +1,8 @@
+===== Data/main.ini =====
+utf-8-sig: '[Common]\r\nBaseApp                      = Camomile.exe\r\nAppUserModelID               = Camomile.1\r\nAppUserProductName           = Camomile\r\nMessageUninstallClose        = A11D000D-A7A3-4557-B69F-7AE7C44D082D\r\nMessageLanguageChanged       = D7374B50-E7A1-481A-A8BB-5DB1968E7626\r\nMessageSettingsChanged '
+===== EULA.rtf =====
+utf-8-sig: '{\\rtf1\\ansi\\ansicpg1252\\deff0\\nouicompat\\deflang1033\\deflangfe2052{\\fonttbl{\\f0\\fswiss\\fcharset0 Arial;}{\\f1\\fswiss\\fcharset0 Calibri;}{\\f2\\fswiss Arial;}{\\f3\\fnil\\fcharset0 Calibri;}}\r\n{\\colortbl ;\\red0\\green0\\blue0;\\red0\\green0\\blue255;\\red17\\green85\\blue204;\\red55\\green55\\blue55;\\red93\\green43\\bl'
+===== unins000.dat =====
+binary/unknown
+===== unins000.src =====
+latin-1: 'rDlPtS8v7b4n\x01\x00\x00\x00T\x00\x00\x00T\x00\x00\x00\x00\x00\x00\x00ËÔ\x0e\x00\x00\x00\x00\x00\x1fÕ\x0e\x00\x00\x00\x00\x00\xadX_\x01\x00\x00\x00\x00Ì-n\x01\x00\x00\x00\x00º:\x00\x00\x00\x00\x00\x00\x86hn\x01\x00\x00\x00\x00í(\x00\x00)ap.Setup Data 1.0.0\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x0cã;!\x8fÔ\x0e\x00\x01!Û\x96F]\x00\x00\x00\x04\x00\x00\x80<|#\x87éHÄ\xad\x0e\x1c\x06SRò\x10\t1ö±ÑÈ\x06¾\x9fï\x99q¸að¯ò%üO¿\x8e#ýw\x08]&\x9eW\x80\x14¡rÀV\xa0Ñ\x82\x7fþ,SÖ^Ö/\x19¹á\x1eý½\x87\x15¢}ôvüQ\x1aX5õ¸G\x13×\x93C*¶;\x85"õ\x85µâIÙ®óËtèÆ\x99N\x1e\x1baAþT°~Ü\x83F¦(\x87ÞH?\x1e½Z.õaÈ*Ô&Çéº\x1fº+\x17Í8`l\x06'

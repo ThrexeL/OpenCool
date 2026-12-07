@@ -1,0 +1,115 @@
+ 2016-2026 Outbyte Computing Pty Ltd
+%s %s
+%s...%s
+040904E4
+5.0.0.0
+Accessibility setting
+Application install
+Application run
+Application uninstall
+BTN_RC_CANCEL_ICON
+BTN_RC_CREATE
+BTN_RC_DELETE
+BTN_RC_DETAILS
+BTN_RC_OK_ICON
+BTN_RC_REFRESH
+BTN_RC_RESTORE
+BTN_RC_STOP_ICON
+BTN_RC_YES_ICON
+Backup
+Backup recovery
+Bjjj
+CALIBRATE
+Cancelled operation
+Checkpoint
+Column count is not equal 2.
+Comments
+CompanyName
+Copyright 
+CreateToolhelp32Snapshot
+Critical update
+DVCLAL
+Desktop setting
+Driver install
+EXCEPT
+ErrorAtoms: %d
+FileDescription
+FileVersion
+First run
+Heap32First
+Heap32ListFirst
+Heap32ListNext
+Heap32Next
+InternalName
+Item: %s. Weight: %d. Error: %s
+LIST_ICON_RC_BACKUPS
+LIST_ICON_RC_RESTORE_POINTS
+LegalCopyright
+LegalTrademarks
+Localizer.dll
+MEIBIG
+MEICANTCONTINUE
+MEICLOSE
+MEICONTINUE
+MEIPLWAIT
+MEIPRINT
+MEIRESTART
+MEISAVE
+MEISEND
+MEISEND32
+MEISHOW
+Manual checkpoint
+Modify settings
+Module32First
+Module32FirstW
+Module32Next
+Module32NextW
+Msctf.dll
+No type info!
+OE setting
+OriginalFilename
+Outbyte
+PACKAGEINFO
+Part of Outbyte Camomile
+Process32First
+Process32FirstW
+Process32Next
+Process32NextW
+ProductName
+ProductVersion
+Progress: %d, CurrentWeight: %d, Divider: %d
+ReadFilesList duration: %d ms
+Rescue Center Form
+RescueCenter.ListForm.ShowOldBackups
+RescueCenterForm.dll
+RescueCenterHelper.dll
+Restore
+SeShutdownPrivilege
+Shared Library
+StringFileInfo
+TAB_RC_BACKGROUND
+TAB_RC_BACKUPS
+TAB_RC_RESTORE_POINTS
+TFMADDITIONALPAGES
+TFMDETAILSPAGE
+TFMMAINPAGESOUTBYTE
+TFMRESCUECENTER
+TFMSYSRESTOREPROGRESS
+TFMWARNINGPROCESSES
+TMADEXCEPT
+TMECONTACTFORM
+TMEDETAILSFORM
+TMESCRSHOTFORM
+Thread32First
+Thread32Next
+Toolhelp32ReadProcessMemory
+TotalAtoms: %d
+Translation
+Unknown
+VS_VERSION_INFO
+VarFileInfo
+Windows boot
+Windows shutdown
+Windows update
+kernel32.dll
+rescuecenterform

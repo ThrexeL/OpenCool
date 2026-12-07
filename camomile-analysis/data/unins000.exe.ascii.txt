@@ -1,0 +1,1282 @@
+                <requestedExecutionLevel level="highestAvailable" uiAccess="false" />
+            <!-- Windows 10 -->
+            <!-- Windows 7 -->
+            <!-- Windows 8 -->
+            <!-- Windows 8.1 -->
+            <!-- Windows Vista -->
+            </requestedPrivileges>
+            <assemblyIdentity type="win32" name="Microsoft.Windows.Common-Controls" version="6.0.0.0" language="*" processorArchitecture="*" publicKeyToken="6595b64144ccf1df" />
+            <dpiAware>True/PM</dpiAware>
+            <requestedPrivileges>
+            <supportedOS Id="{1f676c76-80e1-4239-95bb-83d0f6d0da78}"/>
+            <supportedOS Id="{35138b9a-5d96-4fbd-8e2d-a2440225f93a}"/>
+            <supportedOS Id="{4a2f28e3-53b9-4441-ba9c-d69d4a4a6e38}"/>
+            <supportedOS Id="{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}"/>
+            <supportedOS Id="{e2011457-1546-43c5-a5fe-008deee3d3f0}"/>
+        </application>
+        </asmv3:windowsSettings>
+        </dependentAssembly>
+        </security>
+        <application>
+        <asmv3:windowsSettings xmlns="http://schemas.microsoft.com/SMI/2005/WindowsSettings">
+        <dependentAssembly>
+        <security>
+    </asmv3:application>
+    </compatibility>
+    </dependency>
+    </trustInfo>
+    <asmv3:application>
+    <assemblyIdentity name="Uninstall Loader" version="1.0.0.0" processorArchitecture="*" type="win32" />
+    <compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1">
+    <dependency>
+    <description>Uninstall Loader</description>
+    <trustInfo xmlns="urn:schemas-microsoft-com:asm.v2">
+  :run
+  del /f /q "%path%
+  if exist "%path%
+  timeout 2
+ !"#$%
+ !"#$%&'(!)*+,-./0'
+ TArray<System.SysUtils.TLangRec>
+ ]_^[
+ bytes: 
+!0/0~0
+" goto run
+"9<x:
+"Sectigo Public Code Signing CA R36
+"Sectigo Public Code Signing CA R360
+$*@@@*$@@@$ *@@* $@@($*)@-$*@@$-*@@$*-@@(*$)@-*$@@*-$@@*$-@@-* $@-$ *@* $-@$ *-@$ -*@*- $@($ *)(* $)
+$Sectigo Public Code Signing Root R460
+$Tjdj
+$YZ_^[
+$Z]_^[
+$Z_^[
+$]_^[
+$f;0t
+$f;tB
+&TArray<System.SysUtils.TUnitHashEntry>
+&op_Equality
+&op_Inequality
+)191Z1
+*+,-./01234
+,$YXZ
+,System.Character
+,tdBHu
+-.4-.
+-Winapi.ImageHlp
+.didata
+.edata
+.idata
+.rdata
+.text
+/1(0&0$0"
+0 0$0(0,0004080<0@0D0H0L0P0T0X0\0`0d0h0l0p0t0x0|0
+0 0$0(0,0004080<0@0D0H0L0P0X0`0h0
+0 0(0004080<0@0D0H0L0P0T0X0\0`0d0q0
+0!0.0C0`0
+0"111C1V1\1p1
+0$0(0,0004080
+0$0(00040<0@0H0L0T0X0`0d0l0p0x0|0
+0$02060T0d0l0t0|0
+0$020E0c0q0
+0(0?0[0j0|0
+0.0J0e0~0
+000B0S0_0e0t0
+000L0d0|0
+0123456789ABCDEF
+020:0B0O0`0q0
+090@0D0J0N0T0_0e0i0z0
+0A1F1N1y1
+0AwZF
+0C0p0y0
+0H0x0
+0J0Q0[0a0h0r0w0}0
+0O0j0t0
+0f;\2
+0h0T1
+0}0i1
+1 1$1(1,1014181<1@1D1H1L1P1T1X1\1`1d1h1l1p1t1x1|1
+1 1$1(151`1o1s1
+1 1$1,10181<1D1H1W1c1n1x1
+1 1@1`1D7H7L7P7T7X7
+1"1,1:1B1X1
+1$1,14181<1@1D1H1L1P1T1X1\1`1d1h1|1
+1$1Z1d1|1
+1&1.161>1F1N1V1^1f1n1v1~1
+1'1/171?1G1O1W1_1g1o1w1
+1(111:1C1L1Z1
+1)2A2
+1+1<1N1_1t1
+1,1K1^1f1k1w1|1
+1,2X2m2
+1/1R1
+105090=0A0E0I0M0Q0U0Y0]0a0e0i0m0q0u0y0
+141H1\1p1
+151N1j1
+191?1G1}1
+1?1o1
+1k2v2|2%3
+2 2$2(2,2024282<2@2D2H2L2P2T2X2\2`2d2h2l2p2t2x2|2
+2 2$2(2,2024282<2@2D2H2L2P2X2\2`2d2h2l2p2t2x2|2
+2 3K3Y3w3
+2!212W2i2p2
+2"242F2L2\2`2d2l2t2x2|2
+2#3H3X3\3~3
+2&242U2h2n2z2
+2&2C2d2
+2(2,2L2\2d2l2t2x2|2
+2(2C2G2h2x2
+2(3m3{3
+2*282@2N2]2k2s2
+2*2@2l2
+2*2C2I2g2
+2-2g2
+2-3O3
+2/2@2I2R2k2t2y2~2
+20261103135800Z
+210322000000Z
+220801000000Z
+222F2Z2k2
+222K2^2p243C3K3S3n3
+243X3m3
+250507000000Z
+252=2E2M2U2]2e2m2
+260519000000Z
+260805000000Z
+261103135756Z0/
+261103135800Z0+
+262?2q2x2
+270519235959Z0o1
+273>3M3T3r3
+2B3_3h3
+2DigiCert SHA256 RSA4096 Timestamp Responder 2026 10
+2V2s2
+2http://crl3.digicert.com/DigiCertTrustedRootG4.crl0 
+2j3n3t3x3
+3 3$3(3,3034383<3@3D3H3L3P3T3X3\3`3d3h3l3p3t3x3|3
+3 3$3(3,3034383<3@3D3H3L3P3T3`3h3x3
+3 3$3(3,3034383<3@3D3H3L3d3t3x3
+3 353I3_3v3
+3#3+3D3Y3g3v3
+3#393A3O3[3i3u3}3
+3$373L3a3h3
+3$3=3R3}3
+3&303>3F3N3V3^3f3n3v3~3
+3+4x4
+3,3@3V3g3r3z3
+303@3H3P3X3\3`3d3h3l3p3t3x3|3
+311109235959Z0b1
+324a4
+360321235959Z0T1
+371104235959Z0c1
+373Q3
+380114235959Z0i1
+383=3L3Q3j3o3~3
+3@4r5
+3B3J3R3Z3b3j3r3z3
+3O~EN
+3d5n5
+4 4$4(4,4044484<4@4D4H4L4P4T4X4\4`4d4h4l4p4t4x4|4
+4 4$4(4,4044484<4@4D4H4P4X4`4d4h4l4p4t4x4|4
+4 4$4(4,4044484<4X4m4q4
+4 4(40484<4@4D4H4L4P4T4X4\4`4d4h4l4
+4 414@8b9n9s9x9
+4 414K4i4|4
+4!474Q4h4p4~4
+4!4@4P4X4`4h4l4p4t4x4|4
+4"4(4K4`4u4
+4$4)454:4{4
+4%494H4e4i4
+4&4.464>4F4N4V4^4f4n4v4~4
+4'4o5
+4)4?4T4b4u4
+4)4C4K4Y4p4}4
+4+4=4Q4X4j4y4
+4.434N4V4^4
+424^4f4s4y4
+460321235959Z0V1
+4:5A5
+4<4O5[5x5
+4B5_5
+4D4T4\4d4p4t4x4|4
+4F5,6R6
+4P4w4
+4http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0
+4p5t5
+5 5$5(5,5054585<5@5D5H5L5P5T5X5\5`5d5h5l5p5t5x5|5
+5 5$5(5,5054585<5@5D5\5l5p5
+5 5$5(5,50545A5T5e5}5
+5 5(50585@5H5P5X5`5h5p5x5
+5 576G6Q6j6
+5!555M5e5|5
+5"525:5B5P5X5`5h5p5x5
+5$5=5
+5'5+5x5
+5(505>5T5f5j5
+5*525B5O5Z5g5r5|5
+5/5C5\5}5
+545L5P5h5x5
+56789:
+5FjiT
+5^6-7]7z7~7
+5http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C
+6 6$6(6,6064686<6@6D6H6L6P6T6X6\6`6d6h6l6p6t6x6|6
+6 6(60686@6H6P6X6`6h6p6x6
+6 6]6f6j6r6
+6$6,6064686<6@6D6H6L6P6T6X6`6h6
+6%6D6V6s6
+6&6,6O6h6
+6'6D6M6I7
+6)616E6L6i6q6y6
+6*7@7u7
+6/6B6X6m6
+638l8
+676R6h6
+686H6P6X6`6d6h6l6p6t6x6|6
+6J7w7
+6K6U6`6q6
+6u6>7E7O7Y7d7t7|7
+7 7$7(7,7074787<7@7D7H7L7P7T7X7\7`7d7h7l7p7t7x7|7
+7 7$7(7,7074787<7@7D7H7P7T7X7\7`7d7h7l7p7t7x7|7
+7 7$7(7,7074787<7P7_7c7
+7 7(70787@7H7P7X7`7h7p7x7
+7!727D7]7m7
+7!8&8
+7#787F7V7n7|7
+7$7(7-747:7B7G7R7r7
+7$7:7O7]7p7
+7%7=7E7M7m7
+7&7?7X7q7
+7'7<7D7L7P7T7X7\7p7t7
+7(8K8
+7(8h8
+7*727:7B7J7R7Z7b7j7r7z7
+7/797T7
+7A7W7z7
+7N7h7A8^8
+7PathFunc
+7]9i9
+7http://cacerts.digicert.com/DigiCertAssuredIDRootCA.crt0E
+8 8$8(8,8084888<8@8D8H8L8P8T8X8\8`8d8h8l8p8t8x8|8
+8 8$8(80888<8@8D8H8L8P8T8X8\8`8d8h8l8p8t8x8|8
+8 8(828@8U8b8g8t8y8
+8 9-959B9H9X9e9k9
+8"8*82898L8Z8b8j8r8z8
+8%8-8D8n8
+8&888=8G8M8X8]8j8v8
+8&8@8Y8q8
+8)8=8S8d8u8
+8,8:8I8Z8u8
+8,8<8D8L8T8X8\8`8d8h8l8p8t8x8|8
+8.9@:
+81858\8l8p8t8|8
+829;9M9Y9d9.:<:j;u;
+858_8
+858d8i8
+869G9i9
+89>?@
+8::O:Z;
+8;<F<
+8<8I8]8
+8<8Z8^8
+8DigiCert Trusted G4 TimeStamping RSA4096 SHA256 2025 CA1
+8DigiCert Trusted G4 TimeStamping RSA4096 SHA256 2025 CA10
+8http://crl.sectigo.com/SectigoPublicCodeSigningCAR36.crl0y
+8http://crt.sectigo.com/SectigoPublicCodeSigningCAR36.crt0#
+8p8t8
+9 9$9(9,9094989<9@9D9H9L9P9T9X9\9`9d9h9l9p9t9x9|9
+9 9$9(9,9094989P9b9f9
+9 9$9(9,94989<9@9D9H9L9P9T9X9`9
+9 9.969H9
+9 9.9<9T9b9p9
+9 999A9M9^9h9r9
+9!9.9<9U9q9
+9!949<9J9[9n9v9
+9!:7:l:
+9#:F:
+9&9.9
+9'9/9
+9(9-9:9?9L9Q9^9c9p9u9
+9*=>=F=N=[=`=h=p=x=
+9-:6:J;
+9/:9:H:X:_:
+909b9j9r9z9
+94:Z:
+9=9O9Y9c9k9q9
+9J9c9
+9U9a9
+9]_^[
+: :$:(:,:0:4:8:<:@:D:H:L:P:T:X:\:`:d:h:l:p:t:x:|:
+: :$:(:,:0:4:8:E:l:|:
+:!:(:2:
+:$:,:4:<:D:L:T:\:d:l:t:|:
+:(:F:X:m:u:
+:,:5:E:]:g:t:
+:-:C:Q:j:
+:0:@:H:P:X:\:`:d:h:l:p:t:x:|:
+:4:S:[:f:n:u:
+:5:C:S:i:w:
+:;:g:
+:B;K;
+:O:Y:{:
+:TFormatSettings.:10
+:TFormatSettings.:20
+:TFormatSettings.:3
+:TFormatSettings.:4
+:TFormatSettings.:5
+:TInstHashMap.:1<
+:TInternalEraInfoRecord.:1
+:TLZMAInternalDecoderState.:1
+:U|r*C
+:Y;x;
+:http://crl.sectigo.com/SectigoPublicCodeSigningRootR46.crl0{
+:http://crt.sectigo.com/SectigoPublicCodeSigningRootR46.p7c0#
+; ;$;(;,;0;4;8;<;@;D;H;L;P;T;X;\;`;d;h;l;p;t;x;|;
+; ;$;(;,;0;4;8;<;T;d;h;
+; ;$;(;,;4;8;<;@;D;H;L;P;T;X;\;`;d;h;l;p;t;x;|;
+; ;(;6;L;c;
+;#;.;7;B;
+;$;,;4;<;D;L;T;\;d;l;t;|;
+;$;3;;;I;W;y;
+;(=6=;=H=R=d=x=
+;);4;
+;+;k;
+;/;>;\;
+;1;:;F;M;
+;1;;;_;y;
+;1<><W<s<|<
+;2<M<
+;6;=;[;g;
+;<<<<<<<<=========================
+;X;w;#<^<
+;Z]_^[
+;sht'
+< <$<(<,<0<4<8<<<@<D<H<L<P<T<X<\<`<d<h<l<p<t<x<|<
+< <.<i<
+< <:<U<s<
+< =J=~=
+<"<9<^<e<
+<"<g<
+<$<3<:<E<U<
+<$=+=A=$>+>
+<'<><
+<(<3<\<v<
+<)<.<H<1=]=
+</<@<\<t<
+</assembly>PADDINGXXPADDINGPADDINGXXPADDINGPADDINGX
+<0:08
+<4<@<W<_<l<
+<8<H<P<X<`<d<h<l<p<t<x<|<
+<;<a<
+<=<O<h<
+<?<N<`<
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<@t!QS<$t
+<G<s<
+<QBHu
+<assembly manifestVersion="1.0" xmlns="urn:schemas-microsoft-com:asm.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3">
+<s=5>
+= =$=(=,=0=4=8=<=@=D=H=L=P=T=X=\=`=d=h=l=p=t=x=|=
+= =$=(=,=0=4=8=<=@=D=H=L=P=T=|=
+= =$=(=,=0=4=8=P=c=g=
+= =$=(=,=0=4=8=T=j=n=
+="=-=F=`=
+=$=(=0=4=<=@=H=L=T=X=`=d=l=p=x=|=
+=$>4><>D>L>P>T>X>\>`>d>h>l>p>t>x>|>
+=,=8=
+=.=K=~=
+=/>L>
+=0=N=_=
+=6=:=>=B=G=N=q=
+=6=Q=`=
+=9>G>q>
+=D=i=x=
+=GUI.Utils
+=W>j>
+=\>l>|>
+=`>~>
+=oZS%a
+> >$>(>,>0>4>8><>@>D>H>L>P>T>X>\>`>d>h>l>p>t>x>|>
+>#?/?n?
+>$>(>0>4><>@>H>L>T>X>`>d>l>p>x>|>
+>$>2>8>U>\>
+>(>g>
+>,>E>\>o>
+>0<0:
+>0><>@>`>p>t>x>
+>3>E>
+>3?T?d?r?
+>6>L>Z>
+>8>H>P>X>`>d>h>l>p>t>x>|>
+>C?l?w?
+>V\2}
+? ?$?(?,?0?4?8?<?@?D?H?L?P?T?X?\?`?d?h?l?p?t?x?|?
+? ?$?(?,?0?4?8?<?@?D?`?t?x?
+? ?$?(?0?4?8?<?H?L?P?T?X?\?`?d?h?l?p?t?x?|?
+? ?>?L?f?s?
+?!?O?Z?b?
+?"?/?<?q?
+?$?(?0?4?@?D?L?P?X?\?d?h?p?t?|?
+?'?3?:?L?\?p?
+?(?<?@?`?p?x?
+?(?C?Y?]?c?~?
+?(?P?d?l?
+?.?6?L?d?r?
+?.?=?^?
+?333333
+???T?
+?Project.Setup.BaseTypes
+?UUUUUU
+?uKEq
+@!z\0%=
+@.reloc
+@.tls
+@0D0H0L0P0T0X0\0`0
+@ABCDEFGHHHIJKLMHNHOHHHHHHHHHHHHHHH
+AAccess
+ABCDEFGHI
+AClass
+ACreateDisposition
+ADecompressorClass
+AExpression
+AFile
+AFileClass
+AFileName
+AFilename
+AForInstaller
+AHandle
+AHeaderAddr
+AHelpContext
+AIndex
+AInstance
+AItem
+ALock
+AName
+AObject
+AParam
+APath
+AReadProc
+ARunFileName
+ASharing
+ASize
+ASkipParams
+ASource
+ASpinCount
+AStartIndex
+AddInstItem
+Address
+AfterConstruction
+AllowFree
+An unexpected memory leak has occurred. 
+AnsiChar
+AnsiString
+B.rsrc
+B0@0>
+BaseExceptiond
+BeforeDestruction
+BigEndian
+BkU'9
+Boolean
+Buffer
+BuildCmdLine
+C0A05
+CallBooleanFunction
+CallProcedure
+CallWindowProcW
+CappedSize
+Cardinal
+CharLowerBuffW
+CharNextW
+CharUpperBuffW
+CharUpperW
+CheckGUISupported
+ClassInfo
+ClassName
+ClassNameIs
+ClassParent
+ClassType
+CleanupInstance
+CloseHandle
+CmdLineParams
+CmdLineParamsL
+CodeInstance
+CompareStringW
+Compress
+CopyFileW
+Count
+Create
+CreateDirectoryW
+CreateEventW
+CreateFileMappingW
+CreateFileW
+CreateFmt
+CreateFmtHelp
+CreateFromMemory
+CreateFromZero
+CreateHelp
+CreateProcessW
+CreateRes
+CreateResFmt
+CreateResFmtHelp
+CreateResHelp
+CreateWindowExW
+CreateWithExistingHandle
+Currency
+CurrencyDecimals
+CurrencyFormat
+CurrencyString
+D0B0@
+DNVR!
+DataInstance
+DateSeparator
+DecimalSeparator
+DecompressInto
+DefaultHandler
+DeleteCriticalSection
+DeleteFileW
+Destroy
+DestroyWindow
+DictionarySize
+DigiCert Assured ID Root CA0
+DigiCert Inc1
+DigiCert Trusted Root G40
+DigiCert, Inc.1;09
+DigiCert, Inc.1A0?
+Dispatch
+DispatchMessageW
+DisposeOf
+DupsAllowed
+E>nZ_
+EAbort
+EAbstractError
+EAccessViolation
+EAssertionFailed
+ECompressDataError
+ECompressError
+ECompressErrorh
+ECompressInternalError
+EControlC
+EConvertError
+EDirectoryNotFoundException
+EDirectoryNotFoundExceptionP-A
+EDivByZero
+EDivByZeroH3A
+EExternal
+EExternal$1A
+EExternalException
+EFileError
+EFileError4
+EHeapException
+EHeapException,
+EInOutError
+EInOutError`0A
+EIntError
+EIntOverflow
+EIntfCastError
+EIntfCastError@?A
+EInvalidCast
+EInvalidCast49A
+EInvalidOp
+EInvalidPointer
+EMathError
+EMathError@5A
+EMonitor
+EMonitorLockException
+EMonitorLockException,BA
+EMonitordAA
+ENoMonitorSupportException
+ENotImplemented
+EOSError
+EOSError(@A
+EObjectDisposed
+EObjectDisposed8DA
+EOutOfMemory
+EOverflow87A
+EOverflowT7A
+EPrivilege
+EPrivilege8;A
+ERangeError
+ESafecallException
+EStackOverflow
+EUnderflow
+EVariantError4=A
+EVariantErrorT=A
+EZeroDivide
+Embarcadero Delphi for Win32 compiler version 32.0 (25.0.27659.1188)
+Empty
+Enter
+EnterCriticalSection
+Entries
+EntryCount
+EnumCalendarInfoW
+EnumSystemLocalesW
+Equals
+EraCount
+EraEnd
+EraInfo
+EraName
+EraOffset
+EraStart
+Error
+ErrorCode
+EvalExpressionCheck
+ExceptAddr
+ExceptObject
+Exception
+Exception3
+ExceptionAddress
+ExceptionCode
+ExceptionFlags
+ExceptionInformation
+ExceptionRecord
+ExcludeAttr
+ExitProcess
+Extended
+ExtractGUIFiles
+F;4$|
+FAcquireInnerException
+FBuckets
+FBuffer
+FCount
+FDecoderState
+FDecompressor
+FErrorCode
+FFile
+FFlCx@
+FFreeCount
+FFreeInstItems
+FHandle
+FHandleCreated
+FHeaderProcessed
+FHeapBase
+FHeapSize
+FHelpContext
+FInBuffer
+FInBufferAvail
+FInBufferNext
+FInBytesLeft
+FInitLock
+FInitialized
+FInnerException
+FInstItems
+FInstance
+FIsInitialized
+FLCID
+FLastError
+FLocaleName
+FLock
+FLockCount
+FLockEvent
+FMemory
+FMessage
+FMethodBuckets
+FName
+FOwningThread
+FPosition
+FQueueLock
+FReachedEnd
+FReadProc
+FRecursionCount
+FSeekedToEnd
+FSize
+FSpinCount
+FStackInfo
+FSysLangs
+FWaitQueue
+False
+FieldAddress
+FileClass
+FileTimeToDosDateTime
+FileTimeToLocalFileTime
+Finalize
+FindClose
+FindData
+FindFirstFileW
+FindHandle
+FindInstItem
+FindNextFileW
+FormatMessageW
+FreeInstance
+FreeLibrary
+FullHash
+GUI.Application
+GUI.CmdLineParams
+GUI.CustomSetupController
+GUI.Globals
+GUI.Localizer
+GUI.Types
+GUI.UninstallController
+GUI.Utils
+GUIApplication$
+GUIApplication\6B
+GUICustomSetupController
+GUICustomSetupController$
+GUIGlobals
+GUIGlobals$
+GUISetupController$
+GUISetupControllerL B
+GetACP
+GetBaseException
+GetCPInfo
+GetCommandLineW
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThreadId
+GetDiskFreeSpaceW
+GetDriveTypeW
+GetEnvironmentVariableW
+GetEraYearOffset
+GetExitCodeProcess
+GetExt
+GetFileAttributesW
+GetFileSize
+GetFileVersionInfoSizeW
+GetFileVersionInfoW
+GetFinalPathNameByHandleW
+GetFullPathNameW
+GetHashCode
+GetID
+GetInterface
+GetInterfaceEntry
+GetInterfaceTable
+GetLastError
+GetLocalTime
+GetLocaleID
+GetLocaleIDFromLocaleName
+GetLocaleIDFromName
+GetLocaleInfoW
+GetLocaleName
+GetLogicalDriveStringsW
+GetLogicalProcessorInformation
+GetLongPathNameW
+GetModuleFileNameW
+GetModuleHandleW
+GetName
+GetNameFromLCID
+GetNameFromLocaleID
+GetNativeSystemInfo
+GetProcAddress
+GetStartupInfoW
+GetStdHandle
+GetSystemDefaultUILanguage
+GetSystemInfo
+GetSystemMetrics
+GetThreadLocale
+GetThreadPreferredUILanguages
+GetThreadUILanguage
+GetTickCount
+GetUserDefaultUILanguage
+GetValue
+GetVersion
+GetVersionExW
+GetVolumeInformationW
+GetWindowsDirectoryW
+H/(@Bp 6
+HRESULT
+H[5 S'
+Handle
+HelpContext
+IOffset
+ISystem.Internal.ExcUtils
+Ident
+Identifier
+ImplGetter
+Index
+IndexOf
+InheritsFrom
+InitInstance
+Initialize
+InitializeCriticalSection
+InnerException
+Instance
+InstanceSize
+Int64
+Int64Em
+Integer
+Integer64
+Integerd
+Interfaces.SetupHelper.Loader
+Invariant
+IsExists
+IsFunctionExists
+IsRegistered
+IsValidLocale
+JKLMN
+JLZMADecompSmall
+LGUI.Application
+LZMADecompSmall
+LastError
+LeaveCriticalSection
+LibModule
+ListSeparator
+LoadLibraryA
+LoadLibraryExW
+LoadLibraryW
+LoadStringW
+LocalAlloc
+LocalFree
+Locale
+LocaleID
+LocaleIDFromName
+LocaleName
+LocaleNameToLCID
+LongDateFormat
+LongDayNames
+LongMonthNames
+LongTimeFormat
+M!4cf
+M0]0?2
+MapViewOfFile
+Memory
+Message
+MessageBoxA
+MessageBoxW
+MethodAddress
+MethodName
+Module
+MsgWaitForMultipleObjects
+MultiByteToWideChar
+NameFromLCID
+NameFromLocaleID
+NativeInt
+NativeUInt
+NegCurrFormat
+NetApiBufferFree
+NetWkstaGetInfo
+New South Wales1"0 
+NewInstance
+Nhttp://crl3.digicert.com/DigiCertTrustedG4TimeStampingRSA4096SHA2562025CA1.crl0 
+NormalizedLocaleName
+NumberParameters
+OPQR STUVWXYZ[!
+Offset
+Outbyte Computing Pty Ltd0
+Outbyte Computing Pty Ltd1"0 
+PAnsiChar0
+PCurrencyH
+PExceptionRecord,&@
+PExtended4
+PInstItem@
+PInt64
+PInterfaceEntryh
+PInterfaceTable
+PLibModule
+PMonitor(
+PPRTj
+PPackageTypeInfo($@
+PPointer
+PQHHHHHHHHHHH
+PResStringRec
+PShortString\
+PTypeTable
+PUnitHashEntryl
+PVariant
+PWideCharL
+PathFunc
+PeekMessageW
+PhT%B
+Ph|b@
+Pointer
+Position
+PostQuitMessage
+Project.Setup.BaseTypes
+Pulse
+PulseAll
+Q0e0l0
+QQQQQQQ3
+QQQQQQQQSV
+QQQQS
+QSVW3
+Qhttp://cacerts.digicert.com/DigiCertTrustedG4TimeStampingRSA4096SHA2562025CA1.crt0_
+QualifiedClassName
+QueryDosDeviceW
+QueryPerformanceCounter
+RHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHSTUVWXYZHHHHHHHHHHHHHHHHHHHHHHHH[\]HHHHHHHHHHHHH
+RaiseError
+RaiseException
+RaiseLastError
+RaiseOuterException
+Re"w#
+ReadBuffer
+ReadFile
+ReadMemoryFile
+RegCloseKey
+RegOpenKeyExW
+RegQueryValueExW
+RegisterWeakMethodRef
+RegisterWeakRef
+RegisterWindowMessageW
+RemoveDirectoryW
+RemoveInstItem
+ResInstance
+ResStringRec
+Reserved
+Reset
+ResetEvent
+Right
+RtlUnwind
+Runtime error     at 00000000
+SN<,bt
+SVWQf
+SVWRPj
+SVWUQ
+SVWUj
+SafeCallException
+SaveToFile
+Sectigo Limited1+0)
+Sectigo Limited1-0+
+Seek64
+SeekToEnd
+SetEndOfFile
+SetEvent
+SetFileAttributesW
+SetFilePointer
+SetLastError
+SetSpinCount
+SetThreadLocale
+SetThreadPreferredUILanguages
+SetWindowLongW
+Setup Data 1.0.0
+ShellExecuteW
+ShortDateFormat
+ShortDayNames
+ShortMonthNames
+ShortString
+ShortTimeFormat
+Sleep
+StackInfo
+StackTrace
+SwitchToThread
+SysAllocStringLen
+SysFreeString
+SysInit
+SysReAllocStringLen
+System
+System.Character
+System.Internal.ExcUtils
+System.RTLConsts
+System.SysConst
+System.SysUtils
+System.SysUtilsL
+System.SysUtilsd
+System.SysUtils|
+System.Types
+System.UITypes
+SystemL
+Systeml
+T.``~
+TArray<System.Char>
+TArray<System.PInstItem>
+TArray<System.PPointer>
+TArray<System.string>
+TClass
+TCompressedBlockReader
+TCompressedBlockReaderQ
+TCustomAttribute
+TCustomAttribute<
+TCustomDecompressor
+TCustomDecompressor9
+TCustomDecompressorClass
+TCustomFile=
+TCustomFile|
+TDate
+TDecompressorReadProc
+TExceptionRecordP
+TFile
+TFileAccess
+TFileCreateDisposition
+TFileName
+TFileSharing
+TFilex
+TFormatSettings
+TFormatSettings.TEraInfo
+TGUID
+TInstBucket
+TInstHashMapL
+TInstItem
+TInstItem.TBucketArray|
+TInterfaceEntry
+TInterfaceTable
+TInternalEraInfoRecord
+TLZMA1SmallDecompressor
+TLZMA1SmallDecompressor'
+TLZMAInternalDecoderStateP
+TLangRec
+TLanguages
+TLanguages&
+TLibModule
+TMemoryFile$
+TMemoryFile9
+TModuleInfo
+TMonitor
+TMonitor.PWaitingThread\
+TMonitor.TSpinLock
+TMonitor.TWaitingThread
+TObject
+TObject&
+TPackageTypeInfo
+TResStringRec
+TSearchRecp
+TSetupHelper
+TSetupHelperJ
+TStrData
+TTextFileWriter0
+TTextFileWriterh
+TTypeTable
+TUnitHashEntry
+TVarRec
+The sizes of unexpected leaked medium and large blocks are: 
+The unexpected small block leaks are:
+This program must be run under Win32
+ThousandSeparator
+Thread
+ThrowOuterException
+TimeAMString
+TimePMString
+TimeSeparator
+Timeout
+TlsGetValue
+TlsSetValue
+ToString
+TranslateMessage
+Truncate
+TryEnter
+TwoDigitYearCenturyWindow
+TypeCount
+TypeInfo
+TypeTable
+Uh!dA
+Uh#4B
+Uh+aA
+Uh:N@
+Uh>1B
+Uh>Y@
+Uh@ZA
+UhU+B
+Uh_.B
+Uhl^A
+UhnNA
+UhrW@
+UhyH@
+Unexpected Memory Leak
+UnhandledExceptionFilter
+UnicodeString
+UninstallLoader.exe
+UnitCount
+UnitHashArray
+UnitName
+UnitNames
+UnitScope
+Unknown
+Unlock
+UnmapViewOfFile
+UnregisterWeakMethodRef
+UnregisterWeakRef
+VAnsiString
+VBoolean
+VChar
+VClass
+VCurrency
+VExtended
+VInt64
+VInteger
+VInterface
+VObject
+VPChar
+VPWideChar
+VPointer
+VString
+VTable
+VType
+VUnicodeString
+VVariant
+VWUUhPc@
+VWideChar
+VWideString
+Validated
+Variant
+VerQueryValueW
+VerSetConditionMask
+VerifyVersionInfoW
+VirtualAlloc
+VirtualFree
+VirtualQuery
+VolatileAttribute
+WaitEvent
+WaitForSingleObject
+WideCharToMultiByte
+Winapi.ImageHlp
+Winapi.IpExport
+Winapi.Messages
+Winapi.PsAPI
+Winapi.Qos
+Winapi.SHFolder
+Winapi.ShellAPI
+Winapi.Windows
+Winapi.Winsock2
+Write
+WriteAnsi
+WriteAnsiLine
+WriteAnsiString
+WriteBuffer
+WriteFile
+WriteLine
+X0V0T
+XUninstallLoader
+YZXtm1
+YZXtp
+YZ]_^[
+YZ_^[
+ZPGTB
+ZTUWVSPR
+Z]_^[
+Z_^[XX
+\I%Mq
+\]^:_`ab
+]:::::
+]J<0"0i3
+^5hu9
+^[YY]
+_FILETIME
+_HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH
+_Reserved1
+_WIN32_FIND_DATAWP
+_^[YY]
+_^[Y]
+__dbk_fcall_wrapper
+`.data
+`.itext
+`HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHabHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH===============================================================================================================================================================================================================================================================c===============================================================================================================================================================================================================================================================c
+`zSv3
+a:m1&
+advapi32.dll
+az-Cyrl-AZ
+az-Latn-AZ
+bs-Cyrl-BA
+bs-Latn-BA
+cAlternateFileName
+cFileName
+cde;fghi&jkl<mnop
+dSystem.SysConst
+dbkFCallWrapperAddr
+dsb-DE,dsb,hsb
+dwFileAttributes
+dwHighDateTime
+dwLowDateTime
+dwReserved0
+dwReserved1
+es-ES_tradnl
+f;8u<
+faRead
+faReadWrite
+faWrite
+fdCreateAlways
+fdCreateNew
+fdOpenAlways
+fdOpenExisting
+fdTruncateExisting
+fsNone
+fsRead
+fsReadWrite
+fsWrite
+ftCreationTime
+ftLastAccessTime
+ftLastWriteTime
+ha-Latn-NG
+http://ocsp.digicert.com0A
+http://ocsp.digicert.com0C
+http://ocsp.digicert.com0]
+http://ocsp.sectigo.com0
+https://sectigo.com/CPS0
+if exist "%path%
+iu-Cans-CA
+iu-Latn-CA
+k0i0$
+kWinapi.PsAPI
+kernel32.dll
+kxXgMt
+lstrlenW
+m0k0$
+m0k0D
+mn-MN,mn-Cyrl,mn
+mn-Mong-CN
+n0PPd}
+nFileSizeHigh
+nFileSizeLow
+nb-NO,nb,no
+netapi32.dll
+nn-NO,nn,no
+o0m0F
+o84s[
+oleaut32.dll
+opaque_Buffer
+opaque_BufferLim
+opaque_Code
+opaque_Dictionary
+opaque_DictionaryPos
+opaque_DistanceLimit
+opaque_GlobalPos
+opaque_Probs
+opaque_Properties
+opaque_Range
+opaque_RemainLen
+opaque_Reps
+opaque_State
+opaque_TempDictionary
+pPSVP
+qps-ploc,en
+qps-ploca,ja
+qps-plocm,ar
+rTf;5
+rmdir /s /q "%path%"
+set path=%~dp0
+shell32.dll
+sma-NO,sma,se
+sma-SE,sma,se
+smj-NO,smj,se
+smj-SE,smj,se
+smn-FI,smn,se
+sms-FI,sms,se
+sr-Cyrl-BA
+sr-Cyrl-CS
+sr-Cyrl-ME
+sr-Cyrl-RS
+sr-Latn-BA
+sr-Latn-CS
+sr-Latn-ME
+sr-Latn-RS
+string
+t f;J
+t!Ht:
+t-Rf;
+t9f;J
+t<HtH
+t=HtN
+tAHtpH
+tFkG5
+tIG;}
+tWI|TVS
+tdI|aVS
+tg-Cyrl-TJ
+ts7!:o
+tzm-Latn-DZ
+user32.dll
+uz-Cyrl-UZ
+uz-Latn-UZ
+v=Y]Bv
+version.dll
+wc6n{
+www.digicert.com1!0
+www.digicert.com1$0"
+yE02o
+zh-CN,zh-Hans,zh
+zh-HK,zh-Hant,zh
+zh-MO,zh-Hant,zh
+zh-SG,zh-Hans,zh
+zh-TW,zh-Hant,zh
+{<:y&q?
+|Lu?c
+}NE/? p
+~Interfaces.SetupHelper.Loader
+~]x[[)
+~qj#k"

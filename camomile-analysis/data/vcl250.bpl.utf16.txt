@@ -1,0 +1,1082 @@
+ (%dx%d)
+ (08
+ - Dock zone has no controlLError loading dock zone from the stream. Expecting version %d, but found %d.
+ - Dock zone not found
+ 1997-2017 Embarcadero Technologies, Inc.
+"%s" is an invalid path
+#%.2x%.2x%.2x
+#32768
+#32770
+#Cannot load older version of TShape
+#Window is invalid or a child window%Hot-Key is assigned to another window %s is already associated with %sE%d is an invalid PageIndex value.  PageIndex must be between 0 and %d=This control requires version 4.70 or greater of COMCTL32.DLL
+$#?>=E<SG;:987A6F54L3Q210/.-,+IR@*)('CO&PNJ%KBMD"! H
+$%.2x%.2x%.2x
+%.6x
+%3.2f%%
+%Cannot change the size of a WIC Image Invalid operation on TOleGraphic$Unknown picture file extension (.%s)
+%d - %s
+%d_AsyncMessage
+%s (%s)
+%s (%s)|%1:s|
+%s (*.%s)|*.%1:s
+%s Properties
+%s does not allow hiding
+%s has no owner-Source and destination require the same owner(%s cannot be owned by a different canvas
+%s on %s@GroupIndex cannot be less than a previous menu item's GroupIndex2Cannot have more than one MDI form per application5Cannot create form. No MDI forms are currently active0Can only modify an image if it contains a bitmap*A control cannot have itself as its parent
+%s parameter cannot be nil0A StyleHook class has not been registered for %s#Feature not supported by this style
+%s property out of range
+%s property page
+%s%s%s%s%s%s%s%s%s%s
+%s.%.8X:%.8X
+%s=%s
+&Abort
+&Add or Remove Buttons
+&All
+&Close
+&Customize...
+&Directories:
+&Domain
+&Files: (*.*)
+&Help
+&Help(Failed to write ImageList data to stream$Error creating window device context
+&Ignore
+&Password
+&Retry
+&Username
+&Yes
+'%d' is not a valid span
+(All Actions)
+(No Category)
+(No Name)$ActionManager must first be assigned
+(None)
+(Unknown)
+(Untitled)
+*.%s
+,0,2
+,bold
+,italic
+,strikeout
+,underline
+.,.W.
+.htm
+.lic
+.lnk
+.vsf
+.wmf
+0!1z1
+040904E4
+1234567890ABCDEFGHIJKLMNOPQRSTUVWXYZ
+25.0
+25.0.27659.1188
+262]2
+3D Dark Shadow
+3D Light
+6&7P7
+8-8[8
+9-+,
+91188000
+: [ - no volume label - ]
+@ @@@`@
+ABCDEFGHIJKLMNOP
+ANSI
+ANSI_CHARSET
+ARABIC_CHARSET
+ASCII
+AVIVideo
+Abort
+Absolute
+Active Border
+Active Caption
+All Commands%List does not allow duplicates ($0%x)
+All files (*.*)|*.*
+Alt+
+AlternatingRowBackground
+AnimateWindow
+Application Workspace
+Aqua
+Arial
+Auto
+BALTIC_CHARSET
+BBABORT
+BBALL
+BBCANCEL
+BBCLOSE
+BBHELP
+BBIGNORE
+BBNO
+BBOK
+BBRETRY
+BBYES
+BDSUnthemedDesigner
+BORLAND_SIG
+BUTTON
+Back
+Background
+BarHorz
+BarVert
+Big Endian Unicode
+Bitmap
+Bitmap image is not valid
+Bitmap is empty
+Bitmaps
+Bits index out of range
+BkSp
+Black
+Blue
+Bold
+Bold Italic
+Border
+BottomButton
+BottomDescription
+Bounds
+Button
+Button Face
+Button Highlight
+Button Shadow
+Button Text
+Button%d
+ButtonDisabled
+ButtonFocused
+ButtonHide
+ButtonHot
+ButtonNormal
+ButtonPressed
+ButtonRollDown
+ButtonRollup
+ButtonTextDisabled
+ButtonTextFocused
+ButtonTextHot
+ButtonTextNormal
+ButtonTextPressed
+CAT_DRAG_COPY
+CDAudio
+CHINESEBIG5_CHARSET
+CLSID\
+COMBOBOX
+CONTROLSAVESTREAM
+Cancel
+Cannot drag a form
+Cannot hide an MDI Child Form)Cannot change Visible in OnShow or OnHide"Cannot make a visible window modal
+Cannot open AVI
+Cannot open clipboard: %s
+Canvas does not allow drawing#Text format flag '%s' not supported
+Caption
+Caption Text
+Caption cannot be empty:CategoryPanel must have a CategoryPanelGroup as its parent
+CaptionNoBorder
+CaptionTextInactive
+CaptionTextNormal
+CategoryButtons
+CategoryButtonsGradientBase
+CategoryButtonsGradientEnd
+CategoryPanelGroup
+CategoryPanelGroupHeaderHot
+CategoryPanelGroupHeaderNormal
+CatgeoryButtonsCategoryNormal
+CatgeoryButtonsCategorySelected
+CatgeoryButtonsHot
+CatgeoryButtonsNormal
+CatgeoryButtonsSelected
+Cell
+CheckBox
+CheckBoxTextDisabled
+CheckBoxTextFocused
+CheckBoxTextHot
+CheckBoxTextNormal
+CheckBoxTextPressed
+Checkbox
+Checked
+Chevron
+ChevronClosed
+ChevronOpened
+Circular references not allowed
+Client of TDrag not initialized
+Close
+ColWidths
+Color
+ColorA=%.8x
+Column index, %d, out of bounds5ControlItem.Control cannot be set to owning GridPanel-Cannot delete a column that contains controls*Cannot delete a row that contains controls
+Column%d
+ComboBox
+ComboBoxDisabled
+ComboBoxEx32
+ComboBoxItemDisabled
+ComboBoxItemFocused
+ComboBoxItemHot
+ComboBoxItemNormal
+ComboBoxItemSelected
+ComboLBox
+CommandLinkGlyph
+Committing a new jump list8The current operating system does not support jump lists5The current process already has an application ID: %sDCannot call BeginInvoke on a control with no parent or window handle
+Committing a property store)Setting the arguments of a jump list item$Setting the path of a jump list item-Setting the icon location of a jump list item!Adding an item to an object array#Querying the IObjectArray interface6The FriendlyName property of an item must not be empty$JumpListItem exception: Error %d: %s JumpList exception: Error %d: %s1Initiating a building session for a new jump listAAppending an item to the recent files category of a new jump listCAppending an item to the frequent files category of a new jump list
+CompanyName
+Confirm
+Container
+ControlBar
+ControlClass
+ControlData
+ControlOfs%.8X%.8X
+Copyright 
+Could not load CARDS.DLL
+Cream
+Ctrl+
+Custom Colors+Operation not supported on selected printer.There is no default printer currently selected
+Custom...,Multiselect mode must be on for this feature7Length of value array must be >= length of prompt array
+CustomColors
+D&rives:
+D2D1CreateFactory
+DAXParkingWindow
+DBGrid
+DBNavigator
+DEFAULT_CHARSET
+DESCRIPTION
+DLGTEMPLATE
+Data
+Date exceeds maximum of %s
+Date is less than minimum of %s4You must be in ShowCheckbox mode to set to this date#Failed to set calendar date or time%Failed to set maximum selection range$Failed to set calendar min/max range/Date range can only be used in multiselect mode%Failed to set calendar selected range"'%s' is not a valid property value
+Default
+Default theme
+DefaultUsrPw
+DefaultUsrPwDm
+Delphi Component
+Delphi Picture
+Delphi%.8X
+DelphiRM_GetObjectInstance
+DesignSize
+DigitalVideo
+Directory &Name:
+Docked control must have a name%Error removing control from dock tree
+DoubleBuffered
+Down
+Duplicate CardId found"An error returned from DDE  ($0%x)/DDE Error - conversation not established ($0%x)0Error occurred when DDE ran out of memory ($0%x)"Unable to connect DDE conversation
+EASTEUROPE_CHARSET
+EDIT
+Edit
+EditBoxTextDisabled
+EditBoxTextFocused
+EditBoxTextHot
+EditBoxTextNormal
+EditBoxTextSelected
+EditDisabled
+Embarcadero Component Package
+Embarcadero Technologies, Inc.
+Embarcadero Visual Component Library
+Embedded Object
+EnableNonClientDpiScaling
+Encoding:;Cannot add columns or rows while expand style is fixed size
+EncodingCombo
+EncodingLabel
+Enhanced Metafiles
+Enter
+Error
+Error creating window class
+Error creating window+Cannot focus a disabled or invisible window!Control '%s' has no parent window$Parent given is not a parent of '%s'
+Error downloading URL: %s Service uninstalled successfully1Service "%s" failed to uninstall with error: "%s"
+Error sending maileCannot assign a subitem to an actionbar when one of it's parent's is already assigned to an actionbar$Item %s has subitems, delete anyway?'You are not allowed to delete this item"Item %s is not allowed to be moved
+Error setting %s.Count8Listbox (%s) style must be virtual in order to set Count
+Error setting path: "%s"4Attempting to put items into a virtual style listboxMError loading previously saved settings file: %s
+Expand
+ExpandedHeight
+ExplicitHeight
+ExplicitLeft
+ExplicitTop
+ExplicitWidth
+ExtendedImage
+FMBoxTextDisabled
+FMBoxTextFocused
+FMBoxTextHot
+FMBoxTextNormal
+FMBoxTextPressed
+Face
+Failed to Load Stream
+Failed to Save Stream)StatusBar cannot have more than 64 panels!Error assigning Hot-Key to %s. %s
+Failed to change input language0You can only tab dock TWinControl based Controls
+Failed to clear tab control Failed to delete tab at index %d"Failed to retrieve tab at index %d Failed to get object at index %d5Invalid bitmap pixel format, should be a 32 bit image%Querying the IPropertyStore interface
+File load error
+FileDescription
+FileEditStyle
+FileRunBrowseDlg
+FileVersion
+Fixed
+FlatChevron
+FlatFace
+FocusEffect
+Form
+Frame
+FrameHorz
+FrameNoBorder
+FrameNoBorderCaption
+FrameNoCaption
+FrameVert
+Fuchsia
+GB2312_CHARSET
+GREEK_CHARSET
+GenericBackground
+GenericGradientBase
+GenericGradientEnd
+Glyph
+Grabber
+GrabberVert
+Gradient Active Caption
+Gradient Inactive Caption
+Gray
+Gray Text
+Green
+Grid
+Grid index out of range1Fixed column count must be less than column count+Fixed row count must be less than row count&Cannot insert or delete rows from grid
+Grid too large for operation Too many rows or columns deleted
+GridItemFixedHot
+GridItemFixedNormal
+GridItemFixedPressed
+GridItemNormal
+GridItemSelected
+Gripper
+GroupBox
+GroupBoxTextDisabled
+GroupBoxTextNormal
+HANGEUL_CHARSET
+HEBREW_CHARSET
+Header
+HeaderSectionTextDisabled
+HeaderSectionTextDraggedOut
+HeaderSectionTextDragging
+HeaderSectionTextHot
+HeaderSectionTextNormal
+HeaderSectionTextPressed
+HeaderSectionTextUnderDrag
+Help
+Highlight Background
+Highlight Text
+Hint
+HintGradientBase
+HintGradientEnd
+Home
+HorzFrame
+HorzSlider
+Hot Light
+Hot-Key is invalid$Adding your tasks to a new jump listFAdding a custom category ('%s') and its child items to a new jump list
+HtmlHelpA
+HtmlHelpW
+IE(AL("%s",4),"AL(\"%0:s\",3)","JK(\"%1:s\",\"%0:s\")")
+INSTALL
+Icon image is not valid
+Icons
+Ignore
+IgnoreFontProperty
+Image
+ImageList_WriteEx
+Inactive Border
+Inactive Caption
+Inactive Caption Text
+Incorrect level assignment
+Info Background
+Info Text
+Information
+InitCommonControlsEx
+Initializing a variant property%Setting the value of a property store
+InternalName
+InternalRevision
+Invalid Color string/%s ActionManager property has not been assigned
+Invalid Enum Value
+Invalid ImageList
+Invalid ImageList Index)Failed to read ImageList data from stream
+Invalid argument to date encode
+Invalid brush style#Error retrieving locale information
+Invalid canvas operation
+Invalid clipboard format Clipboard does not support Icons
+Invalid data type for '%s'0Unknown RichEdit conversion file extension (.%s)/Menu '%s' is already being used by another form
+Invalid image
+Invalid image size
+Invalid index
+Invalid input value7Invalid input value.  Use escape key to abandon changes
+Invalid item level assignment Invalid level (%d) for item "%s"
+Invalid numeric value
+Invalid object verb
+Invalid outline index
+Invalid owner
+Invalid path
+Invalid pixel format
+Invalid selection
+Invalid stream format%License information for %s is invalidPLicense information for %s not found. You cannot use this control in design modeNUnable to retrieve a pointer to a running object registered with OLE for %s/%s
+Invalid style format
+Invalid style handle
+Invalid value for current item
+IsControl
+IsWow64Process
+Italic
+Item
+ItemData
+Items.ItemData
+JOHAB_CHARSET
+Jump List Item 
+JumpID("","%s")
+KbdLayerDescriptor
+Key "%s" not found%goColMoving is not a supported option%Key may not contain equals sign ("=")
+LISTBOX
+Layout File
+Left
+LeftButton
+LegalCopyright
+Lime
+Line too long
+Link Properties!Cannot link to an invalid source.&Break link operation is not supported.
+Link Source
+Linked %s/Operation not allowed on an empty OLE container
+List
+ListBox
+ListBoxDisabled
+ListItemTextDisabled
+ListItemTextFocused
+ListItemTextHot
+ListItemTextNormal
+ListItemTextSelected
+ListView
+Locked
+Login
+MAC_CHARSET
+MAINICON
+MDICLIENT
+MMMovie
+MS Sans Serif
+MS Shell Dlg 2
+MSH_SCROLL_LINES_MSG
+MSH_WHEELSUPPORT_MSG
+MSWHEEL_ROLLMSG
+MS_WINHELP
+Magellan MSWHEEL
+Marlett
+Maroon
+Maximum outline depth exceeded
+MediaPlayer
+Medium Gray
+Member
+Menu Background
+Menu Bar
+Menu Highlight
+Menu Text
+Menu index out of range
+Menu inserted twice
+MenuBar
+MenuItemTextDisabled
+MenuItemTextHot
+MenuItemTextNormal
+MenuItemTextSelected
+Message
+Metafile is not valid
+Metafiles
+Mixed
+Money Green
+More Buttons
+MouseZ
+Msctf.dll
+N&o to All
+Navy
+Ne&twork...
+No ActionBand style unit present in the uses clause.
+No MCI device openeAll files (*.*)|*.*|Wave files (*.wav)|*.wav|Midi files (*.mid)|*.mid|Video for Windows (*.avi)|*.avi
+No default browser is specified
+No help available
+No help keyword specified.
+NoToAll
+NodeData
+None
+Not a solid color brush
+Not enough timers available!Printer is not currently printing
+OEM_CHARSET
+OLE control activation failed*Could not obtain OLE control window handle"Failed to set tab "%s" at index %d Failed to set object at index %d<MultiLine must be True when TabPosition is tpLeft or tpRight
+OLE error %.8x(Variant does not reference an OLE object/Variant does not reference an automation object'Method '%s' not supported by OLE object
+Object Descriptor
+Objects
+Off9ControlItem.Control cannot be set to owning RelativePanel-Control is not a sibling within RelativePanel/Control cannot be positioned relative to itselfLRelativePanel error: Circular dependency detected. Layout could not complete
+OleCreateFontIndirect
+OleCreatePictureIndirect
+OleCreatePropertyFrame
+OleLoadPicture
+Olive=Only CategoryPanels can be inserted into a CategoryPanelGroup
+Open*Can't write to a read-only resource stream.WriteObject called twice for the same instance!Resource %s is of incorrect class
+OpenDialog
+OriginalFilename
+Other
+Out of system resources
+Outline index not found
+Overlay
+PACKAGEINFO
+PACKAGEOPTIONS
+PAN_ALL
+PAN_DOWN
+PAN_DOWNLEFT
+PAN_DOWNRIGHT
+PAN_LEFT
+PAN_LEFTRIGHT
+PAN_RIGHT
+PAN_UP
+PAN_UPDOWN
+PAN_UPLEFT
+PAN_UPRIGHT
+PLATFORMTARGETS
+PREVIEWGLYPH
+Package Library
+PaintBox
+PaintPanel
+Panel
+PanelDisabled
+PanelTextDisabled
+PanelTextNormal
+Parent must be expanded
+ParentDoubleBuffered
+Percent
+PgDn
+PgUp
+Picture:
+PictureLabel
+PicturePanel
+PixelsPerInch
+PopupMenu
+PopupMenuItemTextDisabled
+PopupMenuItemTextHot
+PopupMenuItemTextNormal
+PopupMenuItemTextSelected
+Preview
+PreviewButton
+PreviewForm
+Printer index out of range
+Printer selected is not valid
+Printing in progress
+ProductName
+ProductVersion
+ProgressBar
+Prompt array must not be empty
+Properties
+Purple
+PutObject to undefined item
+RICHED20.DLL
+RICHEDIT20W
+RUSSIAN_CHARSET
+RadioButton
+RadioButton%d
+RadioButtonTextDisabled
+RadioButtonTextFocused
+RadioButtonTextHot
+RadioButtonTextNormal
+RadioButtonTextPressed
+ReBarWindow32
+RebarWindow32
+Regular
+Reset Toolbar
+Reset all usage data?
+Restore
+Retry
+RichEdit line insertion error
+RichEdit20A
+RichEdit20W
+RichEdit30A
+RichEdit30W
+RichEdit41A
+RichEdit41W
+RichEdit50A
+RichEdit50W
+Right
+RightButton
+Row index, %d, out of bounds
+Row%d%Cannot remove shell notification icon%Cannot create shell notification icon"PageControl must first be assigned"%s requires Windows Vista or later %s requires themes to be enabled
+RowHeights
+SBDOWN
+SBDOWNDIS
+SBDOWNDN
+SBLEFT
+SBLEFTDIS
+SBLEFTDN
+SBRIGHT
+SBRIGHTDIS
+SBRIGHTDN
+SBUP
+SBUPDIS
+SBUPDN
+SCROLLBAR
+SHIFTJIS_CHARSET
+SILENT
+SOFTWARE\Microsoft\Windows NT\CurrentVersion\FontSubstitutes
+STATIC
+SYMBOL_CHARSET
+SaveDialog
+Scan line index out of range!Cannot change the size of an icon
+Scanner
+Scroll Bar
+ScrollBar
+ScrollBox
+Scrollbar property out of range
+SearchBox
+Section
+SectionFirst
+SectionLast
+Sections
+Select Directory
+Separator
+Separators are not allowed on categories.
+Sequencer
+Service failed on %s: %s
+Service installed successfully/Service "%s" failed to install with error: "%s"
+SetInputScope
+SetLayeredWindowAttributes
+Shift+
+ShortCutText
+Silver
+Size Type
+Sky Blue
+SmCaptionTextInactive
+SmCaptionTextNormal
+Solid
+SolidHorz
+SolidVert
+Space
+SpeedButton
+SpeedButton\Chevron
+SpinButton
+Splitter
+Standard Style
+Static
+StaticTextDisabled
+StaticTextFocused
+StaticTextHot
+StaticTextNormal
+StatusBar
+StatusPanelTextDisabled
+StatusPanelTextNormal
+StringFileInfo
+Style '%s' already registered#Style class '%s' already registered
+Style '%s' is not registered"Cannot unregister the system style
+Style '%s' not found
+Style class '%s' not found
+Style not registered
+StyleHookClass
+Sub-menu is not in menu
+SubLabel
+SubsetTitle
+SysAnimate32
+SysDateTimePick32
+SysHeader32
+SysLink
+SysListView32
+SysMonthCal32
+SysPager
+SysTabControl32
+SysTreeView32
+System\CurrentControlSet\Control\Keyboard Layouts\%.8x
+TApplication
+TDBEdit
+TDBMemo
+TEXTFILEDLG
+THAI_CHARSET
+TIFF Images
+TOpenPictureDialog
+TURKISH_CHARSET
+Tab index out of bounds0Tab position incompatible with current tab style0Tab style incompatible with current tab position
+TabActive
+TabLeft
+TabRight
+TabTextActiveDisabled
+TabTextActiveHot
+TabTextActiveNormal
+TabTextInactiveDisabled
+TabTextInactiveHot
+TabTextInactiveNormal
+TabTop
+Tabs
+Tahoma
+TaskDialogIndirect
+TaskbarButtonCreated
+TaskbarCreated
+Teal
+Text exceeds memo capacity
+Text not found: "%s"
+TextHeight
+Thumb
+ThumbHorz
+ThumbHorzBoth
+ThumbHorzBottom
+ThumbHorzTop
+ThumbVert
+ThumbVertBoth
+ThumbVertLeft
+ThumbVertRight
+ToggleSwitch
+Too many images3Image dimensions do not match image list dimensions
+ToolBar
+ToolBarGradientBase
+ToolBarGradientEnd
+ToolItemTextDisabled
+ToolItemTextHot
+ToolItemTextNormal
+ToolItemTextSelected
+ToolWindow
+ToolbarWindow32
+TopButton
+TopDescription
+Track
+TrackBar
+TrackHorz
+TrackOff
+TrackOn
+TrackVert
+Translation
+TreeItemTextDisabled
+TreeItemTextFocused
+TreeItemTextHot
+TreeItemTextNormal
+TreeItemTextSelected
+TreeView
+UNINSTALL
+USER32
+UTF-7
+UTF-8
+Unable to Insert Image
+Unable to Replace Image
+Unable to create new column
+Unable to create new item
+Unable to insert a line2The specified directory does not exist. Create it?
+Unable to insert an item
+Unable to load %s
+Unable to load style '%s'
+Unable to load styles: %s
+Unable to save settings9Would you like to reset to the default Priority Schedule?#No OnGetItem event handler assignedVInvalid Colormap this ActionBand requires ColorMaps of type TCustomActionBarColorMapEx,A style named %s has already been registered(A style named %s has not been registered
+Unable to write to %s
+Unchecked
+Unicode
+Unknown error code
+Unsupported clipboard format
+Unsupported stream format
+Untitled
+VCL Style
+VCL Style File)Class '%s' is already registered for '%s'%Class '%s' is not registered for '%s'
+VCL250
+VCL250.BPL
+VCLSTYLE
+VCL_EW
+VCL_NESW
+VCL_NS
+VS_VERSION_INFO
+Value
+Value must be between %d and %d
+Value*A key with the name of "%s" already exists
+VarFileInfo
+VertFrame
+VertSlider
+Videodisc
+Warning
+WaveAudio
+White
+WidthType
+Window
+Window Background
+Window Frame
+Window Text
+WindowTextDisabled
+WindowTextNormal
+Windows
+WndProcPtr%.8X%.8X
+Would you like to delete it?
+X...
+XP Style
+Yellow
+Yes to &All
+YesToAll
+Your application must include either XPStyleActnCtrls, StdStyleActnCtrls or a third party ActionBand style unit in its uses clause(%s parameter in call to %s cannot be nil
+\Control
+\MiscStatus
+\MiscStatus\1
+\SYSTEM\CurrentControlSet\Control\Keyboard Layouts\
+\ToolboxBitmap32
+\Verb
+\Verb\
+_aW\]XZ[^Ydc`VTbUsr
+btnApplyUpdates
+btnAudio
+btnBack
+btnCancel
+btnCancelUpdates
+btnDelete
+btnEdit
+btnEject
+btnFirst
+btnInsert
+btnLast
+btnNext
+btnPause
+btnPlay
+btnPost
+btnPrev
+btnPrior
+btnRecord
+btnRefresh
+btnStep
+btnStop
+btnText
+button
+caption
+categorybuttons
+categorypanelgroup
+checkbox
+checklistbox
+cl3DDkShadow
+cl3DLight
+clActiveBorder
+clActiveCaption
+clBtnFace
+clBtnHighlight
+clBtnShadow
+clBtnText
+clCaptionText
+clGrayText
+clHighlight
+clHighlightText
+clInactiveBorder
+clInactiveCaption
+clInactiveCaptionText
+clInfoBk
+clInfoText
+clMenu
+clMenuText
+clScrollBar
+clWebAliceBlue
+clWebAntiqueWhite
+clWebAquamarine
+clWebAzure
+clWebBeige
+clWebBisque
+clWebBlack
+clWebBlanchedAlmond
+clWebBlue
+clWebBlueViolet
+clWebBrown
+clWebBurlywood
+clWebCadetBlue
+clWebChartreuse
+clWebChocolate
+clWebCoral
+clWebCornFlowerBlue
+clWebCornSilk
+clWebCrimson
+clWebCyan
+clWebDarkBlue
+clWebDarkCyan
+clWebDarkGoldenRod
+clWebDarkGray
+clWebDarkKhaki
+clWebDarkMagenta
+clWebDarkOliveGreen
+clWebDarkOrange
+clWebDarkOrchid
+clWebDarkRed
+clWebDarkSalmon
+clWebDarkSeaGreen
+clWebDarkSlateBlue
+clWebDarkSlategray
+clWebDarkTurquoise
+clWebDarkViolet
+clWebDarkgreen
+clWebDeepPink
+clWebDeepskyBlue
+clWebDimGray
+clWebDodgerBlue
+clWebFirebrick
+clWebFloralWhite
+clWebForestGreen
+clWebGainsboro
+clWebGhostWhite
+clWebGold
+clWebGoldenRod
+clWebGray
+clWebGreen
+clWebGreenYellow
+clWebHoneydew
+clWebHotPink
+clWebIndianRed
+clWebIndigo
+clWebIvory
+clWebKhaki
+clWebLavender
+clWebLavenderBlush
+clWebLawnGreen
+clWebLemonChiffon
+clWebLightBlue
+clWebLightCoral
+clWebLightCyan
+clWebLightGoldenrodYellow
+clWebLightGreen
+clWebLightPink
+clWebLightSalmon
+clWebLightSeaGreen
+clWebLightSkyBlue
+clWebLightSlateGray
+clWebLightSteelBlue
+clWebLightYellow
+clWebLightgrey
+clWebLime
+clWebLimeGreen
+clWebLinen
+clWebMagenta
+clWebMaroon
+clWebMediumAquamarine
+clWebMediumBlue
+clWebMediumOrchid
+clWebMediumPurple
+clWebMediumSeaGreen
+clWebMediumSlateBlue
+clWebMediumSpringGreen
+clWebMediumTurquoise
+clWebMediumVioletRed
+clWebMidnightBlue
+clWebMintcream
+clWebMistyRose
+clWebMoccasin
+clWebNavajoWhite
+clWebNavy
+clWebOldLace
+clWebOlive
+clWebOliveDrab
+clWebOrange
+clWebOrangeRed
+clWebOrchid
+clWebPaleGoldenrod
+clWebPaleGreen
+clWebPaleTurquoise
+clWebPaleVioletRed
+clWebPapayaWhip
+clWebPeachPuff
+clWebPeru
+clWebPink
+clWebPlum
+clWebPowderBlue
+clWebPurple
+clWebRed
+clWebRosyBrown
+clWebRoyalBlue
+clWebSaddleBrown
+clWebSalmon
+clWebSandyBrown
+clWebSeaGreen
+clWebSeashell
+clWebSienna
+clWebSilver
+clWebSkyBlue
+clWebSlateBlue
+clWebSlateGray
+clWebSnow
+clWebSpringGreen
+clWebSteelBlue
+clWebTan
+clWebTeal
+clWebThistle
+clWebTomato
+clWebTurquoise
+clWebViolet
+clWebWheat
+clWebWhite
+clWebWhiteSmoke
+clWebYellow
+clWebYellowGreen
+clWindow
+clWindowFrame
+clWindowText
+clock
+combobox
+comctl32.dll
+commdlg_FindReplace
+commdlg_help
+container
+continue
+controlbar
+curArrow
+curEdit
+curInsert
+curMultiArrow
+curMultiDot
+d2d1.dll
+datanavbuttons
+datepicker
+dd mmmm yyyy
+default
+downbutton
+edit
+en-us
+execute
+explorer
+explorerbar
+flyout
+form
+grid
+groupbox
+header
+hhctrl.ocx
+hint
+imm32.dll
+interrogate
+item
+jjjj
+jjjjj
+jjjjjj
+jjjjjjj
+jjjjjjjj
+kernel32.dll
+layout text
+link
+listbox
+listview
+menu
+menuband
+menubar
+monthcal
+mplayerbuttons
+msctls_hotkey32
+msctls_progress32
+msctls_statusbar32
+msctls_trackbar32
+msctls_updown32
+navigation
+olepro32.dll
+open
+page
+panel
+pause
+popupmenu
+progress
+radiobutton
+rebar
+rundll32.exe
+scrollbar
+searchindicators
+select a date
+separator
+shell32.dll
+shell32.dll,OpenAs_RunDLL %s
+shutdown(Service failed in custom message(%d): %s
+spin
+start
+startpanel
+status
+stop
+tabset
+taskband
+taskbar
+taskdialog
+teditwindow
+text
+textlabel
+textstyle
+tiff
+toggleswitch
+toolbar
+toolbaritem
+tooltip
+tooltips_class32
+trackbar
+traynotify
+treeview
+upbutton
+urlmon.dll
+user32.dll
+vcl250.bpl
+window
+{43826D1E-E718-42EE-BC55-A1E261C37BFE}
+{84BCCD23-5FDE-4CDB-AEA4-AF64B83D78AB}
+{D57C7288-D4AD-4768-BE02-9D969532D960}

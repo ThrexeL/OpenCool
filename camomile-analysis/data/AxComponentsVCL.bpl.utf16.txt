@@ -1,0 +1,1262 @@
+ !"#$%&'()*+,-./012345678
+ $(/
+ &,28>
+ &,28>DJPV\bh
+ ',1
+ *4>HR\fpz
+ +6B
+ ,8E
+ -3O
+ 2016 Microsoft Corporation. All Rights Reserved. BoldSegoe UI BoldVersion 5.54SegoeUI-BoldSegoe is a trademark of the Microsoft group of companies.http://www.microsoft.com/typography/fonts/Microsoft supplied font. You may use this font to create, display and print content as permitted by the license terms, or terms of use, of the Microsoft product, service or content in which this font was included. You may only (i) embed this font in content as permitted by the embedding restrictions included in this font; and (ii) temporarily download this font to a printer or other output device to help print content. Any other use is prohibited.
+ 2016 Microsoft Corporation. All Rights Reserved. Segoe UI SemiboldRegularVersion 5.54SegoeUI-SemiboldSegoe is a trademark of the Microsoft group of companies.http://www.microsoft.com/typography/fonts/Microsoft supplied font. You may use this font to create, display and print content as permitted by the license terms, or terms of use, of the Microsoft product, service or content in which this font was included. You may only (i) embed this font in content as permitted by the embedding restrictions included in this font; and (ii) temporarily download this font to a printer or other output device to help print content. Any other use is prohibited.
+ 2016 Microsoft Corporation. All Rights Reserved. Segoe UIRegularSegoe UI RegularVersion 5.55SegoeUISegoe is a trademark of the Microsoft group of companies.http://www.microsoft.com/typography/fonts/Microsoft supplied font. You may use this font to create, display and print content as permitted by the license terms, or terms of use, of the Microsoft product, service or content in which this font was included. You may only (i) embed this font in content as permitted by the embedding restrictions included in this font; and (ii) temporarily download this font to a printer or other output device to help print content. Any other use is prohibited.
+ 2016-2026 Outbyte Computing Pty Ltd
+ 48<
+ as jointly developed by Ralph Hancock and John Hudson. 
+!$,/;G
+!$,/?O
+!(8aq
+!,15AEINU\d
+!/Q_
+!5I]
+!7;?
+!JM/
+"(.4:@FLRX^djp
+"*2:
+"*2:BJRZbjrz
+"+4=
+".Q]
+"/29
+"6:>
+"HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Microsoft\EdgeUpdate\ClientState\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}"
+"JRZbjrz
+"PPP"
+"VVV"
+#".2
+#'+/
+#'+/37;?CG
+#'+/37;?CG[ks|
+#'+/37;?CG}
+#'+/5;?CGKOi
+#'+3;
+#'+3;C
+#'+4=E
+#'-37;?CGKOW\b|
+#'-37;?CGb}
+#,8A
+#-7C
+#/29
+#/;GS
+#/;GS_
+#32768
+#37;?
+#59=A
+#7;?
+#7;?C
+$$8<@D
+$)08
+$*06<BHNTZ`
+$,4<DLT\dl
+$-6?
+$-N$
+$-W$
+$-^$
+$.8BLV`jt~
+$/CGKO
+$0<H
+$5CGV
+$5CGW
+$6MQ
+$8<@
+$PNG
+% $/7
+% $8AK
+%.2d:%.2d
+%0.0f%%
+%1=I
+%2.0f
+%3.0f%%
+%3.2f
+%3d%%
+%6DHW
+%6DHX
+%9=AE
+%9=AEI
+%Failed to create Edge browser control2The underlying WebView2 control is not initialized2Element cannot be inserted at the current position#Error creating element: %0:s (%1:s)
+%s.png
+&%c$
+&.6>FNV^fnv
+&0:DN
+&0:DNXblv
+&8<@D
+&=HS
+&=JW
+&=Sir{
+&w!&
+&w'&
+'/7?GOW_gow
+'1=<57YK:T*
+'3?K
+'3[g
+'4@L
+'@Xp{
+'AKY
+'AO^
+("%4:s", %0:d, %1:d, %2:d, %3:d)
+(%0:d, %1:d)
+(%0:d, %1:d, %2:d, %3:d)
+(%d, %d)
+('9=A
+(+0123456789:;<=>?@A
+(+5A
+(+6789:;<=>?@ABCDEFG
+(,04
+(,n|
+(-1(7
+(-;(7
+(-D(7
+(.=K/
+(.=L/
+(.]0
+(0;FJ
+(0<@
+(4 0
+(4@L
+(:"(;
+(:)(;)(b
+(>BF
+(BWlu~
+(Q^l
+), to deal in the Layout Logic Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Layout Logic Software, and to permit persons to whom the Layout Logic Software is furnished to do so, subject to the following conditions:
+),23456789:;<=>?@ABC
+)/Neq
+)=AE
+)=Qeim
+)>L0
+)>M0
+)CP]
+)CWg
+)p) )
+)w4)
+)wD)
+*.*.*.*
+*.26
+*06<
+*6BN
+*6BNZfr~
+*9?M1 
+*9?N1 
+*<@DH
+*>BFJ
+*@DH
+*Microsoft Corporatio
++/37
++26>\
++7CO
++8ER_lz
++8ESao|
++9FUbo|
++:@N2!
++:@O2!
++?CG
++?Sg
++cot
+,28@F@L2RX@`f2l
+,9FUcp}
+,:HVdr
+,;AO3"
+,;AP3"
+,;GU
+-17)
+-<BP4#
+-<BQ4#
+-AEI
+-C7(
+-K7#
+-R7'
+.-;.
+.-L.
+.-Z.
+.6>FNV^fnv~
+.;%.='.
+.;'.=(.
+.;).=).
+.?CGK
+.@DHL
+.@J\nx
+.info
+.u+.wT.
+.w'.
+.w;.
+.~tf3
+/$-/
+/$5/
+/$;/
+/-9/
+/-Q/
+/-d/
+/012
+/37;
+/;GS_kw
+/=;/
+/AEIM
+/t/d/T/D/4/$/
+040904E4
+06<B
+0@DHL
+0AEIM
+0BFJN
+0BL^pz
+1*4@
+1,0A
+1.:>
+10<@L
+121l1
+159=
+1CGKO
+1EIMQ
+1EIMQU
+1EVZ
+1M^nr
+1nKrepkoSegoe UI KrepkoLodiaSegoe UI Lodia
+1nSegoe UI Ka
+2 2D2d2
+28>FLR8XF`8flFrx8~
+2<N`r
+2FJN
+37;?
+37;?CGKOSW[
+3:'3
+3?CGKO
+3?DPnz
+3EIMQ
+3kw|
+4:@FLFRX^djpFRX^dv@
+4jpv|
+4lx}
+5"6S6
+5-15
+5-55
+5-95
+59=A
+5;AGMQUY]aeimquy}
+5IMQ
+5NRV
+6.0.0.0
+6:HLz
+6<B6HNT
+6<JN~
+6<Jz~
+6<jj<
+6<pp<
+6>FNV^fnv~
+6JNR
+7#9':#
+7(9+:+<(
+7(92:(
+7)9;:)
+77'79+7:'7
+77(7927:(7
+77)79;7:)7
+7;?Yiy
+7;?m
+7;Oc
+7<"7
+7<)7
+7BGLQVl
+7BMT[
+7BMau
+7BMcy
+7CHTr~
+7EIM
+7EIX
+7EIY
+7FMal
+7FQX_
+7KWc
+7K_c
+7K_cg
+7K_cs
+7K_o
+7K_s
+7K_y
+7Kel
+7Mcg
+7Mc}
+7QX_
+7Qdw
+7Qg}
+7RVZ
+7v17wo7
+7v;7wt7
+7vH7w{7
+8DPjv
+8FJY
+8FJZ
+8T_u
+8V]dkpu
+9(:(;2<(=(
+97'9
+97(9
+97)9
+9=AE
+9=AP
+9DKOSW[
+9DKRY
+9DKaw
+9Norm
+9PTX\`
+9Segoe UI
+9Sfy
+9UY]
+9wZ9
+9wd9
+9wq9
+:(=R\
+:);)b
+:)=R\
+:-;s;
+:7":
+:7':
+:::b
+:>BF
+:>BFJ
+:@:d:
+:@F:LRX^
+:@FLRX^dLRXjpv|LRXjp
+:BJRZbhpx
+:BJRZbjrz
+:CLV
+:NRV
+:R=R\
+:Sj~
+:png
+:v1:wd:
+:v1:wj:
+:v1:wq:
+; FCurrentPPI: 
+; Left: 
+; NewPPI: 
+; Width: 
+;!=#
+;'=(
+;)=)
+;-D;
+;-S;
+;-`;
+;7!;
+;7%;
+;7);
+;?CG
+;W[_
+;wR;
+<$8<@DH
+</CGKOS
+<6JNRVZ
+<7'<
+<7(<
+<7)<
+<<<Obsolete>>
+<AUY]ae
+<HVZ^
+<UnKnown>
+<br/>
+<font height="-15" color="$%0:.8x">%s</font><br/>%s
+<font height="-15" color="$551515">%s</font><br/>%s
+<wq<
+=,7@
+=-1=7)=
+=-C=7(=
+=.6@
+==GS
+=AEI
+=GQ\h
+=Vdr
+=wF=
+>*8<@
+>BFJ
+?/Nfr
+?CGK
+?HQZ
+?IRY
+?ZD@
+@ ,1
+@"17
+@&-N
+@,7AJ
+@-6AJ
+@9AK
+@<GO
+@@@`
+@@@h
+@DHL
+@DHV
+@HPX`hpx
+A=VZ^
+AEIM
+AEIWc
+AOriginalPPI  = 0
+AXANIMATEDIAG20X20GRAY
+AXANIMATEDIAG30X30BLUE
+AXANIMATEDOUGHNUT
+AXANIMATELOADING
+AXANIMATEPROG18X276BLUE
+AXANIMATEPROG9X10GRAY
+AXANIMATETHROBBER
+AXBALLOONHINTCLOSE
+AXBUTTONBLUE
+AXBUTTONDEFAULTWIN10
+AXBUTTONGRAY
+AXBUTTONGREEN
+AXBUTTONGREEN1
+AXBUTTONORANGE
+AXBUTTONPAUSEWIN10
+AXBUTTONRESUMEWIN10
+AXBUTTONSTOPWIN10
+AXCHECKBOXWIN10
+AXCOMBOBOXBUTTONLEFTCUSTOM
+AXCOMBOBOXBUTTONLEFTWIN10
+AXCOMBOBOXBUTTONRIGHTCUSTOM
+AXCOMBOBOXBUTTONRIGHTWIN10
+AXCOMBOBOXREADONLYCUSTOM
+AXCOMBOBOXREADONLYWIN10
+AXCOMBOBOXSIZEGRIPBOTTOMCUSTOM
+AXCOMBOBOXSIZEGRIPBOTTOMWIN10
+AXCOMBOBOXSIZEGRIPTOPCUSTOM
+AXCOMBOBOXSIZEGRIPTOPWIN10
+AXCOMMANDLINK
+AXEDITBORDERCUSTOM
+AXEDITBORDERWIN10
+AXEDITBUTTONCUSTOM
+AXEDITBUTTONWIN10
+AXFONTSEGOUUIBOLD
+AXFONTSEGOUUINORMAL
+AXFONTSEGOUUISEMIBOLD
+AXFORMBANNERCLOSEBTN
+AXFORMBTNCLOSE
+AXFORMBTNMAX
+AXFORMBTNMIN
+AXFORMBTNRESTORE
+AXFORMSIZEGRIP
+AXHEADERBGCUSTOM
+AXHEADERBGWIN10
+AXHEADERSECTIONCUSTOM
+AXHEADERSECTIONWIN10
+AXHEADERSORTARROWCUSTOM
+AXHEADERSORTARROWWIN10
+AXHINTBARCLOSE
+AXHORZSCROLLCUSTOM
+AXHORZSCROLLWIN10
+AXLINKSPANELBGMAINMENU
+AXLINKSPANELBGNARROW
+AXLINKSPANELBGSELECT
+AXLINKSPANELBGWIDE
+AXLINKSPANELBTNMAINMENU
+AXLINKSPANELBTNSEARCH
+AXLINKSPANELBTNSEARCHCLOSE
+AXLINKSPANELMAINMENUARROW
+AXLINKSPANELSLIDERBTNBACK
+AXLINKSPANELSLIDERICONLEFT
+AXLINKSPANELSLIDERICONRIGHT
+AXLISTITEMBGCUSTOM
+AXLISTITEMBGWIN10
+AXMENUBULLET
+AXMENUBULLETFRAME
+AXMENUCHECK
+AXMENUCHECKFRAME
+AXMENUSEPARATOR
+AXPAGECONTROLARROW
+AXPAGECONTROLFLASH
+AXPAGECONTROLLEFT
+AXPAGECONTROLLEFTDEFCUSTOM
+AXPAGECONTROLLEFTDEFWIN10
+AXPAGECONTROLRIGHT
+AXPAGECONTROLRIGHTDEFCUSTOM
+AXPAGECONTROLRIGHTDEFWIN10
+AXPAGECONTROLSPLIT
+AXPAGECONTROLSPLITCUSTOM
+AXPAGECONTROLSPLITWIN10
+AXPAGECONTROLTABCLOSEBTN
+AXPAGECONTROLTABINACTIVECUSTOM
+AXPAGECONTROLTABINACTIVEWIN10
+AXPAGECONTROLTABS
+AXPAGECONTROLTABSCLOSEACTIVE
+AXPAGECONTROLTABSCLOSEINACTIVE
+AXPROGRESSBARCUSTOM
+AXPROGRESSBARCUSTOMBG
+AXPROGRESSBARCUSTOMBLUE
+AXPROGRESSBARCUSTOMBLUEBG
+AXPROGRESSBARCUSTOMBLUELABELS"AXPROGRESSBARCUSTOMBLUEPERCENTSIGN
+AXPROGRESSBARCUSTOMDARKBLUE
+AXPROGRESSBARCUSTOMDARKBLUEBG
+AXPROGRESSBARCUSTOMLABELS
+AXPROGRESSBARCUSTOMPERCENTSIGN
+AXPROGRESSBARW10
+AXPROGRESSBARW10BG
+AXPROGRESSCIRCLECOMPLETED
+AXPROGRESSCIRCLEERROR%AXPROGRESSCIRCLEPERCENTSIGN_ABS8_BLUE&AXPROGRESSCIRCLEPERCENTSIGN_ABS8_GREEN$AXPROGRESSCIRCLEPERCENTSIGN_ABS8_RED AXPROGRESSCIRCLEPERCENTSIGN_BLUE!AXPROGRESSCIRCLEPERCENTSIGN_GREEN
+AXPROGRESSCIRCLEWAITING
+AXRADIOBUTTONWIN10
+AXRATINGBARLINEWIN10
+AXRATINGICON
+AXRATINGSOLIDLINE
+AXRATINGSOLIDLINEDOT
+AXSEARCHSTATUSBARSTART
+AXSEARCHSTATUSBARSTOP
+AXSYSMENUCLOSE
+AXSYSMENUMAXIMIZE
+AXSYSMENUMINIMIZE
+AXSYSMENURESTORE
+AXTABCONTROLPROGRESS
+AXTABCONTROLSCROLLBTNBG
+AXTABCONTROLSCROLLICONDOWN
+AXTABCONTROLSCROLLICONUP
+AXTABCONTROLTABITEMS
+AXTABCONTROLTABSBG
+AXTHUMBBARHOR
+AXTHUMBBARVER
+AXTOGGLEBAR
+AXTOGGLEPOINT AXTOOLBARGRADIENTBACKGROUNDWIN10
+AXTOOLBARGRADIENTBUTTONWIN10
+AXTOOLBARGRADIENTCHECKEDWIN10
+AXTOOLBARGRADIENTHOVER
+AXTOOLBARGRADIENTSPLITTER
+AXTOOLBARGRAYBUTTON
+AXTOOLBARGRAYSPLITTER
+AXTOOLBARSYSTEMBUTTONLEFTWIN10
+AXTOOLBARSYSTEMBUTTONRIGHTWIN10
+AXTOOLBARSYSTEMBUTTONWIN10
+AXTOOLBARSYSTEMCHECKEDWIN10
+AXTOOLBARSYSTEMSPLITTER
+AXTRACKBARBOTHHOR
+AXTRACKBARBOTHVER
+AXTRACKBARDOWN
+AXTRACKBARLEFT
+AXTRACKBARRIGHT
+AXTRACKBARUP
+AXTREEVIEWEXPANDERCUSTOM
+AXTREEVIEWEXPANDERWIN7
+AXUPDOWNBUTTONCUSTOM
+AXUPDOWNBUTTONWIN10
+AXVERTSCROLLCUSTOM
+AXVERTSCROLLWIN10
+AXWATERMARKIMAGE
+AX_ANIM_DOWNLOAD_ANIMATE
+AX_ANIM_VIDEO_BAR_FULLSCR_OFF
+AX_ANIM_VIDEO_BAR_FULLSCR_ON
+AX_ANIM_VIDEO_BAR_PAUSE
+AX_ANIM_VIDEO_BAR_PLAY
+AX_ANIM_VIDEO_PLAY
+AX_ANIM_VIDEO_POS_BAR_BG
+AX_ANIM_VIDEO_POS_BAR_DOWNLOAD
+AX_ANIM_VIDEO_POS_BAR_FG
+AX_ANIM_VIDEO_POS_BAR_GHOST
+AX_ANIM_VIDEO_POS_BAR_PTR
+AX_ANIM_VIDEO_REPLAY
+A]ciouy}
+Aborted
+Abstract error
+AccessDenied
+Application\
+Arial
+Auto
+Auto: %3d px
+AxComponentsVCL
+AxComponentsVCL Run-Time Package
+AxComponentsVCL.bpl
+AxFontSegouUIBold
+AxFontSegouUINormal
+AxFontSegouUISemiBold
+AxWatermarkImage
+B"3@qE
+B"5@qE
+B?O[
+BJSb
+BPTX
+BRB{B
+C>P`
+CALIBRATE
+CGKX
+CQD{D
+CQUY
+CW[_cg
+Can't assign to control
+Can't set property: 
+Cannot register a nil provider
+Cannot write to file "%0:s". Please check write permissions and amount of free disk space.
+Check Instance
+Class %s initialize after destroing LoadManager
+Click
+Comments
+CompanyName
+CompareBrowserVersions
+Components Package
+Components VCL RunTime Package
+Connection: keep-alive
+Copyright 
+CreateCoreWebView2Environment
+CreateCoreWebView2EnvironmentWithOptions
+CreateTextServices
+Creating colors without initialization styles
+Creating font without initialization styles
+Creating window in nonmain thread
+D;UY]
+DEFGHIJKLMNOPQRSTUVWXY
+DESCRIPTION
+DHLP
+DRVZ
+Declare PPI for bitmap
+Def.ini
+DefProjectAfter.ini
+DefProjectBefore.ini
+Define param action
+Destination column contains external parts
+Destination row contains external parts
+Destroing form in modal mode
+Download failed: %0:s.
+Drawing empty graphic object
+E1?W
+ECWg
+EDEtE
+EDIT
+EF!HJ#MN&QU(W\-^^3be4gh8y}:
+EFGHIJKLMNOPQRSTUVWXYZ[
+EXCEPT
+EXPANDERBUTTON
+Empty buffer
+EmptyWorkingSet
+EnumDeviceDrivers
+EnumProcessModules
+EnumProcesses
+Error create WinClass instance %0:s of %1:s
+Error init GDI+
+F-FF
+F/Mco
+FVZ^
+File "%0:s" does not exist.
+FileDescription
+FileNotFound
+FileVersion
+FloatNotifySink
+Floppy
+FontFamilyNotFound
+FontStyleNotFound
+GQYa
+GSXd
+GdiplusNotInitialized
+GenericError
+GetCoreWebView2BrowserVersionString
+GetDeviceDriverBaseNameA
+GetDeviceDriverBaseNameW
+GetDeviceDriverFileNameA
+GetDeviceDriverFileNameW
+GetMappedFileNameA
+GetMappedFileNameW
+GetModuleBaseNameA
+GetModuleBaseNameW
+GetModuleFileNameExA
+GetModuleFileNameExW
+GetModuleInformation
+GetProcessMemoryInfo
+H *0
+H*2:E
+H/7?
+HEADERBUTTON
+HYPERLINK
+Host: %s
+I37;?
+IBFJN
+IJKLMNOPQRSTUVWXYZ[\]^_
+IMQU
+IMQUY
+IMQ_
+IMarkupServices not available
+IMarkupServices2 not available-Find must be called prior to calling FindNext-Two behaviors (%s, %s) found for one URL (%s)
+IUZf
+IW%IY'IZ'I[
+IW&IY(IZ(I[
+IW'IY)IZ)I[
+I\!I`RIu-Iv
+I\%I`HIu4Iv
+I\)I`;Iu=Iv)Iw
+InitCommonControlsEx
+InitializeProcessForWsWatch
+InsufficientBuffer
+InternalName
+Internet Explorer_Server
+Invalid Container
+Invalid form hide modal order
+Invalid service provider GUID)%s only supports sinking of method calls!#%s.WebBrowser property not assignedFCannot activate an edit designer (%s) when there is no active document&Attempting to hook child windows twice
+InvalidParameter
+IwyI
+J<wd<
+J@J`
+JNRVZ
+J]gs
+K";@
+K"=@
+K)7O
+KU[agmquy}
+KW\h
+KY]a
+Kagmsy}
+Kntz
+L'48<
+L<wZ<
+LOCKEDIMAGE
+Layout Logi
+Layout Logic Softwar
+LegalCopyright
+LegalTrademarks
+Legal_policy_statement
+LoadIconWithScaleDown
+Loading...
+Lucida Console
+M37;?
+M>BFJ
+MAINICON
+MEIBIG
+MEICANTCONTINUE
+MEICLOSE
+MEICONTINUE
+MEIPLWAIT
+MEIPRINT
+MEIRESTART
+MEISAVE
+MEISEND
+MEISEND32
+MEISHOW
+MS Sans Serif
+MY^j
+Marlett
+MediaControl not initialized
+MediaPosition not initialized
+Message dialog not from the main thread
+Microsoft\EdgeWebView\
+Microsoft\Edge\
+Msctf.dll
+Msftedit.dll
+Multiselect is not enabled0%s.FinishPos must be set before calling FindText
+NegretaSegoe UI Negretat
+No Grid style
+No LinksPanel BG style
+No LinksPanel Watermark style
+No ProgressCircle style
+No Rating style
+No ToolBar style
+No button style
+No markup services availableAStartPos, FinishPos and InsertPos must be set before calling Move'%s.CreateBehavior failed with error: %s
+No page loaded
+No progressbar style
+No search string specifiedDBoth StartPos and FinishPos must be set before calling InsertElement.StartPos must be set before calling InsertTextAStartPos, FinishPos and InsertPos must be set before calling Copy
+No type info!
+Normalob
+Not empty destination
+NotImplemented
+NotTrueTypeFont
+Nothing
+O]ae
+ObjectBusy
+OriginalFilename
+OutOfMemory
+Outbyte
+Outbyte Video Component
+P$1>
+P%2?
+P(3>
+P,9=A
+PACKAGEINFO
+PACKAGEOPTIONS
+PLATFORMTARGETS
+PSAPI.dll
+Page index (%0:d) out of range!
+Part of Outbyte Programs
+Permission is hereby granted, free of charge, to any person obtaining a copy of the OpenType Layout logic for Biblical Hebrew and associated documentation files (the
+PixelFormat <> pf32bit
+PixelFormat16bppARGB1555
+PixelFormat16bppGrayScale
+PixelFormat16bppRGB555
+PixelFormat16bppRGB565
+PixelFormat1bppIndexed
+PixelFormat24bppRGB
+PixelFormat32bppARGB
+PixelFormat32bppPARGB
+PixelFormat32bppRGB
+PixelFormat48bppRGB
+PixelFormat4bppIndexed
+PixelFormat64bppARGB
+PixelFormat64bppPARGB
+PixelFormat8bppIndexed
+PixelFormatAlpha
+PixelFormatCanonical
+PixelFormatExtended
+PixelFormatGDI
+PixelFormatIndexed
+PixelFormatMax
+PixelFormatPAlpha
+PixelFormatUndefined
+Press
+ProductName
+ProductVersion
+Property "%s" is not supported.
+PropertyNotFound
+PropertyNotSupported
+PropertyTagArtist
+PropertyTagBitsPerSample
+PropertyTagCellHeight
+PropertyTagCellWidth
+PropertyTagChrominanceTable
+PropertyTagColorMap
+PropertyTagColorTransferFunction
+PropertyTagCompression
+PropertyTagCopyright
+PropertyTagDateTime
+PropertyTagDocumentName
+PropertyTagDotRange
+PropertyTagEquipMake
+PropertyTagEquipModel
+PropertyTagExifAperture
+PropertyTagExifBrightness
+PropertyTagExifCfaPattern
+PropertyTagExifColorSpace
+PropertyTagExifCompBPP
+PropertyTagExifCompConfig
+PropertyTagExifDTDigSS
+PropertyTagExifDTDigitized
+PropertyTagExifDTOrig
+PropertyTagExifDTOrigSS
+PropertyTagExifDTSubsec
+PropertyTagExifExposureBias
+PropertyTagExifExposureIndex
+PropertyTagExifExposureProg
+PropertyTagExifExposureTime
+PropertyTagExifFNumber
+PropertyTagExifFPXVer
+PropertyTagExifFileSource
+PropertyTagExifFlash
+PropertyTagExifFlashEnergy
+PropertyTagExifFocalLength
+PropertyTagExifFocalResUnit
+PropertyTagExifFocalXRes
+PropertyTagExifFocalYRes
+PropertyTagExifIFD
+PropertyTagExifISOSpeed
+PropertyTagExifInterop
+PropertyTagExifLightSource
+PropertyTagExifMakerNote
+PropertyTagExifMaxAperture
+PropertyTagExifMeteringMode
+PropertyTagExifOECF
+PropertyTagExifPixXDim
+PropertyTagExifPixYDim
+PropertyTagExifRelatedWav
+PropertyTagExifSceneType
+PropertyTagExifSensingMethod
+PropertyTagExifShutterSpeed
+PropertyTagExifSpatialFR
+PropertyTagExifSpectralSense
+PropertyTagExifSubjectDist
+PropertyTagExifSubjectLoc
+PropertyTagExifUserComment
+PropertyTagExifVer
+PropertyTagExtraSamples
+PropertyTagFillOrder
+PropertyTagFrameDelay
+PropertyTagFreeByteCounts
+PropertyTagFreeOffset
+PropertyTagGamma
+PropertyTagGpsAltitude
+PropertyTagGpsAltitudeRef
+PropertyTagGpsDestBear
+PropertyTagGpsDestBearRef
+PropertyTagGpsDestDist
+PropertyTagGpsDestDistRef
+PropertyTagGpsDestLat
+PropertyTagGpsDestLatRef
+PropertyTagGpsDestLong
+PropertyTagGpsDestLongRef
+PropertyTagGpsGpsDop
+PropertyTagGpsGpsMeasureMode
+PropertyTagGpsGpsSatellites
+PropertyTagGpsGpsStatus
+PropertyTagGpsGpsTime
+PropertyTagGpsIFD
+PropertyTagGpsImgDir
+PropertyTagGpsImgDirRef
+PropertyTagGpsLatitude
+PropertyTagGpsLatitudeRef
+PropertyTagGpsLongitude
+PropertyTagGpsLongitudeRef
+PropertyTagGpsMapDatum
+PropertyTagGpsSpeed
+PropertyTagGpsSpeedRef
+PropertyTagGpsTrack
+PropertyTagGpsTrackRef
+PropertyTagGpsVer
+PropertyTagGrayResponseCurve
+PropertyTagGrayResponseUnit
+PropertyTagGridSize
+PropertyTagHalftoneDegree
+PropertyTagHalftoneHints
+PropertyTagHalftoneLPI
+PropertyTagHalftoneLPIUnit
+PropertyTagHalftoneMisc
+PropertyTagHalftoneScreen
+PropertyTagHalftoneShape
+PropertyTagHostComputer
+PropertyTagICCProfile
+PropertyTagICCProfileDescriptor
+PropertyTagImageDescription
+PropertyTagImageHeight
+PropertyTagImageTitle
+PropertyTagImageWidth
+PropertyTagInkNames
+PropertyTagInkSet
+PropertyTagJPEGACTables
+PropertyTagJPEGDCTables
+PropertyTagJPEGInterFormat
+PropertyTagJPEGInterLength
+PropertyTagJPEGLosslessPredictors
+PropertyTagJPEGPointTransforms
+PropertyTagJPEGProc
+PropertyTagJPEGQTables
+PropertyTagJPEGQuality
+PropertyTagJPEGRestartInterval
+PropertyTagLoopCount
+PropertyTagLuminanceTable
+PropertyTagMaxSampleValue
+PropertyTagMinSampleValue
+PropertyTagNewSubfileType
+PropertyTagNumberOfInks
+PropertyTagOrientation
+PropertyTagPageName
+PropertyTagPageNumber
+PropertyTagPaletteHistogram
+PropertyTagPhotometricInterp
+PropertyTagPixelPerUnitX
+PropertyTagPixelPerUnitY
+PropertyTagPixelUnit
+PropertyTagPlanarConfig
+PropertyTagPredictor
+PropertyTagPrimaryChromaticities
+PropertyTagPrintFlags
+PropertyTagPrintFlagsBleedWidth
+PropertyTagPrintFlagsBleedWidthScale
+PropertyTagPrintFlagsCrop
+PropertyTagPrintFlagsVersion
+PropertyTagREFBlackWhite
+PropertyTagResolutionUnit
+PropertyTagResolutionXLengthUnit
+PropertyTagResolutionXUnit
+PropertyTagResolutionYLengthUnit
+PropertyTagResolutionYUnit
+PropertyTagRowsPerStrip
+PropertyTagSMaxSampleValue
+PropertyTagSMinSampleValue
+PropertyTagSRGBRenderingIntent
+PropertyTagSampleFormat
+PropertyTagSamplesPerPixel
+PropertyTagSoftwareUsed
+PropertyTagStripBytesCount
+PropertyTagStripOffsets
+PropertyTagSubfileType
+PropertyTagT4Option
+PropertyTagT6Option
+PropertyTagTargetPrinter
+PropertyTagThreshHolding
+PropertyTagThumbnailArtist
+PropertyTagThumbnailBitsPerSample
+PropertyTagThumbnailColorDepth
+PropertyTagThumbnailCompressedSize
+PropertyTagThumbnailCompression
+PropertyTagThumbnailCopyRight
+PropertyTagThumbnailData
+PropertyTagThumbnailDateTime
+PropertyTagThumbnailEquipMake
+PropertyTagThumbnailEquipModel
+PropertyTagThumbnailFormat
+PropertyTagThumbnailHeight
+PropertyTagThumbnailImageDescription
+PropertyTagThumbnailImageHeight
+PropertyTagThumbnailImageWidth
+PropertyTagThumbnailOrientation
+PropertyTagThumbnailPhotometricInterp
+PropertyTagThumbnailPlanarConfig
+PropertyTagThumbnailPlanes
+PropertyTagThumbnailPrimaryChromaticities
+PropertyTagThumbnailRawBytes
+PropertyTagThumbnailRefBlackWhite
+PropertyTagThumbnailResolutionUnit
+PropertyTagThumbnailResolutionX
+PropertyTagThumbnailResolutionY
+PropertyTagThumbnailRowsPerStrip
+PropertyTagThumbnailSamplesPerPixel
+PropertyTagThumbnailSize
+PropertyTagThumbnailSoftwareUsed
+PropertyTagThumbnailStripBytesCount
+PropertyTagThumbnailStripOffsets
+PropertyTagThumbnailTransferFunction
+PropertyTagThumbnailWhitePoint
+PropertyTagThumbnailWidth
+PropertyTagThumbnailYCbCrCoefficients
+PropertyTagThumbnailYCbCrPositioning
+PropertyTagThumbnailYCbCrSubsampling
+PropertyTagTileByteCounts
+PropertyTagTileLength
+PropertyTagTileOffset
+PropertyTagTileWidth
+PropertyTagTransferFuncition
+PropertyTagTransferRange
+PropertyTagTypeASCII
+PropertyTagTypeByte
+PropertyTagTypeLong
+PropertyTagTypeRational
+PropertyTagTypeSLONG
+PropertyTagTypeSRational
+PropertyTagTypeShort
+PropertyTagTypeUndefined
+PropertyTagWhitePoint
+PropertyTagXPosition
+PropertyTagXResolution
+PropertyTagYCbCrCoefficients
+PropertyTagYCbCrPositioning
+PropertyTagYCbCrSubsampling
+PropertyTagYPosition
+PropertyTagYResolution
+QueryWorkingSet
+R"=@NE
+R"@@qE
+RI"=I@NIE
+RI"@I@qIE
+RI"BI@
+RICHEDIT50W
+RZ^bfjns
+Range: bytes=%u-
+Removing control while align
+S*<M
+S-?P
+S[_cgkot
+S[_cgkou
+Saei
+Save the current file?0Operation not supported by Edge WebView2 control
+ScrollHeight
+ScrollLeft
+ScrollTop
+ScrollWidth
+Segoe UI
+Segoe UI Semibold
+Segoe UI T
+Segoe UI t
+Shell_TrayWnd
+Sourcse size(cx: %d; cy: %d) <> Dest size(cx: %d; cy: %d)
+StringFileInfo
+SubC
+SysPager
+SysShadow
+SysTreeView32
+T$2X
+T$>L
+T$>LPT
+T$>LZ
+T$>LZ^b
+T159=
+T159=A
+TAxBitmap.OriginalPPI  < SCREEN_DPI_USER_DEFAULT
+TBFJN
+TFjk
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.NegritaSegoe UI NegritaLihavoituSegoe UI LihavoituGrasSegoe UI GrasF
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.NormaaliNorm
+TMADEXCEPT
+TMECONTACTFORM
+TMEDETAILSFORM
+TMESCRSHOTFORM
+T\`dhlpv
+T\`dhlp{
+Tahoma
+TaskDialogIndirect
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Layout Logic Software.
+The following license, based on the MIT license (http://en.wikipedia.org/wiki/MIT_License), applies to the OpenType Layout logic for Biblical Hebrew
+The page you are working on is in flow layout mode, and objects will be arranged top-to-bottom as in a word processing document.
+The page you are working on is in grid layout mode, and objects will be arranged using absolute (x and y) coordinates.
+To use absolute (x and y) positioning, change the pageLayout property of the DOCUMENT to GridLayout
+To use flow layout (top to bottom, as in a word processing document), change the pageLayout property of the DOCUMENT to FlowLayout.Attempting to attach behavior on a nil element#%s Factory property is not assigned
+Toggle
+ToolbarWindow32
+Total:
+Translation
+TrayNotifyWnd
+TryGetPngInfo Except:
+TryGetValue Except:
+UI'U
+UI,U
+UI3U
+UW;UX
+UW;UYRUZMU[9U\RU](U
+UW;UYRUZRU[;U\RU]'U
+UYRUZFU[7U\RU])U
+U]aeimq|
+Unable to find Windows Media library. Please see <a href="http://windows.microsoft.com/en-us/windows/windows-media-player">the Microsoft site</a> for the latest Windows Media version.
+Unknown string
+Unknown type
+UnknownImageFormat
+Unsupported AnimationType (%d)
+UnsupportedGdiplusVersion
+UseStyleColor
+User-Agent: Outbyte Video Component
+V,<L
+V/?O
+VS_VERSION_INFO
+V\bjpjv\|
+V^bfjnr}
+ValueOverflow
+VarFileInfo
+W!Y#Z#[
+W"Y$Z$[
+W&Y(Z([
+W'Y)Z)[
+W/YBZB[/\B]
+W6YKZK[6\K]#
+W;YRZM[9\R](
+WM_BG_FINISH_2839CE02-0AE6-4254-8671-851A0C7C1518
+WM_GRAPH_EVENT_2839CE02-0AE6-4254-8671-851A0C7C1518
+WM_VIDEO_CMD_41DC971E-E21A-4EA6-A3FF-C4766C17341F
+WW:WW
+WebView
+WebView2Loader.dll
+Weight
+Weight : %3d
+Win32Error
+WorkerW
+WrongState
+YRZF[7\R])
+\%`Hu4v
+\)`;u=v)w
+\CRaeim
+\DHLZ
+\Km|
+^bfjn
+_J&-W
+_R`M
+`Bu#v
+`Bu$v
+`Ku(v
+`Ku)v
+aSlideAction
+about:blank
+b-Nb
+b-Wb
+b-^b
+b7KOS
+b<c<
+b=QUY
+back
+bds.exe
+bhnv|
+bottom
+c-Nc
+cannot create folder <%0:s>
+center
+cmd /C mklink /d "%s" "%s"
+cmd /C reg add %s /v EBWebView /t REG_SZ /d "%s\%s\%s" /f
+cmd /C reg delete %s /f
+cmd /C rmdir "%s"
+color
+comctl32.dll
+d$=;$
+d%MM
+d*MM 
+d/MM#
+dc-^c
+dhlptx|
+e#7;?
+e$=+$
+e;Oc
+errorCharacter
+errorCode
+errorLine
+errorMessage
+errorUrl
+fedSegoe UI fedFettSegoe UI Fet
+flrx~x
+font
+hD]ae
+height
+hint
+href
+i%9MY
+i';O[
+ijhg
+in4pw:y
+indent-bottom
+indent-top
+inherited
+jikmln
+jjjj
+jjjjj
+jjjjjj
+jjjjjjj
+jjjjjjjj
+jmLai
+lNormaleStandaardNormaln
+len(AValues) <> len(AExts)
+link
+lneNavadnoArrunta
+margin
+mnlk
+module
+msctls_statusbar32
+name
+nnnnnn
+no active window
+nobr
+normalStandar
+o/=;/
+oqprsutvw
+padding
+please check your internet connection and try again (error code - %0:d)
+position
+rGrassettoSegoe UI GrassettoVetSegoe UI VetHalvfetSegoe UI HalvfetPogrubionySegoe UI PogrubionyNegritoSegoe UI Negrit
+rSegoe UI F
+riched20.dll
+rounding
+sc-Wc
+srqp
+teditwindow
+text
+type
+u+wT
+u2v2w2
+u:Sj~
+user32.dll
+v'wP
+v'wX
+v,w[
+v,we
+v1wj
+v1wq
+v2w2
+v;wt
+vHw{
+vertical-block-align
+w:Sj~
+x/=;/
+x59=A
+xAEIb
+xwzaz
+xzy{}|
+y$8<@
+y0AEIM
+y0DHLP
+y3:#3
+yz4}
+y{ ~
+zyxwvut
+{)w')
+{43826D1E-E718-42EE-BC55-A1E261C37BFE}
+{=-R=7'=
+{>BF`
+{D57C7288-D4AD-4768-BE02-9D969532D960}
+|3:%3
+}$0<
+};Ma

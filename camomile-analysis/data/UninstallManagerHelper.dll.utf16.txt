@@ -1,0 +1,796 @@
+ 2016-2026 Outbyte Computing Pty Ltd
+%0:s: Unsupported command
+%csidl23%
+%d.%d.%d.%d
+%s %s
+%s (%s) = "%s"
+%s%s%s: %d%s%s
+%s%s.mum
+%s: %d.%d
+%s: %s
+%s="%s"
+%s=%s
+%sCompMgmtLauncher.exe
+%sOptionalFeatures.exe
+%sServicing\Packages
+%sSysocmgr.exe
+%s\%s=%d
+%s\Command
+(x32)
+(x64)
+)"%s" DOMImplementation already registered
+*.mum
+*.pf
+--------------------------------------------------------------------------------
+.air
+.bat
+.cmd
+.com
+.exe
+.hta
+.jar
+.lnk
+.msi
+.vbe
+.vbs
+.vbscript
+.wsf
+/i:%windir%\inf\sysoc.inf
+040904E4
+1.x 
+6.3.0.6
+: 0x
+<?xml 
+======]
+ACKCUC5C
+ARPLink
+AVersion: %d
+AccessTop
+AccessUtil
+ActionCenter.Read
+Add Program: %s (%s)
+Add Registry Update: %s (%s)
+Add Vista Update: %s
+AddonsManager
+All Updates: %d
+Another installation is in progress
+AppID
+Applications
+AppxSignature.p7x
+Architecture:   %s
+BEACON
+Begin update system ARP Cache.
+CALIBRATE
+CLSID
+CLSID\
+Calc
+Camomile
+Can't get desktop folder
+CharMap
+CheckCanRemove finished successfully
+Checking files can be removed...
+Checking total size...
+Choosing component engine
+Classes
+Client-EmbeddedBootExp
+Client-EmbeddedLogon
+Client-EmbeddedShellLauncher
+Client-UnifiedWriteFilter
+ClientForNFS-Infrastructure
+Clipbook
+Comments
+CommonFilesDir
+CompanyName
+Components
+ConflictFolder
+Console: "%0:s"
+Contact
+ContextMenuManager
+Copyright 
+CostFinalize
+CostInitialize
+CreateToolhelp32Snapshot
+Critical Update
+Critical Update for Microsoft Windows (%s)
+CurrentState
+DISM.exe /Online /Apply-Unattend:"%0:s"
+DISM.exe /Online /English /Get-Features /Format:Table
+DISM.exe /Online /Remove-Package /PackageName:%0:s
+DLL.Lock:Features.Add
+DLL.Lock:Features.Clear
+DLL.UnLock:Features.Clear
+DLL.Unlock:Features.Add
+DOMVendorDesc
+DVCLAL
+DeepDiskCleaner
+Delete Program: %s (%s)
+Deskpaper
+Detect changes in location "%s".
+Detected Updates: %d
+DirectPlay
+Directory
+DirectoryServices-ADAM-Client
+Disable Pending
+Disabled
+DiskDefrag.Scheduled.AutoDefrag
+DiskExplorer
+DisplayIcon
+DisplayName
+DisplayName_Localized
+DisplayVersion
+Drive
+DuplicateFileFinder
+EXCEPT
+EdgeCP-amd64
+Edition:        %s
+Enable Pending
+Enabled
+End update system ARP Cache.
+Entering DoForceRemove
+Error invalid handle
+Error while load bitmap %s (%s):%s
+Error: 
+EstimatedSize
+FItemExe for (%0:s): %1:s
+FaxServicesClientPackage
+FaxServicesUltimate
+Feature State
+Feature enabled %s (%d)
+Fetching error
+FileAndPrint
+FileCost
+FileDescription
+FileName cannot be blank
+FileVersion
+Folder
+Freecell
+G4G]G
+Games
+General.Analytics.GASendFirstStart
+General.Analytics.GAUserCountryCode
+General.Analytics.NotSendInfo
+GetTickCount64
+Getting TMManager...
+HARDWARE
+HKEY_CLASSES_ROOT\
+HKEY_CLASSES_ROOT\%s\CLSID\
+HKEY_CLASSES_ROOT\%s\OpenWithList\
+HKEY_CLASSES_ROOT\%s\OpenWithList\%s\
+HKEY_CLASSES_ROOT\%s\OpenWithProgIds\
+HKEY_CLASSES_ROOT\%s\shellex\ContextMenuHandlers\
+HKEY_CLASSES_ROOT\%s\shellex\ContextMenuHandlers\%s\
+HKEY_CLASSES_ROOT\AppID\
+HKEY_CLASSES_ROOT\Applications\
+HKEY_CLASSES_ROOT\CLSID\
+HKEY_CLASSES_ROOT\CLSID\%s\InProcServer32\
+HKEY_CLASSES_ROOT\CLSID\%s\LocalServer32\
+HKEY_CURRENT_USER\Software\
+HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\App Paths\
+HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\RunServices\
+HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run\
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\Folders\
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\SharedDLLs\
+HKEY_LOCAL_MACHINE\Software\
+HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\App Paths\
+HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\RunServices\
+HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run\
+Heap32First
+Heap32ListFirst
+Heap32ListNext
+Heap32Next
+Hearts
+HelpLink
+HelpTelephone
+Hotfix
+Hotfix for Microsoft Windows (%s)
+ICON_DEF_VISTA_LARGE
+ICON_DEF_VISTA_SMALL
+ICON_DEF_XP_LARGE
+ICON_DEF_XP_SMALL
+ICON_DISABLED
+ICON_ENABLED
+ICON_FEATURE_ACTIVATION
+ICON_FEATURE_APPS
+ICON_FEATURE_APPXS
+ICON_FEATURE_DEF
+ICON_FEATURE_DOTNET
+ICON_FEATURE_FAX
+ICON_FEATURE_GADGETS
+ICON_FEATURE_GAMES
+ICON_FEATURE_IE
+ICON_FEATURE_IIS
+ICON_FEATURE_INDEXING
+ICON_FEATURE_MEDIA
+ICON_FEATURE_MESSENGER
+ICON_FEATURE_NETWORK
+ICON_FEATURE_OUTLOOK
+ICON_FEATURE_PRINTING
+ICON_FEATURE_TABLETPC
+ICON_FEATURE_XPS
+IDOMNode required.Attributes are not supported on this node type
+IEAccess
+IIS-ASP
+IIS-ASPNET
+IIS-ASPNET45
+IIS-ApplicationDevelopment
+IIS-ApplicationInit
+IIS-BasicAuthentication
+IIS-CGI
+IIS-CertProvider
+IIS-ClientCertificateMappingAuthentication
+IIS-CommonHttpFeatures
+IIS-CustomLogging
+IIS-DefaultDocument
+IIS-DigestAuthentication
+IIS-DirectoryBrowsing
+IIS-FTPExtensibility
+IIS-FTPServer
+IIS-FTPSvc
+IIS-HealthAndDiagnostics
+IIS-HostableWebCore
+IIS-HttpCompressionDynamic
+IIS-HttpCompressionStatic
+IIS-HttpErrors
+IIS-HttpLogging
+IIS-HttpRedirect
+IIS-HttpTracing
+IIS-IIS6ManagementCompatibility
+IIS-IISCertificateMappingAuthentication
+IIS-IPSecurity
+IIS-ISAPIExtensions
+IIS-ISAPIFilter
+IIS-LegacyScripts
+IIS-LegacySnapIn
+IIS-LoggingLibraries
+IIS-ManagementConsole
+IIS-ManagementScriptingTools
+IIS-ManagementService
+IIS-Metabase
+IIS-NetFxExtensibility
+IIS-NetFxExtensibility45
+IIS-ODBCLogging
+IIS-Performance
+IIS-RequestFiltering
+IIS-RequestMonitor
+IIS-Security
+IIS-ServerSideIncludes
+IIS-StaticContent
+IIS-URLAuthorization
+IIS-WMICompatibility
+IIS-WebDAV
+IIS-WebServer
+IIS-WebServerManagementTools
+IIS-WebServerRole
+IIS-WebSockets
+IIS-WindowsAuthentication
+IconIndex
+InboxGames
+IndexSrv_System
+Indexing-Service-Package
+Inf\
+Inno Setup: App Path
+Inno Setup: Organization
+Inno Setup: User
+Inno Setup: User Info: Name
+Inno Setup: User Info: Organization
+InstallClient
+InstallDate
+InstallLocation
+InstallName
+InstallProperties
+InstallSource
+InstallTimeHigh
+InstallTimeLow
+InstallUser
+Installed
+InstalledProductName
+Installer\Products
+Installer\UpgradeCodes\%s
+Integrator.CookieDelOnCleanup
+Integrator.ExpertMode
+Integrator.ExtendedScan
+Integrator.PerfMonitor.ShowBSNotif
+Integrator.PerfMonitor.ShowHardwareNotif
+Integrator.PerfMonitor.ShowPrivacyNotif
+Integrator.PerfMonitor.ShowWinNotif
+Integrator.PerfMonitor.UseExtendedWnd
+Integrator.ShowThemePopupFirstStart
+Integrator.SubscribeEMail
+Integrator.WinShell.TrayShowImportant
+Integrator.WinShell.TrayShowInfo
+Integrator.WinShell.TrayShowOperation
+Interface
+InternalName
+Internet-Explorer-Optional-amd64
+Internet-Explorer-Optional-amd86
+Internet-Explorer-Optional-x64
+Internet-Explorer-Optional-x86
+InternetSpeedUp
+Invalid node type+Mismatched paramaters to RegisterChildNodes0Element "%s" does not contain a single text node4DOM Implementation does not support IDOMParseOptions#ItemTag property is not initialized
+Invalid package time Low = %0:d, High= %1:d %2:s
+Iprip
+IsWow64Process: %s
+IsolatedUserMode
+Key not exist: 
+Key not found: 
+Killing process list...
+LNKFILE
+LPDSVC
+Language
+LegacyComponents
+LegalCopyright
+LegalTrademarks
+Line
+LocalPackage
+Location: %s, NativeName: %s, PackageCode: %s
+MEIBIG
+MEICANTCONTINUE
+MEICLOSE
+MEICONTINUE
+MEIPLWAIT
+MEIPRINT
+MEIRESTART
+MEISAVE
+MEISEND
+MEISEND32
+MEISHOW
+MSMQ-ADIntegration
+MSMQ-Container
+MSMQ-DCOMProxy
+MSMQ-HTTP
+MSMQ-Multicast
+MSMQ-Server
+MSMQ-Triggers
+MSRDC-Infrastructure
+MSXML
+MacPrint
+MacSrv
+Maintain
+MediaCenter
+MediaPlayback
+Microsoft-Hyper-V
+Microsoft-Hyper-V-All
+Microsoft-Hyper-V-Hypervisor
+Microsoft-Hyper-V-Management-Clients
+Microsoft-Hyper-V-Management-Clients-VistaSP1
+Microsoft-Hyper-V-Management-PowerShell
+Microsoft-Hyper-V-Services
+Microsoft-Hyper-V-Tools-All
+Microsoft-Windows-Foundation-Package
+Microsoft-Windows-LegacyLanguageSupport
+Microsoft-Windows-MobilePC-Client-Premium-Package-net
+Microsoft-Windows-MobilePC-LocationProvider-INF
+Microsoft-Windows-Subsystem-Linux
+MicrosoftWindowsPowerShellV2
+MicrosoftWindowsPowerShellV2Root
+Minesweeper
+ModifyPath
+Module32First
+Module32FirstW
+Module32Next
+Module32NextW
+MoreInfoURL
+MousePoint
+Msctf.dll
+MultiPoint-Connector
+MumEngine created
+MyScanner
+NET-WCF-Pipe-Activation45
+NFS-Administration
+NetCMAK
+NetCPS
+NetFx3
+NetFx4-AdvSrvs
+NetFx4Extended-ASPNET45
+NetMonTools
+NetOC
+NetServices
+No active document
+No matching DOM Vendor: "%s"<Selected DOM Vendor does not support this property or method;Property or Method "%s" is not supported by DOM Vendor "%s"
+No selected DOM Vendor
+No type info!
+NoEncrypt
+NoModify
+NoRemove
+NoRepair
+Node "%s" not found
+Node cannot be null Microsoft MSXML is not installed
+Node is readonlyCRefresh is only supported if the FileName or XML properties are set
+NtQuerySystemTime
+OEAccess
+Operation comlete
+OptionDesc
+Optional Components
+OriginalFilename
+Outbyte
+Owners
+PACKAGEINFO
+PackageName
+Paint
+Parent
+ParentDisplayName
+ParentKeyName
+Part of Outbyte Camomile
+PatchType
+Patches
+Pjjj
+PkgMgr.exe /n:"%0:s"
+PkgMgr.exe /up:%0:s
+PrefetchItem: "%0:s", Counter: %1:d, LastUsed: %2:s
+Prefetch\
+Printing-Foundation-Features
+Printing-Foundation-InternetPrinting-Client
+Printing-Foundation-LPDPrintService
+Printing-Foundation-LPRPortMonitor
+Printing-PrintToPDFServices-Features
+Printing-XPSServices-Features
+Process32First
+Process32FirstW
+Process32Next
+Process32NextW
+Product
+Product version : %s
+ProductCodes
+ProductID
+ProductIcon
+ProductName
+ProductVersion
+Program version : %s
+ProgramFilesDir
+ProhibitDTD
+Protect
+Publisher
+QuietUninstallString
+RATING_RISKY
+RATING_TRUST
+RATING_UNKNOWN
+REG_DWORD
+REG_MULTISZ
+REG_SZ
+RasCMAK
+RasRip
+Readme
+Refreshing TM Manager
+RegCompany
+RegOwner
+Registering COM...
+RegistryCleaner
+ReleaseType
+Removing metro App
+Removing services if any...
+RepairPath
+RescueCenter.ListForm.ShowOldBackups
+RescueCenterHelper.dll
+RootAutoUpdate
+Run command: "%0:s".
+S-1-5-18
+SECURITY
+SELECT DISTINCT `UpgradeCode` FROM `Upgrade`
+SELECT File.FileName, Component.Directory_ FROM File, Component WHERE File.Component_ = Component.Component
+SELECT `Extension`, `ProgId_`, `MIME_` FROM `Extension`
+SELECT `Name`, `Directory_` FROM `Shortcut`
+SELECT `Root`, `Key`, `Name` FROM `Registry`
+SMB1Protocol
+SNMP
+SOFTWARE\Classes
+SOFTWARE\Clients
+SOFTWARE\Microsoft
+SOFTWARE\Microsoft\Windows\CurrentVersion
+SOFTWARE\Microsoft\Windows\CurrentVersion\App Paths\
+SOFTWARE\ODBC
+SOFTWARE\Policies
+SOFTWARE\Program Groups
+SOFTWARE\Secure
+SOFTWARE\Wow6432Node
+SQL query syntax invalid or unsupported
+SYSTEM
+S_CRITICAL_UPDATE
+S_HOTFIX
+S_METRO_APP
+S_OPERATION_COMPLETE
+S_RESCENTER_SESSION_NAME
+S_SECURITY_UPDATE
+S_SERVICE_PACK
+S_SOFTWARE_PATCH
+S_SOFTWARE_UPDATE
+S_UPDATE
+S_UPDATE_ROLLUP
+ScanManagementConsole
+SeBackupPrivilege
+SeRestorePrivilege
+SeSecurityPrivilege
+SeTakeOwnershipPrivilege
+SearchEngine-Client-Package
+Security Update
+Security Update for Microsoft Windows (%s)
+SelfUpdate
+Service Pack
+Service Pack for Microsoft Windows (%s)
+Service Pack:   %s
+ServicesActive
+ServicesForNFS-ClientOnly
+ShellUITransformLanguage
+SimpTcp
+SimpleTCP
+SizeApproximation
+SlowInfoCache
+Software Update
+Software Update for Microsoft Windows (%s)
+Software\Microsoft\Installer\Products
+Software\Microsoft\Updates
+Software\Microsoft\Windows NT\CurrentVersion\HotFix
+Software\Microsoft\Windows\CurrentVersion\App Management\ARPCache
+Software\Microsoft\Windows\CurrentVersion\Component Based Servicing\Packages
+Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist
+Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\%s\Count
+Software\Microsoft\Windows\CurrentVersion\Installer\Managed
+Software\Microsoft\Windows\CurrentVersion\Installer\Managed\%s\Installer\Products
+Software\Microsoft\Windows\CurrentVersion\Installer\Products
+Software\Microsoft\Windows\CurrentVersion\Installer\UserData
+Software\Microsoft\Windows\CurrentVersion\Installer\UserData\%s\Products
+Software\Microsoft\Windows\CurrentVersion\Run
+Software\Microsoft\Windows\CurrentVersion\Uninstall
+Solitaire
+Spider
+SpywareCheckerHelper.dll
+SsdOptimizer.Scheduled.AutoDefrag
+Start removing files...
+StartUpManager
+StartupManagerHelper.dll
+State
+StringFileInfo
+Strings
+SysocEngine created
+System info at %s.
+SystemComponent
+TFTP
+TIFFIFilter
+TMADEXCEPT
+TMECONTACTFORM
+TMEDETAILSFORM
+TMESCRSHOTFORM
+TSWebClient
+TabCareCenter.AvailableQuestions
+TabCareCenter.OfferStart
+TabCareCenter.UserEMail
+TabCareCenter.UserName
+TabMaintain.CatMode.Keys
+TabMaintain.CatMode.State
+TabMyScanner.ImportantObj
+TabMyScanner.LastICount
+TabMyScanner.LastRCount
+TabMyScanner.LastRepair
+TabMyScanner.LastRepairStart
+TabMyScanner.LastScan
+TabMyScanner.LastScanStart
+TabMyScanner.Scheduler.IdleTime
+TabMyScanner.Scheduler.LastRepairCount
+TabMyScanner.Scheduler.LastRun
+TabMyScanner.Scheduler.LastScanCount
+TabMyScanner.Scheduler.ScanByIdle
+TabMyScanner.Scheduler.WhenDay
+TabMyScanner.Scheduler.WhenPeriod
+TabMyScanner.Scheduler.WhenTime
+TabMyScanner.SevLvl
+TabOptimize.OptimizationMode
+TabProtect.BrowserProtection.ActiveBrowserAntiTracker.Enabled
+TabProtect.BrowserProtection.DNSProtection.Enabled
+TabProtect.BrowserProtection.DownloadProtection.Enabled
+TabProtect.BrowserProtection.HomePageAdvisor.Enabled
+TabProtect.Scheduler.IdleTime
+TabProtect.Scheduler.LastRepairCount
+TabProtect.Scheduler.LastRun
+TabProtect.Scheduler.ScanByIdle
+TabletPCOC
+TaskManager
+TaskManager.MaxResConsumedProc
+TaskManagerHelper.Agent.x32.dll
+TaskManagerHelper.Agent.x64.dll
+TaskManagerHelper.dll
+TelnetClient
+TelnetServer
+Templates
+TerminalServer
+Thread32First
+Thread32Next
+Toolhelp32ReadProcessMemory
+Tools.TATToolGuardIO.Options.IsStarted
+Tools.TATToolSwitchTweakDesktop.Options.IsStarted
+Translation
+Trusted
+TweakManager
+Type
+UCS-2
+UEME_RUNPIDL:
+UNICODE
+UPNP
+URLInfoAbout
+URLUpdateInfo
+UTF-16
+UTF-8
+Unable to cost files
+Unable to execute view
+Unable to get record string
+Unable to get spywarechecker
+Unable to get target path
+Unable to open database
+Unable to open product
+Unable to open service manager
+Unable to open view
+Uninstall Manager Library
+Uninstall Manager: Deleting entry for "%s"
+UninstallManager
+UninstallManager.CollectProgInfo.LastCollectDate
+UninstallManager.LastCheckARP
+UninstallManagerHelper.dll
+UninstallManagerStatistics
+UninstallPath
+UninstallString
+Universal Windows Platform App
+Unlocking app files finished
+Unlocking app files...
+Update
+Update Rollup
+Update Rollup for Microsoft Windows (%s)
+Update for %s
+Update for Microsoft Windows (%s)
+User is admin   : %s
+User name       : %s
+VS_VERSION_INFO
+VarFileInfo
+Version:        %s
+VersionMajor
+VersionMinor
+Volume Added: %0:s  =>  %1:s
+WAS-ConfigurationAPI
+WAS-NetFxEnvironment
+WAS-ProcessModel
+WAS-WindowsActivationService
+WBEMSNMP
+WCF-HTTP-Activation
+WCF-HTTP-Activation45
+WCF-MSMQ-Activation45
+WCF-NonHTTP-Activation
+WCF-Pipe-Activation45
+WCF-Services45
+WCF-TCP-Activation45
+WCF-TCP-PortSharing45
+WINS
+WMAccess
+WMISnmpProvider
+WMPOCM
+Windows-Identity-Foundation
+Windows-Ultimate-Extras
+Windows.Management.Deployment.PackageManager
+WindowsGadgetPlatform
+WindowsInstaller
+WindowsMediaPlayer
+WindowsSlimmer
+WorkFolders-Client
+XPS-Viewer
+Xps-Foundation-Xps-Viewer
+ZoneGames
+[%s]
+[Components]
+[NetOptionalComponents]
+\%s\Shell\
+\CLSID\%s
+\DEVICE\
+\SOFTWARE\Microsoft\Windows\CurrentVersion\Component Based Servicing\Packages\
+\SOFTWARE\Microsoft\Windows\CurrentVersion\Component Based Servicing\Packages\%s\Updates\
+\SOFTWARE\Microsoft\Windows\CurrentVersion\Component Based Servicing\UpdateDetect\
+\SOFTWARE\Microsoft\Windows\CurrentVersion\Setup\Oc Manager\Subcomponents\
+\SOFTWARE\Microsoft\Windows\CurrentVersion\SharedDLLs\
+\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\Settings
+\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\{75048700-EF1F-11D0-9888-006097DEACF9}\Count
+\Software\Microsoft\Windows\CurrentVersion\Run
+\Software\Microsoft\Windows\CurrentVersion\Uninstall
+\VOLUME{
+action
+applicable
+assembly
+assemblyIdentity
+beacon
+comctl32.dll
+company
+configure
+createDocumentType
+default
+description
+detectNone
+detectUpdate
+dhcpserver
+displayName
+dllfile
+encoding
+exefile
+false
+file
+fp_extensions
+getElementById
+getElementsByTagNameNS
+get_internalSubset
+get_ownerElement
+get_publicId
+get_systemId
+hide
+http://www.w3.org/2000/xmlns/
+http://www.w3.org/2001/XMLSchema
+http://www.w3.org/2001/XMLSchema-instance
+identifier
+iis_common
+iis_doc
+iis_ftp
+iis_inetmgr
+iis_smtp
+iis_www
+iis_www_parent
+iis_www_vdir_printers
+iis_www_vdir_scripts
+importNode
+jjjj
+jjjjj
+jjjjjj
+jjjjjjj
+jjjjjjjj
+kernel32.dll
+language
+msiexec.exe
+msiexec.exe /fa %s
+msiexec.exe /i %s
+msiexec.exe /x %s
+msmq
+msmq_ADIntegrated
+msmq_Common
+msmq_Core
+msmq_HTTPSupport
+msmq_LocalStorage
+msmq_TriggersService
+msnexplr
+name
+neutral
+noNamespaceSchemaLocation
+nonSxS
+none
+normalize
+ntdll.dll
+package
+parent
+permanence
+permanent
+processorArchitecture
+publicKeyToken
+releaseType
+schemaLocation
+selectable
+selection
+servicing
+servicing\Packages\
+setup.
+shell32.dll
+shlwapi.dll
+sptdinst-
+standalone
+state
+supportInformation
+supports
+sysoc
+sysoc.inf
+sysocmgr /q /i:"%s" /u:"%s"
+true
+u_.exe
+ueme_runpath:
+unattend
+unattended.txt
+unattended.xml
+unexpected index - %0:d, wait - %1:d
+unins0
+uninst-
+uninst.
+uninstall-manager-library
+uninstall.
+update
+version
+versionScope
+xmlns
+yyyy.mm.dd hh:nn:ss.zzz

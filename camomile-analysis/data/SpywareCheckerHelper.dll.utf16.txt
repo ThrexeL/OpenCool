@@ -1,0 +1,126 @@
+ !"#$%&'()*+,-./0123456789:;<=>?@A
+ !"#$%&'()*+,-./0123456789:;<=>?@AB
+ 2016-2026 Outbyte Computing Pty Ltd
+ of the multi-disk set.$User canceled setting zip file name.
+!1Aa
+#+3;CScs
+%3.3d
+%3d%s
+%s: %s
+%s:%s
+*** inflate out of memory ***
+...\
+..\AppxMetadata\CodeIntegrity.cat
+.EXE
+.bat
+.com
+.exe
+.pif
+.zfc
+.zip
+040904E4
+1.x 
+6.3.0.6
+@J]^
+AppxMetadata\CodeIntegrity.cat
+CALIBRATE
+CDROM
+CLOSEDFOLDER
+CURRENTFOLDER
+Camomile
+Cannot <Put> an Object in a sorted list!
+Cant write uncompressed file
+Class <%s> not registered
+Comments
+CompanyName
+Copyright 
+Could not copy from 
+DVCLAL
+Djjj
+Duplicate Object index
+EXCEPT
+EXECUTABLE
+Error
+Error Not enough room to write archive"Cant create zip configuration file$Error writing zip configuration file
+FLOPPY
+File Exists Alert
+File is larger than uncompressed size!
+FileDescription
+FileVersion
+HARD
+Incomplete Zip File
+Index %d is out of range
+InternalName
+Invalid seek origin (%d)
+KNOWNFILE
+LegalCopyright
+LegalTrademarks
+MEIBIG
+MEICANTCONTINUE
+MEICLOSE
+MEICONTINUE
+MEIPLWAIT
+MEIPRINT
+MEIRESTART
+MEISAVE
+MEISEND
+MEISEND32
+MEISHOW
+Msctf.dll
+NETWORK
+Nil Source Class!
+Not a valid zip file!
+OPENFOLDER
+ObjectContainer
+Open a Zip File[Zip Files (*.ZIP)|*.zip|SFX Files (*.EXE)|*.exe|Jar Files (*.JAR)|*.jar|All Files (*.*)|*.*&User canceled Set Desination Directory
+OriginalFilename
+Outbyte
+PACKAGEINFO
+Part of Outbyte Camomile
+Please insert disk 
+Premature end of file reached
+ProductName
+ProductVersion
+Putback overflow
+Release
+Replace existing file 
+SPYWARE_DB
+Seek error
+Source Class <%s> not registered
+Spyware Checker Library
+SpywareCheckerHelper.dll
+StringFileInfo
+TMADEXCEPT
+TMECONTACTFORM
+TMEDETAILSFORM
+TMESCRSHOTFORM
+Translation
+UNKNOWNFILE
+Unknown Compression Method
+User Aborted Operation
+User canceled Buffered Memory UnZip
+User canceled Zip operation%Select a new name for the fixed file.
+User canceled loading new disk
+User canceled loading new disk.
+VS_VERSION_INFO
+VarFileInfo
+WNETCONNECTDIALOG
+WNETGETCAPS
+Warning!
+WinVerifyTrustEx
+Zip Error&File is larger than uncompressed size!UThis unregistered version of VCLZip will only run while the Delphi/BCB IDE is running
+Zip Files (*.ZIP)
+[%s]
+\...\
+error
+hh:mmam/pm
+jjjj
+jjjjj
+jjjjjjj
+mm/dd/yy
+spyware-checker-library
+tObject %s not in item list
+untrusted_publishers.dat
+user32.dll
+wintrust.dll
+z%2.2d

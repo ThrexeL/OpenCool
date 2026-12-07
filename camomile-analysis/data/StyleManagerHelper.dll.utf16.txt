@@ -1,0 +1,359 @@
+ 2016-2026 Outbyte Computing Pty Ltd
+$0000E698:TColor
+$00141414:TColor
+$00292828:TColor
+$00383838:TColor
+$003A2B23:TColor
+$003D3838:TColor
+$00666464:TColor
+$006ABB66:TColor
+$008F8D8D:TColor
+$00ADAAAA:TColor
+$00D1CFCF:TColor
+$00E6E6E6:TColor
+$00F5F2F2:TColor
+$00FFFFFF:TColor
+("RES009", 0, 0, 0, 0):png
+("RES09E", 0, 0, 0, 0):png
+("RES0DB", 0, 0, 0, 0):png
+("RES0EC", 4, 4, 4, 4):png
+("RES117", 0, 0, 0, 0):png
+("RES163", 0, 0, 0, 0):png
+("RES1A6", 0, 0, 0, 0):png
+("RES1B1", 0, 0, 0, 0):png
+("RES1B8", 0, 0, 0, 0):png
+("RES1FF", 0, 0, 0, 0):png
+("RES24A", 0, 0, 0, 0):png
+("RES25B", 0, 0, 0, 0):png
+("RES2BC", 0, 0, 0, 0):png
+("RES2C6", 0, 0, 0, 0):png
+("RES2F5", 4, 4, 4, 4):png
+("RES30E", 0, 0, 0, 0):png
+("RES383", 0, 0, 0, 0):png
+("RES386", 0, 0, 0, 0):png
+("RES3B7", 8, 8, 8, 8):png
+("RES409", 0, 0, 0, 0):png
+("RES410", 0, 0, 0, 0):png
+("RES440", 0, 0, 0, 0):png
+("RES4A3", 0, 0, 0, 0):png
+("RES4DE", 0, 0, 0, 0):png
+("RES4EC", 8, 8, 8, 8):png
+("RES527", 0, 0, 0, 0):png
+("RES52A", 4, 4, 4, 4):png
+("RES541", 6, 10, 6, 10):png
+("RES5AC", 0, 0, 0, 0):png
+("RES5EC", 0, 0, 0, 0):png
+("RES631", 0, 0, 0, 0):png
+("RES640", 0, 0, 0, 0):png
+("RES647", 0, 0, 0, 0):png
+("RES672", 4, 4, 4, 4):png
+("RES683", 0, 0, 0, 0):png
+("RES6C9", 0, 0, 0, 0):png
+("RES6CE", 0, 0, 0, 0):png
+("RES6E2", 0, 0, 0, 0):png
+("RES702", 0, 0, 0, 0):png
+("RES735", 0, 0, 0, 0):png
+("RES73E", 0, 0, 0, 0):png
+("RES760", 0, 0, 0, 0):png
+("RES769", 0, 0, 0, 0):png
+("RES7A6", 4, 4, 4, 4):png
+("RES7A7", 0, 0, 0, 0):png
+("RES7DA", 0, 0, 0, 0):png
+("RES7E3", 0, 0, 0, 0):png
+("RES7E5", 0, 0, 0, 0):png
+("RES894", 0, 0, 0, 0):png
+("RES915", 2, 2, 2, 2):png
+("RES986", 4, 4, 4, 4):png
+("RES9B1", 0, 0, 0, 0):png
+("RES9DD", 0, 0, 0, 0):png
+("RESA1F", 8, 8, 8, 8):png
+("RESA2A", 0, 0, 0, 0):png
+("RESA96", 0, 0, 0, 0):png
+("RESAC7", 8, 8, 8, 8):png
+("RESAE2", 0, 0, 0, 0):png
+("RESAEF", 0, 0, 0, 0):png
+("RESB64", 2, 2, 2, 2):png
+("RESB94", 6, 6, 6, 6):png
+("RESBC0", 0, 0, 0, 0):png
+("RESC0E", 0, 0, 0, 0):png
+("RESC44", 0, 0, 0, 0):png
+("RESC65", 0, 0, 0, 0):png
+("RESC79", 0, 0, 0, 0):png
+("RESCC7", 0, 0, 0, 0):png
+("RESCDA", 0, 0, 0, 0):png
+("RESCDF", 0, 0, 0, 0):png
+("RESD13", 0, 0, 0, 0):png
+("RESD1E", 4, 4, 4, 4):png
+("RESD43", 0, 0, 0, 0):png
+("RESD49", 0, 0, 0, 0):png
+("RESD5E", 0, 0, 0, 0):png
+("RESD8C", 0, 0, 0, 0):png
+("RESDF5", 0, 0, 0, 0):png
+("RESE1E", 0, 0, 0, 0):png
+("RESE2B", 4, 4, 4, 4):png
+("RESE62", 0, 0, 0, 0):png
+("RESEC3", 0, 0, 0, 0):png
+("RESED5", 0, 0, 0, 0):png
+("RESEFA", 0, 0, 0, 0):png
+("RESF3F", 8, 8, 8, 8):png
+("RESF69", 0, 0, 0, 0):png
+("RESF8C", 0, 0, 0, 0):png
+040904E4
+2.6.0.54948
+A"A}A
+Ajjj
+All.test
+CALIBRATE
+Camomile
+Camomile.$PNG|.RES_ARROW_COMBOBOX:png
+Camomile.$PNG|.RES_ARROW_COMBOBOX_GENERAL_OPTION:png
+Camomile.$PNG|.RES_ARROW_COMBOBOX_TEMPERATURE:png
+Camomile.$PNG|.RES_ARROW_WEBSITE:png
+Camomile.$PNG|.RES_AUTOPILOT_ICON:png
+Camomile.$PNG|.RES_AUTOPILOT_PREMIUM_LOCK:png
+Camomile.$PNG|.RES_AUTOPILOT_SETTINGS:png
+Camomile.$PNG|.RES_AUTOPILOT_TROBBER:png
+Camomile.$PNG|.RES_BACK_IMAGE_BLUE100:png
+Camomile.$PNG|.RES_BACK_IMAGE_NEUTRAL00:png
+Camomile.$PNG|.RES_BACK_IMAGE_NEUTRAL50:png
+Camomile.$PNG|.RES_BATTERY_CHARGE:png
+Camomile.$PNG|.RES_BATTERY_NO_CHARGE:png
+Camomile.$PNG|.RES_BTN_ADD_PROGRAM:png
+Camomile.$PNG|.RES_BTN_OPTIONS:png
+Camomile.$PNG|.RES_BTN_OVERLAY:png
+Camomile.$PNG|.RES_BTN_SETTINGS:png
+Camomile.$PNG|.RES_BTN_SETTINGS_SMALL:png
+Camomile.$PNG|.RES_BUTTON_BLUE:png
+Camomile.$PNG|.RES_BUTTON_BLUE_LIGHT_DISABLED:png
+Camomile.$PNG|.RES_BUTTON_DESCRIPTION_CLOSE:png
+Camomile.$PNG|.RES_BUTTON_POPUP_CLOSE:png
+Camomile.$PNG|.RES_BUTTON_SILVER:png
+Camomile.$PNG|.RES_CHECKBOX:png
+Camomile.$PNG|.RES_CIRCLE_CROSS:png
+Camomile.$PNG|.RES_CLIPBOARD_BUTTON:png
+Camomile.$PNG|.RES_COMBOBOX_AUTOPILOT_BG:png
+Camomile.$PNG|.RES_COMBOBOX_BACKGROUND:png
+Camomile.$PNG|.RES_COMBOBOX_TEMPERATURE_BG:png
+Camomile.$PNG|.RES_CPU_ICON2:png
+Camomile.$PNG|.RES_CPU_ICON:png
+Camomile.$PNG|.RES_CPU_TEMPERATURE:png
+Camomile.$PNG|.RES_DISK_TEMPERATURE_0:png
+Camomile.$PNG|.RES_DISK_TEMPERATURE_1:png
+Camomile.$PNG|.RES_DISK_TEMPERATURE_2:png
+Camomile.$PNG|.RES_DISK_TEMPERATURE_3:png
+Camomile.$PNG|.RES_DISK_TEMPERATURE_4:png
+Camomile.$PNG|.RES_DISK_TEMPERATURE_5:png
+Camomile.$PNG|.RES_DISK_TEMPERATURE_6:png
+Camomile.$PNG|.RES_DISK_TEMPERATURE_7:png
+Camomile.$PNG|.RES_DISK_TEMPERATURE_8:png
+Camomile.$PNG|.RES_DISK_TEMPERATURE_9:png
+Camomile.$PNG|.RES_DRAG_PROGRAM:png
+Camomile.$PNG|.RES_EDIT_BG_BLUE:png
+Camomile.$PNG|.RES_EDIT_BG_ORANGE:png
+Camomile.$PNG|.RES_EDIT_BG_ORANGE_REGISTER_KEY:png
+Camomile.$PNG|.RES_EDIT_BG_REGISTER_KEY:png
+Camomile.$PNG|.RES_EDIT_BLUE_BORDER_RECT:png
+Camomile.$PNG|.RES_GPU_TEMPERATURE:png
+Camomile.$PNG|.RES_GPU_TEMPERATURE_WITH_ARROW:png
+Camomile.$PNG|.RES_ICON_INFO:png
+Camomile.$PNG|.RES_MENU_CHECK:png
+Camomile.$PNG|.RES_MENU_SUBITEM_ARROW:png
+Camomile.$PNG|.RES_MI_ABOUT:png
+Camomile.$PNG|.RES_MI_CLOSE:png
+Camomile.$PNG|.RES_MI_EXIT:png
+Camomile.$PNG|.RES_MI_FEEDBACK:png
+Camomile.$PNG|.RES_MI_HELP:png
+Camomile.$PNG|.RES_MI_MODE:png
+Camomile.$PNG|.RES_MI_SHOW_APP:png
+Camomile.$PNG|.RES_MI_STRESS_TEST:png
+Camomile.$PNG|.RES_MI_WEB:png
+Camomile.$PNG|.RES_OPTIONS_ARROW_LEFT:png
+Camomile.$PNG|.RES_OPTIONS_ARROW_RIGHT:png
+Camomile.$PNG|.RES_OPTIONS_PAGE_AUTOPILOT:png
+Camomile.$PNG|.RES_OPTIONS_PAGE_CPU:png
+Camomile.$PNG|.RES_OPTIONS_PAGE_DISK:png
+Camomile.$PNG|.RES_OPTIONS_PAGE_GENERAL:png
+Camomile.$PNG|.RES_OPTIONS_PAGE_GPU:png
+Camomile.$PNG|.RES_OPTIONS_PAGE_OVERLAY:png
+Camomile.$PNG|.RES_OPTIONS_PAGE_VIEW:png
+Camomile.$PNG|.RES_OVERLAY_ICON:png
+Camomile.$PNG|.RES_PREMIUM_LOCK:png
+Camomile.$PNG|.RES_RADIOBUTTON:png
+Camomile.$PNG|.RES_REGISTRATION_CHECK_SILVER:png
+Camomile.$PNG|.RES_REG_SUCCESS_OK:png
+Camomile.$PNG|.RES_SKIN_FORM_BTN_CLOSE:png
+Camomile.$PNG|.RES_SKIN_LISTVIEW_COLUMN_HEADER:png
+Camomile.$PNG|.RES_SKIN_LIST_SELECTED_ITEM:png
+Camomile.$PNG|.RES_SKIN_POPUP_MENU:png
+Camomile.$PNG|.RES_SKIN_POPUP_MENU_SELECTION:png
+Camomile.$PNG|.RES_SKIN_PROGRESS_BG:png
+Camomile.$PNG|.RES_SKIN_SCROLL_VERTICAL:png
+Camomile.$PNG|.RES_SYSTEM_INFO_BUTTON:png
+Camomile.$PNG|.RES_TAB_BACKGROUND:png
+Camomile.$PNG|.RES_TAB_SPLITTER:png
+Camomile.$PNG|.RES_TELL_FRIEND:png
+Camomile.$PNG|axcomponentsvcl.bpl.AxUpDownButtonCustom:png
+Camomile..GUI.Styles.AxColors|Blue100:TColor
+Camomile..GUI.Styles.AxColors|BtnHighlight:TColor
+Camomile..GUI.Styles.AxColors|Form:TColor
+Camomile..GUI.Styles.AxColors|GrayDisk:TColor
+Camomile..GUI.Styles.AxColors|GreenGpu:TColor
+Camomile..GUI.Styles.AxColors|GreenMaterial600:TColor
+Camomile..GUI.Styles.AxColors|NeutralGray100:TColor
+Camomile..GUI.Styles.AxColors|NeutralGray300:TColor
+Camomile..GUI.Styles.AxColors|NeutralGray500:TColor
+Camomile..GUI.Styles.AxColors|NeutralGray50:TColor
+Camomile..GUI.Styles.AxColors|NeutralGray800:TColor
+Camomile..GUI.Styles.AxColors|Text:TColor
+Camomile..GUI.Styles.AxColors|Yellow100:TColor
+Camomile..GUI.Styles.AxComponents.ButtonBlue|FontColorDisabled:TColor
+Camomile..GUI.Styles.AxComponents.ButtonBlue|FontColorHot:TColor
+Camomile..GUI.Styles.AxComponents.ButtonBlue|FontColorNormal:TColor
+Camomile..GUI.Styles.AxComponents.ButtonBlue|FontColorPressed:TColor
+Camomile..GUI.Styles.AxComponents.ButtonDefault|FontColorDisabled:TColor
+Camomile..GUI.Styles.AxComponents.ButtonDefault|FontColorHot:TColor
+Camomile..GUI.Styles.AxComponents.ButtonDefault|FontColorNormal:TColor
+Camomile..GUI.Styles.AxComponents.ButtonDefault|FontColorPressed:TColor
+Camomile..GUI.Styles.AxComponents.ButtonSilver|FontColorDisabled:TColor
+Camomile..GUI.Styles.AxComponents.ButtonSilver|FontColorHot:TColor
+Camomile..GUI.Styles.AxComponents.ButtonSilver|FontColorNormal:TColor
+Camomile..GUI.Styles.AxComponents.ButtonSilver|FontColorPressed:TColor
+Camomile..GUI.Styles.AxComponents.FormCoolModeOff|BorderColor:TColor
+Camomile..GUI.Styles.AxComponents.FormCoolModeOff|Color:TColor
+Camomile..GUI.Styles.AxComponents.FormCoolModeOn|BorderColor:TColor
+Camomile..GUI.Styles.AxComponents.FormCoolModeOn|Color:TColor
+Camomile..GUI.Styles.AxComponents.Menu|FontColorDisabled:TColor
+Camomile..GUI.Styles.AxComponents.Menu|FontColorHot:TColor
+Camomile..GUI.Styles.AxComponents.Menu|FontColorNormal:TColor
+Camomile..GUI.Styles.AxComponents.Shape|PenColor:TColor
+Camomile..GUI.Styles.AxFonts.TAxFontSegoeUISemibold|Color:TColor
+Camomile.axcomponentsvcl.bpl.AxVCL.Styles.AxUpDown.TAxUpDownStyle|ArrowColorDisabled:TColor
+Camomile.axcomponentsvcl.bpl.AxVCL.Styles.AxUpDown.TAxUpDownStyle|ArrowColorHot:TColor
+Camomile.axcomponentsvcl.bpl.AxVCL.Styles.AxUpDown.TAxUpDownStyle|ArrowColorNormal:TColor
+Camomile.axcomponentsvcl.bpl.AxVCL.Styles.AxUpDown.TAxUpDownStyle|ArrowColorPressed:TColor
+Comments
+CompanyName
+Copyright 
+DVCLAL
+EXCEPT
+FileDescription
+FileVersion
+InternalName
+LegalCopyright
+LegalTrademarks
+MAINICON
+MEIBIG
+MEICANTCONTINUE
+MEICLOSE
+MEICONTINUE
+MEIPLWAIT
+MEIPRINT
+MEIRESTART
+MEISAVE
+MEISEND
+MEISEND32
+MEISHOW
+Msctf.dll
+OriginalFilename
+Outbyte
+PACKAGEINFO
+Part of Outbyte Camomile
+ProductName
+ProductVersion
+RES009
+RES09E
+RES0DB
+RES0EC
+RES117
+RES163
+RES1A6
+RES1B1
+RES1B8
+RES1FF
+RES24A
+RES25B
+RES2BC
+RES2C6
+RES2F5
+RES30E
+RES383
+RES386
+RES3B7
+RES409
+RES410
+RES440
+RES4A3
+RES4DE
+RES4EC
+RES527
+RES52A
+RES541
+RES5AC
+RES5EC
+RES631
+RES640
+RES647
+RES672
+RES683
+RES6C9
+RES6CE
+RES6E2
+RES702
+RES735
+RES73E
+RES760
+RES769
+RES7A6
+RES7A7
+RES7DA
+RES7E3
+RES7E5
+RES894
+RES915
+RES986
+RES9B1
+RES9DD
+RESA1F
+RESA2A
+RESA96
+RESAC7
+RESAE2
+RESAEF
+RESB64
+RESB94
+RESBC0
+RESC0E
+RESC44
+RESC65
+RESC79
+RESCC7
+RESCDA
+RESCDF
+RESD13
+RESD1E
+RESD43
+RESD49
+RESD5E
+RESD8C
+RESDF5
+RESE1E
+RESE2B
+RESE62
+RESEC3
+RESED5
+RESEFA
+RESF3F
+RESF69
+RESF8C
+StringFileInfo
+StyleManagerHelper
+StyleManagerHelper.dll
+Styles.ProfileName
+TMADEXCEPT
+TMECONTACTFORM
+TMEDETAILSFORM
+TMESCRSHOTFORM
+Translation
+VS_VERSION_INFO
+VarFileInfo
+stylemanagerhelper

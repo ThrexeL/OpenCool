@@ -1,0 +1,473 @@
+  Has file
+  fail
+ !"#$%&'()*+,-./0123456789:;<=>?@A
+ !"#$%&'()*+,-./0123456789:;<=>?@AB
+ -> 
+ 2016-2026 Outbyte Computing Pty Ltd
+ of the multi-disk set.$User canceled setting zip file name.
+!1Aa
+#+3;CScs
+%3.3d
+%3d%s
+%d.%d
+%s-%0.6d
+%s.file
+%s: %s
+%s:%s
+%s=%d
+%s=%s
+%s\%s
+%s\%s%s
+%s\%s\%s
+&cnt
+*** inflate out of memory ***
+*.rsc
+*?<>|
+...\
+.EXE
+.bat
+.com
+.exe
+.pif
+.rsc
+.rsc_tmp
+.zfc
+.zip
+040904E4
+250000C2
+3.0.0.0
+5.0.0.0
+@J]^
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+Access
+AddFile
+AddFile: skip packing data
+AddStream
+AddStream: disk usage over limit
+AddStream: not enough free space
+AddStream: wait for ZipThread complete...
+AddStreamData
+AddStreamData: skip packing data
+AddStrings
+AddStrings: skip packing data
+AppName
+ApplicationName
+Atom : 
+AttrOld
+BAD_UNCOMPRESSED_SIZE
+BCD00000000\Objects\
+BCD00000000\Objects\{9DEA862C-5CDD-4E70-ACC1-F32B344D4795}\Description
+BCD00000000\Objects\{9DEA862C-5CDD-4E70-ACC1-F32B344D4795}\Elements\23000003
+BackupMode
+BackupType
+BootConfig.CheckBootManagerType
+BootConfig.CheckSystemLoaderType
+BootConfig.GetDefaultSystemGuid
+BootConfig.SetLegacyBootMenuPolicy
+BuildNumber
+CALIBRATE
+CDROM
+CLOSEDFOLDER
+CURRENTFOLDER
+CallStyle
+Cannot <Put> an Object in a sorted list!
+Cannot change service config "%0"s"
+Cannot change service state "%0"s"
+Cannot close registry key "%0:s"
+Cannot close service "%0"s"
+Cannot control service "%0"s"
+Cannot create directory "%0:s"
+Cannot create file "%0:s"
+Cannot create registry key "%0:s"
+Cannot create registry key "HKEY_LOCAL_MACHINE\%0:s"
+Cannot create service "%0"s"
+Cannot delete directory "%0:s"
+Cannot delete file "%0:s"
+Cannot delete registry key "%0:s"
+Cannot delete registry value "%0:s/%1:s"
+Cannot delete registry value "%0:s\%1:s"
+Cannot delete service "%0"s"
+Cannot get directory attributes "%0:s"
+Cannot get file attributes "%0:s"
+Cannot load registry key "%0:s" from file "%1:s"
+Cannot move file from "%0:s" to "%1:s"
+Cannot open Service Mamager
+Cannot open registry key "%0:s"
+Cannot open registry key "HKEY_LOCAL_MACHINE\%0"s"
+Cannot open service "%0"s"
+Cannot open service manager
+Cannot query config service "%0"s"
+Cannot query registry value "%0:s/%1:s"
+Cannot query status service "%0"s"
+Cannot read system parametrs info
+Cannot remove directory "%0:s"
+Cannot remove restore point
+Cannot replace registry key "%0:s" from file "%1:s"
+Cannot restore file "%0:s"
+Cannot restore registry key "%0:s" from file "%1:s"
+Cannot restore restore point
+Cannot restore service state "%0"s"
+Cannot save registry key "%0:s" to file "%1:s"
+Cannot save service state "%0"s"
+Cannot save service state "%0"s" to file "%1:s"
+Cannot set directory attributes "%0:s"
+Cannot set file attributed "%0:s"
+Cannot set file attributes "%0:s"
+Cannot set registry value "%0:s/%1:s"
+Cannot set service start type "%0"s"
+Cannot start service "%0"s"
+Cannot unload registry key "%0:s"
+Cannot write system parametrs info
+Cant write uncompressed file
+ChangeServiceStartType
+ChangeServiceState
+CheckUnistackService: %s %s
+Class <%s> not registered
+CloseZip
+CloseZip: wait for ZipThread complete...
+Comments
+CompanyName
+CompressedFolder
+Copyright 
+Could not TRescueAtom.WriteBinaryFile("%s")
+Could not TRescueAtom.WriteStreamData
+Could not copy from 
+Could not zip 
+Count
+CreateRestorePoint
+CreateRestorePoint failed
+CreateRestorePoint: System Restore is not started
+CreateSessionRescueAtom: not enough free space
+CreateToolhelp32Snapshot
+CreationDate
+CreationTime
+CreationTime: 
+DVCLAL
+Data
+Data for backup not specified.
+Data restore DLL module not loaded.
+Data restore DLL module not specified.
+Default ASessionName 
+DependOnService
+Dependencies
+Description
+Description: 
+Disable
+DisableForDrive
+DisableSR failed. Error = %u
+DisableSR success
+DisplayName
+Drive
+Duplicate Object index
+ERegistryAccessException. Key: %s, Value: %s, Type: %d, Error: %d
+EXCEPT
+EXECUTABLE
+Element
+Elements
+Enable
+EnableForDrive
+EnableSR failed. Error = %u
+EnableSR success
+Error
+Error Not enough room to write archive"Cant create zip configuration file$Error writing zip configuration file
+Error. OpenProcess(%d)
+ErrorControl
+ErrorCtrl
+EventType
+EventType: 
+Exception. Service name: %s, Error Code: %d
+Exception: %0:d. %1:s. %2:s
+FLOPPY
+Fail IRegistryAccess.RcRegOpenKey("%s", "%s", %d, %d, ...) : %s
+File Exists Alert
+File is larger than uncompressed size!
+FileCopy
+FileDescription
+FileName
+FileTimeStamps
+FileVersion
+Find Unistack Service: %s
+Finish TRescueFile.PackFile
+Flags1
+Flags2
+Found Service %s
+FoundFlag
+GetParam
+GetVolumeNameForVolumeMountPoint
+Gjjj
+Group
+HARD
+HKEY_CLASSES_ROOT
+HKEY_CURRENT_CONFIG
+HKEY_CURRENT_USER
+HKEY_LOCAL_MACHINE
+HKEY_USERS
+Has files: %s
+Heap32First
+Heap32ListFirst
+Heap32ListNext
+Heap32Next
+INDEX.INI
+IRescueCenter.BeginSession invalid parameter : %s is empty!
+ImagePath
+Incomplete Zip File
+Index %d is out of range
+InstallService
+InternalName
+Invalid seek origin (%d)
+KNOWNFILE
+LegalCopyright
+LegalTrademarks
+MEIBIG
+MEICANTCONTINUE
+MEICLOSE
+MEICONTINUE
+MEIPLWAIT
+MEIPRINT
+MEIRESTART
+MEISAVE
+MEISEND
+MEISEND32
+MEISHOW
+MajorVersion
+Mask
+MaxCapacity
+MinSupportRescueVer
+MinorVersion
+Module
+Module32First
+Module32FirstW
+Module32Next
+Module32NextW
+Msctf.dll
+NETWORK
+NeedReboot
+Nil Source Class!
+No type info!
+Not a valid zip file!
+NotEmptyComment
+NukeOnDelete
+OPENFOLDER
+ObjectContainer
+ObjectName
+OldFileName
+Open a Zip File[Zip Files (*.ZIP)|*.zip|SFX Files (*.EXE)|*.exe|Jar Files (*.JAR)|*.jar|All Files (*.*)|*.*&User canceled Set Desination Directory
+OrderGroup
+OriginalFilename
+Outbyte
+PACKAGEINFO
+PKBACK# 
+Part of Outbyte Camomile
+Path is empty
+PathName
+Percent
+Platform
+Please init session using IRescueCenter.BeginSession
+Please insert disk 
+Premature end of file reached
+PreviousStartType
+PreviousState
+Process32First
+Process32FirstW
+Process32Next
+Process32NextW
+ProdName
+ProdVersion
+ProductName
+ProductVersion
+Putback overflow
+RPSessionInterval
+RcChangeServiceConfig
+RcCloseServiceHandle
+RcControlService
+RcOpenService
+RcRegDeleteKeyEx
+RcRegDeleteValue
+RcSystemParametersInfo
+Registry value name is empty
+Release
+RemoveSRPointFromList
+Replace existing file 
+RescanPoints
+RescanPoints error
+Rescue
+Rescue Center Library
+RescueCenterHelper.dll
+RescueCenterUpdateMessage
+RescueHidden
+RescueVersion
+ResetCreationFrequency
+Restore
+RestoreAtom: not enough free space
+RestoreCreationFrequency
+RestoreFile: not enough free space
+RestorePointType
+RestorePointType: 
+ReturnValue
+RunSystemRestore
+SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\BitBucket
+SRRemoveRestorePoint
+SRSetRestorePoint BEGIN_SYSTEM_CHANGE
+SRSetRestorePoint END_SYSTEM_CHANGE
+SRSetRestorePoint Result (begin) = %s
+SRSetRestorePoint Result (end) = %s
+SRSetRestorePoint failed (create). error = %u
+SRSetRestorePoint failed (end). error = %u
+SYSTEM\CurrentControlSet\Services\
+SeBackupPrivilege
+SeRestorePrivilege
+SeSecurityPrivilege
+SeTakeOwnershipPrivilege
+Seek error
+SequenceNumber
+SequenceNumber: 
+Service name is empty
+ServiceDependencies
+ServiceDescription
+ServiceDisplayName
+ServiceErrorControl
+ServiceName
+ServiceOrderGroup
+ServicePathName
+ServiceStartName
+ServiceStartType
+ServiceTagId
+ServiceType
+SetParam
+Shared Library
+ShellExecute failed
+Software\Microsoft\Windows NT\CurrentVersion\SystemRestore
+Source Class <%s> not registered
+Start
+Start TThreadZip: comment: %s
+Start TThreadZip: file name: %s
+StartName
+StartType
+Status
+String
+StringFileInfo
+Summary
+System
+SystemRestore
+SystemRestorePointCreationFrequency
+TMADEXCEPT
+TMECONTACTFORM
+TMEDETAILSFORM
+TMESCRSHOTFORM
+TRestorePoint.Delete
+TRestorePoint.Restore
+TServiceHelper.FindUnistackService
+TThreadZip: MessageID: %s, %s: %s = %d
+TThreadZip: comment: %s
+TThreadZip: file name: %s
+TThreadZip: wait for next stream...
+Thread32First
+Thread32Next
+Toolhelp32ReadProcessMemory
+Translation
+Type
+UNKNOWNFILE
+Unable to save Zip Configuration File to disk
+UnistackSvcGroup
+Unknown Compression Method
+UseElevatedRights
+UseGlobalSettings
+UseRecycleBin
+User Aborted Operation
+User canceled Buffered Memory UnZip
+User canceled Zip operation%Select a new name for the fixed file.
+User canceled loading new disk
+User canceled loading new disk.
+VS_VERSION_INFO
+Value
+ValueData
+ValueType
+VarFileInfo
+Volume Name: %s
+WNETCONNECTDIALOG
+WNETGETCAPS
+WaitTillEnabled
+Warning!
+WarningProcesses
+Weight
+Zip Error&File is larger than uncompressed size!UThis unregistered version of VCLZip will only run while the Delphi/BCB IDE is running
+Zip Files (*.ZIP)
+[%s]
+\%d%s
+\...\
+\Volume\
+\\.\vwin32
+\\?\
+^([a-zA-Z0-9_. ]+)_([a-fA-F0-9]{5,})$
+atom failed
+buffer error
+change service config...
+continue service...
+create service...
+data error
+dd.mm.yyyy
+done point enumeration
+done sucessfully
+dwMask
+error
+exec method
+fWinIni
+file error
+get enumerator
+get instances
+get locator
+get method: %s
+get object
+get result
+get service
+hh.nn.ss
+hh:mmam/pm
+incompatible version
+insufficient memory
+jjh 
+jjjj
+jjjjj
+jjjjjj
+jjjjjjj
+jjjjjjjj
+kernel32.dll
+key opened : %s
+key opened error: %s, %d, %s
+key was closed : %d
+key was opened : %d %s [%d]
+lParam
+mm/dd/yy
+need dictionary
+open scm...
+open service...
+pause service...
+pvParam
+rescuecenterhelper
+rescuecenterhelper.dll
+restoring error:
+result value: %.8x
+result value: 0x%.8x
+root\default
+rstrui.exe
+rstrui.exe path: %s
+service name
+service.bkp
+set input params
+srservice
+start points enumeration
+start service...
+stop service...
+stream end
+stream error
+swprv
+tObject %s not in item list
+tmpstub.exe
+uiParam
+user32.dll
+value exists : %s = %d
+value exists : %s = %s
+wait for service state...
+wait for stable service state...
+wait for start type changed...
+yymmddhhnnsszzz
+z%2.2d

@@ -1,0 +1,6859 @@
+  : 
+  DriveIndex
+ (%3.0f MHz)
+ (0x
+ (x86)
+ -  :.T
+ 0@P`p
+ 0x%0.8x          0x%0.8x    0x%0.8x   0x%0.8x   0x%0.8x
+ 1394
+ 2016-2026 Outbyte Computing Pty Ltd
+ = function
+ = procedure
+ >> ReadSPDTable
+ ACER 
+ ADATA 
+ AFOX 
+ AMPM
+ APACER 
+ ATA Device
+ ATA Disk Device
+ BIWIN 
+ CORSAIR 
+ FANXIANG 
+ Family
+ Fibre Channel
+ GIGABYTE 
+ Graphics
+ HGST 
+ HITACHI 
+ IEEE 1394 SBP2 Device
+ INDILINX 
+ INTENSO 
+ Index               Eax           Ebx          Ecx          Edx
+ JMICRON 
+ KINGMAX 
+ KINGSPEC 
+ KLEVV 
+ LEXAR 
+ MACROVIP 
+ MARVELL 
+ MAXIO 
+ MICRON 
+ MICRON_
+ MT/s
+ MTRON 
+ MidasForce 
+ NETAC 
+ PC SN
+ PHISON 
+ QNXQVMBSQG 
+ REALTEK 
+ RECADATA 
+ SABRENT 
+ SAMSUNG 
+ SATA Device
+ SATA Disk Device
+ SBP2 Device
+ SCSI Device
+ SCSI Disk Device
+ SEAGATE 
+ SKHYNIX 
+ USB Device
+ WD 
+ WDC 
+ WD_
+ and 
+ lrpepyh  vr
+ of object
+ or 
+ prl hyperv 
+ | %s
+!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjsmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmrrrrrrmmmm
+!!!!!!!!!i!!!!!!!!!!!!!!!!!jjjjjjjjjkkkkkkkkk
+!!!!!!G
+!!!!!jj
+!'%s' is not a valid integer value('%s' is not a valid floating point value4'%s' is not a valid floating point value for %s type
+!()*
+!ABC
+"%s" /%s:"%s"
+#%d, %s
+%%.%dn
+%.*d
+%.0n
+%0.8X%0.8X
+%0:d.
+%1:.2d:%2:.2d:%3:.2d
+%3.1f
+%3.1f W, ratio %d
+%3.2f
+%3.2f V
+%SystemRoot%\
+%SystemRoot%\SysWOW64\
+%SystemRoot%\System32\
+%d (%s)
+%d MHz, Frequency (max): %d MHz
+%d bit
+%d bit. PerChannel: %d bit, Channels: %d
+%d-%d
+%d.%d
+%d.%d.%d
+%d.%d.%d.%d
+%s  (%s)
+%s %s
+%s (#%d) = %s
+%s (%d)
+%s (%s)
+%s (%s, line %d)
+%s (0x%0.2x)
+%s (0x%0.4x)
+%s (0x%0.4x), Known: %s
+%s (VID: 0x%0.4x, PID: 0x%0.4x)
+%s : %s
+%s = %s
+%s Attempt to use.
+%s Byte(s)
+%s Byte/s
+%s Exception. (%s), Msg: %s
+%s GB
+%s GB/s
+%s KB
+%s KB/s
+%s MB
+%s MB/s
+%s TB
+%s TB/s
+%s [#%d].
+%s [#%d]. Die temp invalid. Reg: 0x%0.8x
+%s x%d
+%s | %s
+%s | %s, %s | %s 
+%s | %s, by %s | Handler: %s
+%s | (0x%0.2x)
+%s%s
+%s%s%.2d
+%s%s%.2d:%.2d
+%s%s: %s
+%s%sS.M.A.R.T.%s%d%s%d
+%s(#%d). %s
+%s(#%d). Bad reply signature.
+%s(#%d). DeviceIoControl(). Error. Code: %d
+%s(#%d). DeviceIoControl(). Error: %d
+%s(#%d). DeviceIoControl(). Error: %d. Drv: %d, SCT: $%.1x, SC: $%.2x
+%s(#%d). DeviceIoControl(). Log $%.2x. Error: %d
+%s(#%d). DeviceIoControl(). [%d]. Error: %d
+%s(#%d). DeviceIoControl(). [api]. Error. Code: %d
+%s(#%d). DeviceIoControl(). [base]. Error. Code: %d
+%s(#%d). DeviceIoControl(). [ex]. Error. Code: %d
+%s(#%d). Exception.
+%s(#%d). FormFactor: %d
+%s(#%d). Id: %d. DeviceIoControl(). [d]. (size: %d). Error: %d
+%s(#%d). Id: %d. DeviceIoControl(). [h]. Error: %d
+%s(#%d). Model: %s
+%s(#%d). Model: %s | Device.Name: %s
+%s(#%d). Model: %s | Model (WMI): %s
+%s(#%d). No ATA regs. ScsiStatus $%.2x, Sense $%.2x
+%s(#%d). Nvme status: $%.4x.
+%s(#%d). OK. Cmd $%.2x, Len %d
+%s(#%d). OK. Op $%.2x, Len %d
+%s(#%d). OK. Op $%.2x, Len %d. Drv: %d, SCT: $%.1x, SC: $%.2x, DW0: $%.8x
+%s(#%d). SSD by SeekPenalty.
+%s(#%d). SSD by keyword. Key: %s, Cond: %s
+%s(#%d). [api]. TargetId: %d, Bus: %d, Port: %d, Lun: %d
+%s(#%d). [wmi]. TargetId: %d, Bus: %d, Port: %d, Lun: %d
+%s, %s
+%s, ClassID: %s
+%s, PkRanks: %d, Device Width: %d bit
+%s, Ranks: %d, Device Width: %d bit
+%s-%3.1f
+%s-%d
+%s. #%d, Abandoned object destroying.. | %s
+%s. #1. Not found. Use Idx.
+%s. #2. Not found. Use Fst.
+%s. %s
+%s. %s [0x%0.3x] 0x%.16x. Active: %s
+%s. %s | Cmd: %s | BL: %s, CanIdent: %s | Ctrl: %0.4x:%0.4x (sub %0.4x:%0.4x), Dev: %0.4x:%0.4x | FW: %s
+%s. %s. (%3.2f%% | %d-%d) Vm: %s
+%s. %s. OK. Handler: %s
+%s. (#%d) Attempt to use.
+%s. (#%d) MCHBarAddr: 0x%0.2x, ChannelCount: %d
+%s. (#%d) MCHBarAddr: 0x%0.2x, Flags: [%s], FlagsEx: [%s], ChannelCount: %d
+%s. (#%d) PCIDevice (#%d): %s
+%s. (#%d) PCIDevices: %d
+%s. (%d) Vm: %s%s
+%s. -> Integrated. By ASIC_EMBEDDED
+%s. >> (%3.2f%% | %d-%d) Vm: %s
+%s. >> | IsSSD: %s, Ex.IsNVMe: %s, BusType: %s, IntfType: %s
+%s. ACPI.IsValid = %s
+%s. ACPI_ENUM. Error. NTCode: 0x%0.4x, Code: %d
+%s. ACPI_EVAL. Error. Name: %s, NTCode: 0x%0.4x (win: %d), Args: %d
+%s. ADC_DISABLED. [0 -> 1]
+%s. AMDADL.ADL2_Main_Control_Create(). Error. Code: %d
+%s. AMDADL.ADL2_New_QueryPMLogData_Get() = %d
+%s. AMDADL.ADL2_OverdriveN_Capabilities_Get(). Error. Code: %d
+%s. AMDADL.ADL2_OverdriveN_Temperature_Get(%d) Error. Code: %d
+%s. AMDADL.ADL_Adapter_ASICFamilyType_Get(). Error. Code: %d
+%s. AMDADL.ADL_Adapter_AdapterInfo_Get(). Error. Code: %d
+%s. AMDADL.ADL_Adapter_DedicatedVRAMUsage_Get(). Error. Code: %d
+%s. AMDADL.ADL_Adapter_MemoryInfo_Get(). Error. Code: %d
+%s. AMDADL.ADL_Adapter_VideoBiosInfo_Get(). Error. Code: %d
+%s. AMDADL.ADL_Overdrive5_CurrentActivity_Get(). Error. Code: %d
+%s. AMDADL.ADL_Overdrive5_FanSpeedInfo_Get(). Error. Code: %d
+%s. AMDADL.ADL_Overdrive5_FanSpeed_Get(percent). Error. Code: %d
+%s. AMDADL.ADL_Overdrive5_FanSpeed_Get(speed). Error. Code: %d
+%s. AMDADL.ADL_Overdrive5_ODParameters_Get(). Error. Code: %d
+%s. AMDADL.ADL_Overdrive5_PowerControlInfo_Get(). Error. Code: %d
+%s. AMDADL.ADL_Overdrive5_Temperature_Get(). Error. Code: %d
+%s. AMDADL.ADL_Overdrive6_Capabilities_Get(). Error. Code: %d
+%s. AMDADL.ADL_Overdrive6_CurrentPower_Get(%d). Error. Code: %d
+%s. AMDADL.ADL_Overdrive6_CurrentStatus_Get(). Error. Code: %d
+%s. AMDADL.ADL_Overdrive6_FanSpeed_Get(). Error. Code: %d
+%s. AMDADL.ADL_Overdrive6_TargetTemperatureRangeInfo_Get(). Error. Code: %d
+%s. AMDADL.ADL_Overdrive6_Temperature_Get(). Error. Code: %d
+%s. AMDADL.ADL_Overdrive_Caps(). Error. Code: %d
+%s. AMDADL.IsADL2 = False
+%s. API.Version: %s
+%s. ASIC Types: %d, [%s]
+%s. Actions: %s
+%s. Addr. Lo: 0x%0.2x, Hi: 0x%0.2x
+%s. Addr: 0x%0.2x
+%s. AllowBatThreshold: %s
+%s. Ata.FirmwareRev is Invalid.
+%s. Ata.Major: 0x%0.4x (v: %d), Ata.Minor: %d
+%s. Ata.Model is Empty.
+%s. Ata.Model is Invalid.
+%s. Ata.SerialNumber is Invalid.
+%s. BCLK [0x%0.4x]: %d kHz
+%s. BL | C.Name: %s
+%s. Bar0: 0x%0.8x
+%s. Base: 0x%0.16x, Regs: 0x%0.16x (Lo: 0x%0.8x, Hi: 0x%0.8x)
+%s. Base: 0x%0.8x
+%s. BaseAddr: 0x%0.4x
+%s. Bat.AllowThreshold: %s
+%s. BiosRevision: %s
+%s. BiosVersion: %s
+%s. BiosVersion: %s, BiosRevision: %s
+%s. BiosVersion: 0x%0.4x
+%s. BoostLimitFreq. Unexpected: 0x%0.8x
+%s. BoostLimitFreq: %d MHz
+%s. Bus: %d
+%s. BusId: 0x%0.4x, BaseAddress: 0x%0.4x
+%s. BusType: %s (src: %d)
+%s. BusType: %s x%d (src. gen: %d, width: %d, maxBandwidth: %d)
+%s. BusType: %s x%d (src: %d)
+%s. C1 source: msr -> derived.
+%s. C1 source: probing -> derived.
+%s. C1 source: probing -> msr.
+%s. CCD present read failed. Addr: 0x%0.8x
+%s. CCD present: 0x%0.4x, down: 0x%0.4x
+%s. CCD probe: up to %d
+%s. CCD%d fuse read failed. Addr: 0x%0.8x
+%s. CCDs: %d. Arch: %s
+%s. CCDs: %d. [%s]
+%s. CMDs: %s
+%s. CPU: %d, CPUCache: %d, Memory: %d
+%s. CanQueryIdentify = false
+%s. Capability: HUB_SUPPORT: %d, TS_SUPPORT: %d
+%s. Charge Modes: %s
+%s. Charge mode [%s]. Token not found [0x%0.2x]
+%s. Check.
+%s. Check. Addr: 0x%0.2x, Ven: 0x%0.2x, Rev: 0x%0.2x
+%s. Checking %s ..
+%s. Checking... Slot: %d, MemType: 0x%0.2x
+%s. Chemistry: %s
+%s. Chemistry: %s, DevPath: %s
+%s. Chip: %s
+%s. ClockCore: %d MHz
+%s. ClockCore: %d MHz, ClockMemory: %d MHz
+%s. ClockMemory: %d MHz (actual: %d)
+%s. ClockRange (MHz). Core: %.0f..%.0f, Memory: %.0f..%.0f
+%s. ClockRange (MHz). Core: %d..%d, Memory: %d..%d
+%s. CloseHandle(). Error. Code: %d, Msg: %s
+%s. CodeName: %s | VId: 0x%0.4x, DId: 0x%0.4x
+%s. Conf not found. Arch: %s | Family: 0x%x, Model: 0x%x, Stepping: 0x%x, PkgType: 0x%x
+%s. Config: %s
+%s. Core: [%s], Package: [%s], C1 source: %s, Scale: %1.5f
+%s. Core: [C0: %s, C1: %s, C6: %s], Package C6: %s, Active cores: %s
+%s. CoreCount: %d
+%s. Cores [0x%0.3x] 0x%.16x. Layout: %s. Active: %s
+%s. Cores: %d, slots: [%s]
+%s. Count: %d
+%s. CreateFile(). Error. Code: %d, Msg: %s
+%s. CreateFileMapping(). Error. Code: %d. Size: %d
+%s. Current Charge Mode: %s
+%s. D3DDeviceId: %s
+%s. DLL.BaseAddr: 0x%0.8x
+%s. DLL.FileName: %s
+%s. DLL.PkgVersion: %s
+%s. DLL.Version: %s
+%s. Data is alive again after %d updates.
+%s. Data is frozen: %d updates w\o changes. Addr: 0x%0.16x
+%s. DataSize: %s
+%s. Delayed init [ACPI] ..
+%s. Delayed init. Done.
+%s. Detect: %s | EmbFid: %s | VendorCmd: %s
+%s. Dev CL.
+%s. Dev NR.
+%s. Dev: %s
+%s. Dev: %s, HID: %s
+%s. Dev: %s, SINF.Count: %d
+%s. Device is not active.
+%s. DeviceId: 0x%0.2x, Device Revision: 0x%0.2x
+%s. DoBeforeInstall(). Failed. Name: %s, File: %s
+%s. DoInstall(). Error. Code: %d, Msg: %s, File: %s
+%s. DoLoad(). Error. (%s) Code: %d, Msg: %s
+%s. DoUninstall(). Error. Code: %d, Msg: %s
+%s. DoUnload(). Error. Code: %d, Msg: %s
+%s. Done.
+%s. Driver is not available.
+%s. Driver is ready.
+%s. Driver.Path: %s
+%s. Driver.Version: %d.%d (src: %d), Branch: %s
+%s. Driver.Version: %d.%d.%d.%d (src: %d)
+%s. EC.Dev: %s
+%s. En = 0x%0.2x
+%s. Enable MCHBAR. Failed.
+%s. Enable by DEVEN. Failed.
+%s. Enabled=%s
+%s. Error loading dll. Code: %d | %s
+%s. Error. Invalid Addr (#2): 0x%0.4x
+%s. Error. Invalid Addr: 0x%0.4x
+%s. Error. Lo: 0x%0.8x, Hi: 0x%0.8x
+%s. Error. USB, IOData, 0x0122
+%s. Error. [END].
+%s. Error. [General]
+%s. Error. [USB, JMicron]
+%s. Exception.
+%s. Exception. Path: %s
+%s. Exception. Type: %s, Msg: %s | DrvName: %s, DrvFile: %s
+%s. ExecTest(). Error. Code: 0x%0.2x
+%s. Ext bios flags: 0x%0.4x (%d). IsValid: %s
+%s. Fan DevIds: [%s]
+%s. Filled: %d\%d, attempts: %d, slots: %s, map: [%s]
+%s. Flags S0: [%s], S1: [%s], S2: [%s], S3: [%s], S4: [%s], S5: [%s]
+%s. Flags: %s
+%s. From Memory. OK.
+%s. Funcs: %d. Arch: %s
+%s. GPC: %d
+%s. GPUType: %s
+%s. GetBaseSb800() = 0x%0.4x
+%s. Graphics cap [0x%0.4x] 0x%0.8x: RP0 %d, RP1 %d, RPn %d. Limits [0x%0.4x]: 0x%0.8x
+%s. HCI not found | Dev: %s, HID: %s
+%s. HCI: %s
+%s. HSMP. %s. [%s | %s]
+%s. HTC: %s, Prochot ext\int: %s\%s. PPT: %3.1f\%3.1f, TDC: %3.1f\%3.1f, EDC: %3.1f\%3.1f. Reasons: %s
+%s. HasMSR: %s, HasTSC: %s, InvTSC: %s, BaseTSC: %f, TSC: %f
+%s. Host bridge not found.
+%s. Host bridge: 0x%0.4x at %d:%d.%d.
+%s. Hyper-V Host. HypervisorIsPresent (true -> false)
+%s. Hyper-V. Host: %s, HostOsMajor: %d
+%s. IA [0x%0.4x]: 0x%0.8x. GT [0x%0.4x]: 0x%0.8x
+%s. IMC #%d: 0x%0.8x. Alive: %s
+%s. Ignored.
+%s. Index: #%d, Name: %s
+%s. Index: %d, Name: %s
+%s. Index: %d, Name: %s, Ctx: %d
+%s. Index: %d, Name: %s, DMIProcessorId: %d (%s)
+%s. Index: %d, Name: %s, Handle: %d
+%s. Index: %d, Name: %s, Manufacturer: %s, SN: %s
+%s. Index: %d, Name: %s, Manufacturer: %s, SN: %s, FV: %s
+%s. Info.Version: %d
+%s. Init [#1] ..
+%s. Init [CPU] ..
+%s. Init [I2C] ..
+%s. Init [Platforms] ..
+%s. InstanceId: %s, DeviceId: %s
+%s. Intf=IEEE1394
+%s. Intf=NVME (by Name)
+%s. Intf=USB (by Ctrl) | C.Name: %s
+%s. Intf=USB (by Ctrl, DName) | C.Name: %s
+%s. Intf=USB (by Name)
+%s. Intf=USB (by UAS)
+%s. Invoke(0x%0.2x). Answer timeout
+%s. Invoke(0x%0.2x). Error. Code: 0x%0.2x
+%s. Invoke(0x%0.2x). OK. Code: 0x%0.2x
+%s. Invoke(0x%0.2x). Read ARG error
+%s. InvokeSet(%d). Error. Code: 0x%0.4x
+%s. Is not GPU | Index: #%d, Type: %d, Name: %s
+%s. IsRemovable
+%s. IsSSD: %s, Ex.IsNVMe: %s, BusType: %s, IntfType: %s
+%s. IsSb800
+%s. IsValid: %s
+%s. LId: 0x%0.4x, (src: %d)
+%s. Limits. SPL: %d mW, SPPT: %d mW, FPPT: %d mW, SPPT APU: %d mW, STT Min: %d mW, STT APU: %.2f C, STT HS2: %.2f C
+%s. Lithography: %d nm
+%s. Locked.
+%s. LogicalCoreCount: %d, PhysicalCoreCount: %d
+%s. MADC0\MADC1 is invalid. MADC0: 0x%0.4x, MADC1: 0x%0.4x
+%s. MADCH is invalid.
+%s. MADD0\MADD1 is invalid. MADD0: 0x%0.4x, MADD1: 0x%0.4x
+%s. MCHBAR is disabled. Try enable..
+%s. MCHBAR is not available.
+%s. MCHBAR. IMC #%d is out of range (%d).
+%s. MCHBAR. [dst]. Idx: %d, 0x%0.8x (%d)
+%s. MCHBAR: 0x%0.8x. Dev: 0x%0.4x, Reg: 0x%0.2x, Wnd: 0x%x, IMC: %d, IMCs: [%s]
+%s. MMIO.BaseAddr: 0x%0.8x
+%s. MP1. %s. [%s | %s]
+%s. MSR.PowerUnit. Watts: %3.10f, Joules: %3.10f, Times: %3.10f
+%s. ManufactureDate: %s
+%s. ManufacturerId: 0x%0.4x, DevId (raw): 0x%0.4x
+%s. MapViewOfFile(). Error. Code: %d. Size: %d
+%s. Memory limit [0x%0.4x] 0x%0.16x. PL1: %.3f W, enabled: %s. PL2: %.3f W, enabled: %s
+%s. MemoryBandwidth: %3.2f GB/s (src: %d)
+%s. MemoryBusWidth: %d bits
+%s. MemorySize: %s
+%s. MemorySize: %s (src: %d)
+%s. MemoryType: %s (src: %d)
+%s. MemoryType: %s (src: %s)
+%s. MemoryVendor: %s (src: %d)
+%s. Microcode.Revision: 0x%0.2x
+%s. Microcode: 0x%0.2x
+%s. Mismatch. Fuse: [%s], table: [%s]
+%s. NVMe (by Ctrl, Name)
+%s. NVMe (by Name)
+%s. NVMe.Major: %d, NVMe.Minor: %d, NVMe.Build: %d
+%s. Name: %s | Model: %s | Ven: %s
+%s. No CCD found
+%s. No SVI registers: %s
+%s. Nodes: %d
+%s. Nominal [0x%0.4x]: ratio %d. Level1 [0x%0.4x] 0x%0.16x: %.3f W, ratio %d. Level2 [0x%0.4x] 0x%0.16x: %.3f W, ratio %d. Control [0x%0.4x]: level %d, locked: %s. Turbo activation [0x%0.4x]: ratio %d
+%s. Not found.
+%s. Not supported.
+%s. NvAPI.NvAPI_EnumPhysicalGPUs(). Error. Code: %d
+%s. NvAPI.NvAPI_GPU_GetCurrentVoltage(V1). Error. Code: %d
+%s. NvAPI.NvAPI_GPU_GetDynamicPstatesInfo(INFO_VER1). Error. Code: %d
+%s. NvAPI.NvAPI_GPU_GetDynamicPstatesInfoEx(EX_VER1). Error. Code: %d
+%s. NvAPI.NvAPI_GPU_GetPCIIdentifiers(). Error. Code: %d
+%s. NvAPI.NvAPI_GPU_GetThermalSettings(ALL). Error. Code: %d, VIdx: %d
+%s. NvAPI.NvAPI_GPU_ThermChannelGetInfo(). Error. Code: %d
+%s. NvAPI.NvAPI_GPU_ThermChannelGetStatus(). Error. Code: %d
+%s. NvAPI_EnumPhysicalGPUs not found. | %s
+%s. NvAPI_GPU_GetAllClockFrequencies(). Error. Code: %d, VIdx: %d
+%s. NvAPI_GPU_GetAllClocks() = %d
+%s. NvAPI_Initialize(). Error. | %s
+%s. NvAPI_Unload not found. | %s
+%s. NvAPI_Unload(). Error. Code: %d
+%s. Nvme id: %0.4x:%0.4x | MN: %s | FR: %s
+%s. OK after %d fails.
+%s. OK | DLL: %s
+%s. OK | VID: 0x%0.4x, DID: 0x%0.4x, SVID: 0x%0.4x, SDID: 0x%0.4x | Name: %s, PNPDeviceId: %s
+%s. OK.
+%s. OK. Addr: 0x%0.16x -> 0x%0.16x, Changed: %s
+%s. OK. Base: 0x%0.5x (Offset: 0x%0.3x) | Arch: %s
+%s. OK. Base: 0x%0.5x, Core: 0x%0.2x, Soc: 0x%0.2x | Arch: %s
+%s. OK. Fuse: 0x%0.8x (Hi: 0x%0.8x), Width: %d%s, Shift: %d, Present: 0x%0.8x | Arch: %s%s
+%s. OK. Name: %s, File: %s
+%s. OK. Slots: %d
+%s. OK. | %s
+%s. OS (TOSVersion): %s
+%s. OS: %s (%s)
+%s. Objs: [%s]
+%s. Offset: %f
+%s. Ok. Handle: %d
+%s. Open filter key error. Path: %s
+%s. Open root key error. Path: %s
+%s. Open settings key error. Path: %s
+%s. Opening the driver...
+%s. PATA
+%s. PBOScalar. Unexpected: 0x%0.8x
+%s. PBOScalar: %.2f
+%s. PCI. Dev: %d, Func: %d, Bus: %d
+%s. PCI. VId: 0x%0.4x, DId: 0x%0.4x, SSId: 0x%0.4x, Bus: %d
+%s. PCIDev: %s
+%s. PCIVendorId: 0x%0.4x, PCIDeviceId: 0x%0.4x
+%s. PMF. %s
+%s. PMIC_DISABLED. B[5]: %d
+%s. PMIC_DISABLED. [0 -> 1]
+%s. PMIC_DISABLED. [0 -> 1]. Error.
+%s. PMIO
+%s. PMT version changed: 0x%0.4x -> 0x%0.4x. Table invalidated.
+%s. PMT. %s
+%s. PNPDeviceId: %s
+%s. PNPString: %s
+%s. Package C0: [%s], Forced idle: %s
+%s. Package [0x%0.4x]: %d C abs. PP0 [0x%0.4x]: %d C abs. PP1 [0x%0.4x]: %d C abs. GT [0x%0.4x] 0x%0.8x: TjMax - %d C, valid: %s
+%s. Package limit [0x%0.4x] 0x%0.16x. PL1: %.3f W, enabled: %s. PL2: %.3f W, enabled: %s
+%s. PlatformId: 0x%0.2x
+%s. Port: 0x%0.2x, Id: 0x%0.2x, Rev: 0x%0.2x
+%s. Port: 0x%0.2x, Ven: 0x%0.4x
+%s. Port: 0x%0.2x, Ven: 0x%0.4x (Id: 0x%0.2x, Rev: 0x%0.2x)
+%s. Power Limit Adjustment Range: %d%% to %d%%
+%s. PowerAndThmLimit. Unexpected: 0x%0.8x
+%s. PowerLimit: %d W
+%s. Prev installed. Driver installed: %s, File (exists: %s): %s, SrcFile: %s
+%s. Prev installed. SrcFile: %s
+%s. Process.BaseAddr: 0x%0.8x
+%s. Process.FileName: %s
+%s. Process.Version: %s
+%s. ProjId: 0x%0.2x
+%s. Query(bat). Error. Code: 0x%0.4x
+%s. R2F. [rails]. SWA: %d, SWB: %d, SWC: %d, SWD: %d
+%s. RAM banks: %d
+%s. ROPs: %d
+%s. RSMU. %s. [%s | %s]
+%s. Read MCHBAR. Failed.
+%s. Read RSP error
+%s. Read error. Reg: 0x%0.8x
+%s. Read error. TM: %s, Reg: 0x%0.8x
+%s. Reg: 0x%0.8x, Limit: %3.1f 
+%s. Residency: not supported.
+%s. Residency: running under hypervisor, values are not reliable.
+%s. Residency: sensor group is disabled.
+%s. Resume
+%s. Resume (0x%0.2x). Addr refresh requested.
+%s. Revision: %0.2x (src: %d)
+%s. Revision: %s
+%s. SATA
+%s. SB-RMI. %s
+%s. SM (CUs): %d
+%s. SMR. (remove flag Ssd)
+%s. SMU PMTV.Addr: 0x%0.16x, SuspendResume: %s
+%s. SMU PMTV.I: Size: %d, Cnt: %d, Known: %s, SMU Size: %d
+%s. SMU PMTV.I: table size mismatch. Conf: %d, SMU: %d. Using SMU size.
+%s. SMU PMTV.IsValid: %s
+%s. SMU PMTV: %s (0x%0.4x)
+%s. SMU Version: %s (0x%0.4x)
+%s. SN07: %s
+%s. SP: %d
+%s. SSD by Ex.IsNVMe
+%s. SSD by NVME bustype.
+%s. SSD by NominalMediaRotationRate
+%s. SSD by TRIM
+%s. SetDevState(). Error. Code: %d | Percent: %d%%
+%s. SetOvdAsVer. Ovd.Version: %d
+%s. Shader Pipelines: %d
+%s. Shader SubPipes (SM\CU units): %d
+%s. Silicon. T: %d | C.Name: %s
+%s. Slots do not fit the table, falling back
+%s. SmartSupported
+%s. Start.
+%s. Success. Id: %s, HID: %s
+%s. Suspend
+%s. TDP: %3.1f W
+%s. TJMax not detected
+%s. TJMax: %3.1f 
+%s. TM: %s, Reg: 0x%0.8x, Limit: %3.1f 
+%s. TMUs: %d
+%s. TO: %f, HSMUR: %d, MCA: %d, MCDI: %d, TSCM: %f, CPBS: %d
+%s. TO: %f, TSCS0: %d, TSCS1: %d, MCA: %d
+%s. TPC: %d
+%s. TSCMult: %f, EnergyMult: %f
+%s. TTP not supported
+%s. Table invalidated after %d failed attempts.
+%s. Table.Len = %d
+%s. Table: %s
+%s. TctlOffset. Unexpected: 0x%0.8x
+%s. TctlOffset: %d C
+%s. Temp DevIds: [%s]
+%s. TempLimit: %d C
+%s. The bus is disconnected.
+%s. Throttled time [0x%0.4x]: 0x%0.8x
+%s. TjMax: %3.1f 
+%s. Try [%s]
+%s. UAS | C.Name: %s
+%s. USB (UsbInfo) | %s, DName: %s
+%s. USB (UsbInfo). Unknown bridge | VID: 0x%0.4x, PID: 0x%0.4x, DName: %s
+%s. Units [0x%0.4x] 0x%0.8x: power 1/%d W, energy 1/%d J, time 1/%d s. Energy [0x%0.4x]: 0x%0.8x
+%s. Unknown arch: %s
+%s. Unknown base address.
+%s. Unknown chip.
+%s. Unknown general methods | DLL: %s
+%s. Unknown host bridge at 0:0.0: 0x%0.4x:0x%0.4x. Search by id..
+%s. Unknown result buffer size (%d bytes). Func: 0x%0.2x, BFB0: 0x%0.1x, BFB1: 0x%0.1x, BFB2: 0x%0.1x
+%s. Unknown result type (%d). Func: 0x%0.2x, BFB0: 0x%0.1x, BFB1: 0x%0.1x, BFB2: 0x%0.1x
+%s. Unknown vendor. Addr: 0x%0.4x, Vendor: 0x%0.4x
+%s. Unsupported chip.
+%s. UpdateBatDevices() ->
+%s. UpdateUPSDevices() ->
+%s. VID: 0x%0.4x, DID: 0x%0.4x | PNPDeviceId: %s
+%s. VPE: %d
+%s. Vendor: %s | %s
+%s. Vendor: %s, Identify: %s
+%s. Version: %d.%d
+%s. Version: %s
+%s. Version: 0x%0.2x, MaxFunc: 0x%0.2x
+%s. Version: 0x%0.4x
+%s. WMAB.IsValid: %s, WMBB.IsValid: %s
+%s. WMI.
+%s. WMI0. Unsupported WMI version. %s
+%s. WMI0. WMI Version: %s
+%s. WMI0. [BatThreshold] Addr: 0xD7 [%d]
+%s. WMI0. [BatThreshold] Addr: 0xEF [%d]
+%s. Wait ready timeout
+%s. [#%d]. Addr query failed. Addr: 0x%0.16x
+%s. [#%d]. Failed. Addr: 0x%0.16x, Size: %d
+%s. [#%d]. SMU is not responding (version query failed).
+%s. [#1] TDP: %3.1f
+%s. [#2] TDP: %3.1f
+%s. [%d]. %s
+%s. [%d]. ClockCore: %d MHz (src: %d)
+%s. [%d]. ClockMemory: %d MHz (src: %d)
+%s. [%d]. IsValid=False. %s
+%s. [%s] 0x%.4x is not readable, excluded.
+%s. [%s] Dev: %s
+%s. [0x%0.4x] 0x%0.16x. SA voltage: %.4f V, UCLK: %d MHz
+%s. [0x%0.4x] 0x%0.8x. TjMax: %d, TCC offset: %d, fan offset: %d, TCC window: %d, locked: %s
+%s. [0x%0.4x] PSF0: %.1f MHz, QCLK: %.1f MHz, QCLK reference: %.2f MHz
+%s. [0x%0.4x] Read failed.
+%s. [0x%0.8x] = 0x%0.8x
+%s. [0x%0.8x] read failed
+%s. [AI]. Revision: %0.2x (src: %d)
+%s. [BEGIN]. Ovd.Version: %d, Ovd.Supported: %d, Ovd.Enabled: %d
+%s. [C0 %s] 0x%.4x is not readable, excluded.
+%s. [CFG: 0x%0.4x (%d)], Bat.AllowThreshold: %s
+%s. [CStateBaseAddr] 0x%.4x
+%s. [CStateBaseAddr] 0x%.8x is not readable.
+%s. [CStateConfig] 0x%.16x. CC6: %d\%d\%d, C1E: %d\%d\%d
+%s. [CStateConfig] 0x%.8x is not readable.
+%s. [CStatePolicy] 0x%.16x. C1E: %d
+%s. [CStatePolicy] 0x%.8x is not readable.
+%s. [Chipset]. ChipsetName: %s
+%s. [Chipset]. SubVendorId: 0x%0.4x, SubDeviceId: 0x%0.4x
+%s. [Chipset]. SubVendorName: %s
+%s. [Chipset]. VendorId: 0x%0.4x, DeviceId: 0x%0.4x
+%s. [Chipset]. VendorName: %s
+%s. [Class: 0x%0.2x, Sel: 0x%0.2x]. Error. Code: %d
+%s. [Class: 0x%0.2x, Sel: 0x%0.2x]. In: [0x%0.2x, 0x%0.2x, 0x%0.2x, 0x%0.2x], Out: [0x%0.2x, 0x%0.2x, 0x%0.2x, 0x%0.2x]
+%s. [ClientThermalPolicies]. TJMax: %3.1f 
+%s. [Components] Done.
+%s. [END]. Ovd.Version: %d, Ovd.Supported: %d, Ovd.Enabled: %d
+%s. [Gci]. CUs: %d
+%s. [Gci]. CoreCount: %d (CUs: %d, PEsPerCU: %d)
+%s. [Gci]. ROP: %d
+%s. [Gcn]. ASICFamily: %d.%d
+%s. [Gcn]. CUs: %d
+%s. [Gcn]. ROP: %d (src: %d)
+%s. [Gcn]. TMU: %d (src: %d)
+%s. [Graphics.Ver]. Catalyst: %s | Driver: %s
+%s. [HDC] 0x%.4x is not readable, excluded.
+%s. [HWCR] 0x%.16x. CntMwait: %d, ReadOnlyLock: %d
+%s. [HWCR] 0x%.8x is not readable.
+%s. [ML, GPU_MAX]. TJMax: %3.1f 
+%s. [ML, SHUTDOWN]. TJMax: %3.1f 
+%s. [ML]. TDP: %3.1f W
+%s. [ML]. TJMax: %3.1f 
+%s. [MSR_CONFIG_TDP_CONTROL] 0x%.16x. Active level: %d, Lock: %d
+%s. [MSR_CONFIG_TDP_LEVEL%d] 0x%.16x. TDP: %d (%3.3f W), Ratio: %d, Min: %3.3f W, Max: %3.3f W
+%s. [MSR_CONFIG_TDP_NOMINAL] 0x%.16x. BaseRatio: %d, Levels: %d, Supported: %s, Valid: %s
+%s. [MSR_PKG_CST_CONFIG_CONTROL] 0x%.16x. Limit: %d, Lock: %d, IOMWait: %d
+%s. [MSR_PKG_POWER_LIMIT] 0x%.16x. PL1: %d (%3.3f W), En: %d, PL2: %d (%3.3f W), En: %d, Lock: %d
+%s. [MSR_PLATFORM_INFO] 0x%.16x. MaxNonTurboRatio: %d. [MSR_PKG_POWER_INFO] 0x%.16x. TDP: %3.3f W, Min: %3.3f W, Max: %3.3f W
+%s. [MSR_RAPL_POWER_UNIT] PU: %d, ESU: %d, TU: %d
+%s. [MSR_UNCORE_RATIO_LIMIT] 0x%.16x. Min: %d (%3.0f MHz), Max: %d (%3.0f MHz), Current: %d, Flag: %s, Valid: %s
+%s. [MSR_VR_CURRENT_CONFIG] 0x%.16x. Value: %d (%3.3f W), Lock: %d, PL4: %s
+%s. [OD5]. ClockRange (10kHz). Engine: %d..%d, Memory: %d..%d
+%s. [OD6]. ClockRange (10kHz). Engine: %d..%d, Memory: %d..%d
+%s. [ODN]. ClockRange (10kHz). Engine: %d..%d, Memory: %d..%d
+%s. [PCI]. PCIVendorId: 0x%0.4x, PCIDeviceId: 0x%0.4x
+%s. [PCI]. Revision: %0.2x
+%s. [PCI]. Revision: %0.2x (src: %d)
+%s. [PKG %s] 0x%.4x is not readable, excluded.
+%s. [PKG %s] 0x%.4x. Value: %u, Delta: %u
+%s. [PKG HDC] 0x%.4x is not readable, excluded.
+%s. [PMGT_MISC] 0x%.16x. PC6: %d
+%s. [PMGT_MISC] 0x%.8x is not readable.
+%s. [PN: %s | Y: %d], Bat.AllowThreshold: %s
+%s. [PNP]. Revision: %0.2x (src: %d)
+%s. [Tasks] Done.
+%s. [base]. BusType: %s (src: %d)
+%s. [cmd: %s, hreg: 0x%0.2x, smart_required: %s] >>
+%s. [cmd: %s] >>
+%s. [dst] TDP: %3.1f
+%s. [dst]. BusType: %s x%d (src. TR: %d MTps, LR: %d, LW: %d, LV: %d)
+%s. [dst]. Count: %d
+%s. [skip]. IsSSD: No.
+%s. [skip]. QueryIdentify(). BL: %s, CanQueryIdentify: %s
+%s. [skip]. Storage Space Device. | %s
+%s. [skip]. USB, %s, 0x%0.4x
+%s. [skip]. Virtual. | %s
+%s. [src]. Count: %d
+%s. [src]. PCIVendorId: 0x%0.4x, PCIDeviceId: 0x%0.4x
+%s. _CFG Invoke. Error.
+%s. ctlGetDeviceProperties(). Error. Code: 0x%0.4x | Index: #%d
+%s. ctlInit(). Error. Code: 0x%0.4x | DLL: %s
+%s. n_eus_per_sub_slice: %d, n_sub_slices_per_slice: %d, n_slices: %d, n_xe_cores: %d
+%s. no smart
+%s. nvapi_QueryInterface not found. | %s
+%s. nvmlInit(). Error. Code: %d
+%s.%sACPIDev: %s
+%s.%sWMIDev.ACPIDev: %s
+%s.%sWMIDev: %s
+%s.Seek not implemented$Operation not allowed on sorted list
+%s: %s
+%s[%d]
+%s\%s\%s\%s\
+%s\Instances\%s
+%s|%s
+%s|%s|%s
+%s|%s|%s|%s
+&amp;
+&gt;
+&lt;
+&quot;
+'%s' is an invalid mask at (%d)$''%s'' is not a valid component name
+'%s' is not a valid date
+'%s' is not a valid time!'%s' is not a valid date and time '%d.%d' is not a valid timestamp!'%s' is not a valid boolean value
+'+,-.
+(%s) / %s
+(0x%0.2x) %s
+(CL-RCD-RP-RAS) / %s
+(Exception %s in module %s at %p.
+(TM)
+(auto)
+(auto)HKLM\HARDWARE\ACPI\DSDT\VBOX__\
+(auto)HKLM\HARDWARE\ACPI\DSDT\xen\
+(auto)HKLM\HARDWARE\ACPI\FADT\VBOX__\
+(auto)HKLM\HARDWARE\ACPI\FADT\xen\
+(auto)HKLM\HARDWARE\ACPI\RSDT\VBOX__\
+(auto)HKLM\HARDWARE\ACPI\RSDT\xen\
+(auto)HKLM\SOFTWARE\Microsoft\Virtual Machine\Guest\Parameters\
+(auto)HKLM\SOFTWARE\Microsoft\Virtual Machine\Guest\Parameters\\HostingSystemOsMajor
+(auto)HKLM\SOFTWARE\Microsoft\Virtual Machine\Guest\Parameters\\PhysicalHostName
+(auto)HKLM\SOFTWARE\VMware, Inc.\VMware Tools\
+(auto)HKLM\SYSTEM\ControlSet001\Services\VMTools\
+(auto)HKLM\SYSTEM\CurrentControlSet\Services\VBoxGuest\
+(auto)HKLM\SYSTEM\CurrentControlSet\Services\VBoxMouse\
+(auto)HKLM\SYSTEM\CurrentControlSet\Services\VBoxSF\
+(auto)HKLM\SYSTEM\CurrentControlSet\Services\VBoxService\
+(auto)HKLM\SYSTEM\CurrentControlSet\Services\VBoxVideo\
+(auto)HKLM\SYSTEM\CurrentControlSet\Services\VMTools\
+(auto)HKLM\SYSTEM\CurrentControlSet\Services\VirtIO-FS Service\
+(auto)HKLM\SYSTEM\CurrentControlSet\Services\VirtioSerial\
+(auto)HKLM\SYSTEM\CurrentControlSet\Services\vioscsi\
+(auto)HKLM\SYSTEM\CurrentControlSet\Services\viostor\
+(auto)HKLM\SYSTEM\CurrentControlSet\Services\vpc-s3\
+(auto)HKLM\SYSTEM\CurrentControlSet\Services\vpcbus\
+(auto)HKLM\SYSTEM\CurrentControlSet\Services\vpcuhub\
+(auto)HKLM\SYSTEM\CurrentControlSet\Services\xennet6\
+(auto)HKLM\SYSTEM\CurrentControlSet\Services\xennet\
+(auto)HKLM\SYSTEM\CurrentControlSet\Services\xensvc\
+(basic) procedure 
+(orphan package)
+(tm)
+(x1-9050)
+(x2-6070)
+(x2-9060)
+(x32)
+(x64)
+*+,-
+*[System[
++%d(%d)
++0.9V
++1.25V
++1.2V
++1.5V
++1.8V
++12V
++2.5V
++3.3V
+, %3.1f..%3.1f W
+, (shared)
+, (shared, %d cores)
+, DieCount: %d
+, Signal Loading: 
+, unconfirmed
+,Error in regular expression at offset %d: %s
+,MAP1001
+,MAP1002
+,MAP1003
+,MAP1201
+,MAP1202
+,MAP1601
+,MAP1602
+-----------------------------
+-128L(x3-9060)
+-12V
+-232L(x3-6070)
+-232L(x3-9070)
+-PHISON-
+-invalid-
+-way
+.%4:.7d
+.%s(). Error. SPD size is invalid. %s
+.Add()
+.AddFan(). Name: %s, KEx: %s, Idx: %d
+.AddTemperature(). Name: %s, KEx: %s, Idx: %d
+.AddVoltage(). Name: %s, KEx: %s, Idx: %d, Ri: %f, Rf: %f, Vf: %f
+.CheckDataStale()
+.CheckHyperV()
+.CheckInfo_0(#%d)
+.CheckInfo_1(#%d)
+.CheckInfo_Ctrls(#%d)
+.CheckIsSSD
+.CheckSocket(). #%d. Not Valid. Error: %d
+.CheckUseCPUBaseInfo()
+.Close()
+.CloseAllOwned()
+.Connect(). (ClientID = 0). Error. Code: %d, Port: %s
+.Connect(). FilterConnectCommunicationPort(). Error. Code: %d, Port: %s
+.ControlSmart(#%d) = %d
+.Create()
+.Create(). DDR5.
+.Create(). IsValid: %s
+.Create(). Name: %s, Vendor: %s
+.CreateD3DByPCIInfo()
+.Dbg: %s
+.Detect()
+.Detect(). I2C: %s, (DetectIndex: #%d) [%s]
+.DoAfterCreate()
+.DoAfterDetect()
+.DoBatSetThreshold()
+.DoBeforeDestroy(). By Handle 0x%0.4x
+.DoBeforeInstall()
+.DoCreate(). Skip (SPD size). Used < %d. %s
+.DoCreateCores()
+.DoCreateD3D()
+.DoDetect()
+.DoDetect(). Attempt to use. %s
+.DoDetectI2C()
+.DoExecute() ActiveThreadsCount changed. Count: %d
+.DoExecute() Exception. Msg: %s
+.DoExecute() Something went wrong. All threads were stopped without cancel operation. Disconnect client.
+.DoGetHostRW(Res). Exception. Smart: 0x%0.2x (%s) | R.Val: %f, Unit: %s, Msg: %s
+.DoInit()
+.DoInitBus()
+.DoInvoke()
+.DoLoadLibrary(%s). Code: %d
+.DoOSResume()
+.DoOSSuspend()
+.DoOSSuspendResume()
+.DoOn[ACS]Changed(). %s.
+.DoQueryNVMeLogPage
+.DoReady(). Name: %s, Fans: %d, Temperatures: %d, Voltages: %d
+.DoReady(). Vendor: %s, Port: 0x%0.2x, Addr: 0x%0.4x, Rev: 0x%0.2x
+.DoSendVendorCmd
+.DoSendVendorCmdNVMe
+.DoStop().
+.DoUpdateContainer(). DoDevicesUpdate(s: %d) -->
+.EnablePMIC()
+.EnableWnd()
+.EndUpdate()
+.EnsureSleepStateComputed()
+.FreeLib()
+.GBCT
+.GHCI
+.GXore Technologies
+.GetAMDDevices()
+.GetBaseSb800()
+.GetDmi()
+.GetDrives()
+.GetIsBatAllowThreshold()
+.GetMessage() FilterGetMessage Error. Code: 0x%0.8x
+.GetNvidiaDevices()
+.GetThermalSettings()
+.GetVendor
+.HWFinalize()
+.HWInitialize()
+.Identify(#%d) = %d
+.IdentifyNVMe(#%d). DeviceIoControl(). 1. Error: %d
+.IdentifyNVMe(#%d). DeviceIoControl(). 2. Error: %d
+.IdentifyNVMe(#%d). DeviceIoControl(). Error. Code: %d
+.IdentifyNVMe(#%d). DeviceIoControl(). [1]. Error. Code: %d
+.IdentifyNVMe(#%d). DeviceIoControl(). [2]. Error. Code: %d
+.IdentifyNVMe(#%d). Error. Returned=%d.
+.IdentifyNVMe(#%d). Error. Returned=0.
+.IdentifyNVMe(#%d). OK.
+.IdentifyNVMeRst(#%d). DeviceIoControl(). Error. Code: %d
+.IdentifyNVMeRst(#%d). OK.
+.IdentifyNVMeVROC(#%d). DeviceIoControl(). Error. Code: %d
+.IdentifyNVMeVROC(#%d). Error. Returned=0.
+.IdentifyNVMeVROC(#%d). OK.
+.Init()
+.Init(). Unavailable
+.InitAMD()
+.InitAddr()
+.InitBaseAddress()
+.InitBaseFreg()
+.InitCCDs()
+.InitClockLimits()
+.InitConf()
+.InitConfig()
+.InitConfigPower()
+.InitCoreSlots()
+.InitDevInfo()
+.InitDevice()
+.InitDramAddr() [Monitor].
+.InitDramAddr() [Single64].
+.InitDramAddr() [Zen1, #0].
+.InitDramAddr() [Zen1, #1].
+.InitFuncsByConf()
+.InitGPUInfo()
+.InitGPULimits()
+.InitGPUOvd()
+.InitGPUType()
+.InitImc()
+.InitInfo()
+.InitPCI()
+.InitPCIDevice()
+.InitPCIInfo()
+.InitPMConf()
+.InitPlatform()
+.InitPowerUnits()
+.InitPowerUnits(). [MSR_RAPL_POWER_UNIT] PU: %d, ESU: %d, TU: %d
+.InitSMU()
+.InitSensors()
+.InitTCtrl()
+.InitTHM_DIE_TEMP()
+.InitTJMax()
+.InitThermThrottle()
+.InitThermTrip()
+.InitTjMax()
+.InitVersion()
+.Install()
+.Invoke(%s)
+.Load()
+.LoadLib(). Add NVSMI path to Env. %s
+.LogCcdPresentProbe()
+.LogChanges()
+.LogConfigTdp()
+.LogFrequency()
+.LogInfo(#%d)
+.LogPerfLimit()
+.LogPower()
+.LogThermal()
+.NcInit()
+.OnChanged(). %s.
+.OnOSSuspendResume()
+.Open()
+.OpenRegistryKeys()
+.Owner
+.PrepareCoreOffsetMap()
+.ProcessMessage() FilterReplyMessage Error. Code: 0x%0.8x - Stop thread.
+.ProcessMessages() GetQueuedCompletionStatus Error. Code: 0x%0.8x
+.QueryAta(#%d)
+.QueryBaseWMI(). Exception. Msg: %s
+.QueryDeviceFormFactor
+.QueryDrivesByDevices()
+.QueryDrivesByIndexes()
+.QueryDrivesByWMI()
+.QueryGeometry
+.QueryIdentify(#%d)
+.QueryInfo(#%d)
+.QueryModel
+.QueryNVMe(#%d)
+.QueryNVMeHealth(#%d). DeviceIoControl(). Error. Code: %d
+.QueryNVMeHealth(#%d). DeviceIoControl(). [1]. Error. Code: %d
+.QueryNVMeHealth(#%d). DeviceIoControl(). [1]. Error: %d
+.QueryNVMeHealth(#%d). DeviceIoControl(). [2]. Error. Code: %d
+.QueryNVMeHealth(#%d). DeviceIoControl(). [2]. Error: %d
+.QueryNVMeHealth(#%d). Error. Returned=0.
+.QueryNVMeHealth(#%d). OK.
+.QueryNVMeHealth951(#%d). DeviceIoControl(). Error. Code: %d
+.QueryNVMeHealth951(#%d). Error. Returned=0.
+.QueryNVMeHealth951(#%d). OK.
+.QueryNVMeHealthInfo(#%d) = %d, cmd: %s (src: %s)
+.QueryNVMeHealthRst(#%d). DeviceIoControl(). Error. Code: %d
+.QueryNVMeHealthRst(#%d). OK.
+.QueryNVMeHealthVROC(#%d). DeviceIoControl(). Error: %d
+.QueryNVMeHealthVROC(#%d). Error. Returned=0.
+.QueryNVMeHealthVROC(#%d). OK.
+.QueryProperty
+.QueryScsi
+.QuerySize
+.QuerySmartATA(#%d) = %d, cmd: %s
+.QuerySmartAttributes(#%d) = %d
+.QuerySmartThresholds(#%d) = %d
+.RS_A
+.RS_B
+.RS_C
+.ReadCore()
+.ReadDriverInfo()
+.ReadDriverInfo(). DoReadDriverInfo() Exception.
+.ReadFanValues(RegSensors). [GET_FAN, IPAR: 0x%0.2x]. Data: %s
+.ReadInfo()
+.ReadLimit()
+.ReadSize(). Exception. 
+.RefreshAddrOrInvalidate()
+.RefreshDramAddr()
+.RegisterDevices(%s)
+.RegisterObjects(%s)
+.SBCT
+.SINF
+.SPFC
+.SQTY
+.ScanSPDs()
+.SetPage(DDR4). Page: %d, Addr: 0x%0.2x. Error. Code: %d
+.SetPage(DDR5) [wr]. Page: %d, Addr: 0x%0.2x. Error. Code: %d
+.SmbDetect()
+.SmbInit()
+.SmbInvoke()
+.Start(). CreateIoCompletionPort(). Error. Code: %d
+.TMC_Init()
+.TransferTableToDram()
+.TryAddDrive
+.Uninstall()
+.Unload()
+.Update.ReadTable()
+.UpdateActivity()
+.UpdateDataViaOVDv8()
+.UpdateDevices()
+.UpdateDt()
+.UpdateFan()
+.UpdateIsModernStandby()
+.UpdateLoads()
+.UpdateMemory()
+.UpdatePackage()
+.UpdatePerfLimitReasons()
+.UpdatePkgC0()
+.UpdatePower()
+.UpdateSpeed()
+.UpdateTemperature()
+.UpdateVoltage()
+.VerifyCoreSlots()
+.WMaxDetect()
+.WMaxInit()
+.WMaxInvoke()
+.Wmi0Init()
+._WDG
+.exe
+.log
+.sys
+/!-012
+/%s/%s/%s/%d/
+/%s/,;;;,/%s/
+00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899000102030405060708090A0B0C0D0E0F101112131415161718191A1B1C1D1E1F202122232425262728292A2B2C2D2E2F303132333435363738393A3B3C3D3E3F404142434445464748494A4B4C4D4E4F505152535455565758595A5B5C5D5E5F606162636465666768696A6B6C6D6E6F707172737475767778797A7B7C7D7E7F808182838485868788898A8B8C8D8E8F909192939495969798999A9B9C9D9E9FA0A1A2A3A4A5A6A7A8A9AAABACADAEAFB0B1B2B3B4B5B6B7B8B9BABBBCBDBEBFC0C1C2C3C4C5C6C7C8C9CACBCCCDCECFD0D1D2D3D4D5D6D7D8D9DADBDCDDDEDFE0E1E2E3E4E5E6E7E8E9EAEBECEDEEEFF0F1F2F3F4F5F6F7F8F9FAFBFCFDFEFF0123456789ABCDEF
+0123456789ABCDEF
+0123456789abcdef
+02IC Co Ltd
+040904E4
+073A1EFE-A2C6-41EE-9E3F-22C932A366C4
+0@P`
+0x%0.2x
+0x%0.2x (%d)
+0x%0.2x (%d), %s
+0x%0.2x, 0x%0.2x
+0x%0.4x
+0x%0.4x (%s, %s)
+0x%0.4x (Family: 0x%0.2x, Model: 0x%0.2x, Stepping: 0x%0.2x, PkgType: 0x%0.2x)
+0x%0.4x (_Family: 0x%0.2x, _ExtFamily: 0x%0.2x, _Model: 0x%0.2x, _ExtModel: 0x%0.2x, Stepping: 0x%0.2x)
+0x%0.4x - 0x%0.4x
+0x%0.8x
+1.05VSB
+1.0V VLDO
+1.4.0.54322
+1.8"
+1.8V VLDO
+1006
+112L BiCS5
+12-Core Processor
+1200  (Unicode)
+1201  (Unicode - Big-Endian)
+128L(B36R)
+128L(B37R)
+132-BL-E758
+144L(N38A)
+144L(N38B)
+14nm
+15nm
+16-Core Processor
+1600X
+162L BiCS6
+16B-SO-DIMM
+16Mb
+16nm
+16nm(B95A)
+16nm(L95B)
+1700X
+176L(B47R)
+176L(B47T)
+176L(N48R)
+17761776
+17D806C2-4E38-4567-B00C-051C52396BFE.1
+17D806C2-4E38-4567-B00C-051C52396BFE.2
+1800X
+192L(N4PA)
+192L(Q5171A)
+19nm
+1Y;YEY%Y
+2.5"
+2.5VSB
+20nm
+20nm(B85T)
+20nm(L84A)
+20nm(L84C)
+20nm(L85A)
+20nm(L85C)
+218L BiCS8
+21nm
+2210 [Cobain]
+2260ROM
+2262ROM
+2263ROM
+2264ABRO
+2264ROM
+2265ABRO
+2267ABRO
+2270ROM
+2280
+232L(B57T)
+232L(B58R)
+232L(N58R)
+24-Core Processor
+2400
+24nm
+2550
+25nm(B74A)
+25nm(L73A)
+25nm(L74A)
+25nm(M73A)
+268.10
+26nm
+2700X
+276L(B68S)
+27nm
+3.5"
+319999
+32-Core Processor
+32-bit Edition
+32B-SO-DIMM
+32L(B05A)
+32L(B0KB)
+32L(L04A)
+32L(L05A)
+32L(L05B)
+32L(L06A)
+32L(L06B)
+32Mb
+32nm
+34nm(B63A)
+34nm(L63B)
+34nm(M62A)
+3COM
+3D PLUS
+3Dlabs
+3Leaf Networks
+3ParData
+3VCC
+3VSB
+3Y Power Technology
+3dv1
+3dv1-24L
+3dv2-32L
+3dv2-36L
+3dv2-64L
+3dv3-128L
+3dv3-48L
+3dv4
+3dv4-64L
+3dv4-72L
+3dv5
+3dv5-92L
+3dv5-96L
+3dv6-128L
+3dv6-136L
+3dv6e-136L
+3dv7-176L
+3dv8-236L
+3dv8-238L
+41nm
+42nm
+43nm
+48L BiCS2
+5.25"
+50nm(L52A)
+512B
+51nm
+56nm
+5VSB
+6-Core Processor
+64-Core Processor
+64-bit Edition
+64L BiCS3
+64L(B16A)
+64L(B17A)
+64L(N18A)
+6To4
+70392468-5080-4FCD-96AD-AA8D3B44018C
+70nm
+72B-SO-CDIMM
+72B-SO-RDIMM
+72B-SO-UDIMM
+789:
+789:;<=>?
+7A2E20B1-162B-47C7-A003-9D2B3C33A042
+8-Core Processor
+802.3
+802.5
+878.2
+880GMH/USB3
+88NR2241
+88NV1160
+88SS1092
+88SS1093
+88SS1321
+8B3F824F-9351-4E05-AD11-F2112A3B69C5-CDW
+9100 PRO [PM9E1]
+965P-S3
+96L BiCS4
+96L(B27A)
+96L(B27B)
+96L(M26A)
+96L(N28A)
+97F0DDA3-ABB6-4F95-815E-7FD8CA71F98D
+:;<=>?@
+:mm:ss
+<1.8"
+<8>?4567
+<QueryList>  <Query Id="0" Path="%0:s">    <Select Path="%0:s">%1:s</Select>  </Query></QueryList>
+============= Driver info =============
+======================
+=================================
+=======================================
+@ %3.0f MHz, (%3.2f ns) : %s
+@ e,e
+@,qDq
+@DHL
+@GetPackageInfoTable
+@TDrvPUtilWindow
+@`^x^
+A Force Manufacturing Ltd
+A call to an OS function failed
+A-DATA Technology
+A19nm
+A320M-HDV
+A60 MUV
+A890GXM-A
+A93B5D2A_3727_482A_97AA_7517F1EA744D_%s
+AAAA
+AAAaaa
+AAM, 
+AAM_ENABLED, 
+AANetcom Incorporated
+AB350
+AB350 Pro4
+AB350-Gaming 3-CF
+AB350M
+AB350M Pro4
+AB350M-HDV
+ABIT Electronics (Shenzhen) Co Ltd
+ACER 
+ACFlow
+ACPI
+ACPI Digital Co Ltd
+ACPI\ThermalZone
+ACPI_HAL
+ACPresent
+ACRN
+ACRN 
+ACRNACRNACRN
+ACS%d
+ACTEL
+ACTION_MAX
+ACmaxX05
+ACmaxX1
+ACmaxX2
+AD102
+AD103
+AD104
+AD106
+AD107
+ADATA
+ADATA SP580
+ADATA SU700
+ADATA SX950
+ADATA_IM2S
+ADATA_IMSS
+ADATA_ISSS
+ADK Media Group
+ADL2_Adapter_ASICFamilyType_Get
+ADL2_Adapter_Active_Get
+ADL2_Adapter_ChipSetInfo_Get
+ADL2_Adapter_DedicatedVRAMUsage_Get
+ADL2_Adapter_FrameMetrics_Caps
+ADL2_Adapter_FrameMetrics_FrameDuration_Disable
+ADL2_Adapter_FrameMetrics_FrameDuration_Enable
+ADL2_Adapter_FrameMetrics_FrameDuration_Get
+ADL2_Adapter_FrameMetrics_FrameDuration_Start
+ADL2_Adapter_FrameMetrics_FrameDuration_Stop
+ADL2_Adapter_FrameMetrics_Get
+ADL2_Adapter_FrameMetrics_Start
+ADL2_Adapter_FrameMetrics_Stop
+ADL2_Adapter_Graphic_Core_Info_Get
+ADL2_Adapter_MemoryInfo2_Get
+ADL2_Adapter_MemoryInfo3_Get
+ADL2_Adapter_MemoryInfoX4_Get
+ADL2_Adapter_MemoryInfo_Get
+ADL2_Adapter_NumberOfAdapters_Get
+ADL2_Adapter_ObservedClockInfo_Get
+ADL2_Adapter_VideoBiosInfo_Get
+ADL2_FPS_Caps
+ADL2_FPS_Settings_Get
+ADL2_GcnAsicInfo_Get
+ADL2_Graphics_Versions_Get
+ADL2_Main_Control_Create
+ADL2_Main_Control_Destroy
+ADL2_New_QueryPMLogData_Get
+ADL2_Overdrive5_CurrentActivity_Get
+ADL2_Overdrive5_FanSpeedInfo_Get
+ADL2_Overdrive5_FanSpeed_Get
+ADL2_Overdrive5_ODParameters_Get
+ADL2_Overdrive5_PowerControlAbsValue_Get
+ADL2_Overdrive5_PowerControlInfo_Get
+ADL2_Overdrive5_PowerControl_Get
+ADL2_Overdrive5_Temperature_Get
+ADL2_Overdrive6_Capabilities_Get
+ADL2_Overdrive6_CurrentPower_Get
+ADL2_Overdrive6_CurrentStatus_Get
+ADL2_Overdrive6_FanSpeed_Get
+ADL2_Overdrive6_TargetTemperatureRangeInfo_Get
+ADL2_Overdrive6_Temperature_Get
+ADL2_OverdriveN_CapabilitiesX2_Get
+ADL2_OverdriveN_Capabilities_Get
+ADL2_OverdriveN_FanControl_Get
+ADL2_OverdriveN_PerformanceStatus_Get
+ADL2_OverdriveN_PowerLimit_Get
+ADL2_OverdriveN_Temperature_Get
+ADL2_Overdrive_Caps
+ADL_Adapter_ASICFamilyType_Get
+ADL_Adapter_Active_Get
+ADL_Adapter_AdapterInfo_Get
+ADL_Adapter_ChipSetInfo_Get
+ADL_Adapter_DedicatedVRAMUsage_Get
+ADL_Adapter_ID_Get
+ADL_Adapter_MemoryInfo2_Get
+ADL_Adapter_MemoryInfo3_Get
+ADL_Adapter_MemoryInfo_Get
+ADL_Adapter_NumberOfAdapters_Get
+ADL_Adapter_ObservedClockInfo_Get
+ADL_Adapter_VideoBiosInfo_Get
+ADL_Display_AdapterID_Get
+ADL_Graphics_Versions_Get
+ADL_Main_Control_Create
+ADL_Main_Control_Destroy
+ADL_Overdrive5_CurrentActivity_Get
+ADL_Overdrive5_FanSpeedInfo_Get
+ADL_Overdrive5_FanSpeed_Get
+ADL_Overdrive5_ODParameters_Get
+ADL_Overdrive5_PowerControlAbsValue_Get
+ADL_Overdrive5_PowerControlInfo_Get
+ADL_Overdrive5_PowerControl_Get
+ADL_Overdrive5_Temperature_Get
+ADL_Overdrive6_Capabilities_Get
+ADL_Overdrive6_CurrentPower_Get
+ADL_Overdrive6_CurrentStatus_Get
+ADL_Overdrive6_FanSpeed_Get
+ADL_Overdrive6_TargetTemperatureRangeInfo_Get
+ADL_Overdrive6_Temperature_Get
+ADL_Overdrive_Caps
+ADM1024
+ADM1027
+ADMtek Incorporated
+ADT7462
+ADT7463
+ADT7468
+ADT7473
+ADT7475
+ADT7476
+ADT7490
+ADTEC Corporation
+ADTechnology
+ADVAN Inc
+AENEON
+AERO
+AEXEA
+AFOX
+AFOX 
+AIM Corporation
+AISTOR
+AITC Memory
+AKM Company Ltd
+AKind
+ALLFLASH Technology Limited
+ALPHA Technologies
+ALi Corp (Abilis Systems)
+AM/PM
+AMC6821
+AMCC
+AMD SMU PMT
+AMIC Technology
+AMP, 
+AMPM
+AMPM 
+AMS (Jiangsu Advanced Memory Semi)
+AMS(Austria Micro)
+AMW1
+AMW3
+AMWW
+AOA110
+AOA150
+AONDEVICES Inc
+AORUS
+AOpen
+AP Memory
+APACER
+APCBattReplaceDate
+APCEnvironment
+APCGeneralCollection
+APCLineFailCause
+APCProbe1
+APCProbe2
+APCSensitivity
+APCStatusFlag
+APCUPSFirmwareRevision
+APEX-INFO
+API NetWorks
+APM, 
+APML_POWER
+APM_ENABLED, 
+APU with AMD Radeon R2 Graphics
+APU with AMD Radeon R3 Graphics
+APU with AMD Radeon R4 Graphics
+APU with AMD Radeon R5 Graphics
+APU with Radeon(TM) HD Graphics
+APU with Radeon(tm) HD Graphics
+APU with Radeon(tm) R3
+ARC International
+ARCNET
+ARM Ltd
+ASK Technology Group Limited
+ASMedia
+ASRock
+ASRock AOD790GX/128M
+ASSIA Inc
+ASSOCIATORS OF {%s.DeviceID="%s"} WHERE AssocClass = %s
+ASSOCIATORS OF {Win32_PnPEntity.DeviceID="%s"} WHERE AssocClass = Win32_PnPAllocatedResource ResultClass = Win32_PortResource
+ASTC
+ASUS
+ASUS 
+ASUSTeK
+ASUSTeK Computer INC.
+ASUSWMI
+ASint Technology
+ATA%d
+ATA8-ACS
+ATI Technologies
+ATO Solutions Co Ltd
+ATP Electronics Inc
+AVAILABLE, 
+AVCC
+AVCC3
+AVED Memory
+AVG_CORE_COUNT
+AVM gmbH
+AVSB
+AX370
+AX370-Gaming 5
+AX370-Gaming K7
+Abacus Peripherals Private Limited
+Abbreviated
+Ability Industries Ltd
+Abit
+Abko Co Ltd
+AbsoluteStateOfCharge
+Abstract Error?Access violation at address %p in module '%s'. %s of address %p
+AcSiP Technology Corporation
+Acacia Communications
+Acbel Polytech Inc
+Accelerant Networks
+Accelerated Memory Production Inc
+Accelerator
+Access violation
+AccessType
+Access_EC
+Access_ISABUS.HTP.Method
+Access_Intel_BIOS_Mailbox
+Access_Intel_OC_Mailbox
+Access_JMicron_SMART
+Access_PCI
+Access_SMBUS.HTP.Method
+Accord Software & Systems Pvt. Ltd
+Accton Technology
+Acer
+Achronix Semiconductor
+Acorn Computers
+Acorn Networks
+Active
+Active Cores
+Active-Semi Inc
+ActiveLevel
+ActivePower
+Activity
+Actrans System Inc
+Adamway
+Adaptec Inc
+Adaptive
+Addlink
+Addressing
+Adesto Technologies
+Adhoc Technologies
+Adimos
+AdminStatus
+Admor Memory
+Adobe Systems
+Advance Modules
+Advanced Fibre
+Advanced Hardware Arch.
+Advantage Memory
+Advantech Co Ltd
+Aero 14
+Aerospace Science Memory Shenzhen
+Aeva Inc
+Afa Technologies
+Agate Logic Inc
+Agate Semiconductor
+Agere Systems
+Agile Memory Technology Co Ltd
+Agilent Technologies
+Aica Kogyo Ltd
+Aigo Data Security Technology Co. Ltd
+Aigo Electronic Technology Co Ltd
+Air Computers SRL
+AirDisk
+Airflow Temperature
+Airgo Networks
+Airmont
+Aixi Technology
+Akeana
+AlarmInhibited
+Albatron Technology Co Ltd
+Alcatel Mietec
+Alchemy Semiconductor
+Aldebaran
+Alder Lake
+Alder Lake-H/P/U
+Alder Lake-N
+Alder Lake-S
+Alienware
+Align Manufacturing
+Alkaline Manganese
+All Bit Semiconductor
+Allayer Technologies
+Allegro Microsystems LLC
+Allegro Networks
+Alliance Memory Inc
+Allied-Signal
+Allwinner Technology
+Alphamosaic Ltd
+Altair Semiconductor
+Altera
+Altitude
+Altium Ltd
+AltoBeam
+Amazon
+Amber Lake
+Amber Lake-Y
+Ambiq Micro
+Ambric Inc
+American Computer & Digital Components Inc
+Amicus Wireless Inc
+Amimon
+Ampere Computing
+Ample Communications
+AnHui Conner Storage Co Ltd
+Anadigm (Anadyne)
+Analog Devices
+Ancestor for '%s' not found
+Ancore Technology Corporation
+Andes Technology Corporation
+Annapurna Labs
+Anpec Electronics
+Antec Hadron
+Antec Memory
+Anucell Technology Holding
+Anurag
+Anvo-Systems Dresden GmbH
+Any Core C0 Residency
+AnyCore
+AnyGfx
+ApaceWave Technologies
+Apacer
+Apacer Technology
+Apex Microelectronics Co Ltd
+ApicId
+Aplus Flash Technology
+Apollo Lake/I/D
+ApparentPower
+Apple
+Apple Computer
+Apple Virtualization
+Apple Virtualization 
+Application Error1Format '%s' invalid or incompatible with argument
+Approved Memory Corporation
+April
+Aquantia
+Aquarius Production Company LLC
+Arch
+ArchGroup
+ArchiTek Corporation
+Architecture
+Arcturus
+Ardent Technologies
+Argument out of range#Unbalanced stack or queue operation
+Aril Computer Company
+Arkados
+Arm Technology (China) Co Ltd
+Arrandale/Clarkdale
+Array 
+Array Microsystems
+Arrow Lake
+Arrow Lake-H
+Arrow Lake-S
+Arrow Lake-U
+Artery Technology Co Ltd
+Artesyn Technologies
+Artimi
+Artmem Technology Co Ltd
+Asgard
+Asparix
+Aspex Technology
+Asrock Inc
+Assertion failed
+Associativity
+Astec International
+Aster Electronics
+Astera Labs Inc
+AstraTek
+Astute Networks
+Astute Networks Inc
+Asymmetrical
+AtRate
+AtRateOK
+AtRateTimeToEmpty
+AtRateTimeToFull
+Athlon
+Atla Electronics Co Ltd
+Atmel
+Atrua Technologies Inc
+Auburndale/Havendale
+AudibleAlarmControl
+Audience Inc
+August
+Augusta Technology Inc
+Auradine
+AuroraNetics
+AuthenticAMD
+AutoDemotion
+Autonomous
+Avago Technologies
+Available Reserved Space
+Available Spare
+Available Spare Threshold
+Availink
+Avalanche Technology
+Avant Technology
+Avantium Corporation
+Avaton/Rangely
+Avell High Performance
+Average Erase Count
+AverageCurrent
+AverageTimeToEmpty
+AverageTimeToFull
+Avexir Technologies Corporation
+Aviva Links Inc
+AwaitingPower
+Axel Electronics Co Ltd
+Axell Corporation
+Axia Memory Technology
+Axiado Corporation
+Axign
+Axis Communications
+Axonne Inc
+Ayar Labs
+Azanda Network Devices
+B.C.
+B150M-C
+B150M-C D3
+B350 GAMING PLUS (MS-7A34)
+B360 AORUS GAMING 3 WIFI-CF
+B360M H
+B360M PRO-VDH (MS-7B24)
+B450 AORUS ELITE
+B450 AORUS ELITE V2
+B450 AORUS PRO
+B450 AORUS PRO WIFI
+B450 GAMING X
+B450 Pro4
+B450 Steel Legend
+B450-A PRO (MS-7B86)
+B450M AORUS ELITE
+B450M AORUS ELITE-CF
+B450M AORUS M
+B450M AORUS M-CF
+B450M DS3H
+B450M GAMING
+B450M GAMING-CF
+B450M H
+B450M I AORUS PRO WIFI
+B450M I AORUS PRO WIFI-CF
+B450M K
+B450M Pro4
+B450M Pro4 R2.0
+B450M S2H
+B450M Steel Legend
+B550 AORUS ELITE
+B550 AORUS ELITE AX
+B550 AORUS ELITE AX V2
+B550 AORUS ELITE AX V3
+B550 AORUS ELITE V2
+B550 AORUS MASTER
+B550 AORUS PRO
+B550 AORUS PRO AC
+B550 AORUS PRO AX
+B550 GAMING X
+B550 GAMING X V2
+B550 UD AC
+B550 UD AC-Y1
+B550 VISION D
+B550 VISION D-P
+B550-A PRO (MS-7C56)
+B550I AORUS PRO AX
+B550M AORUS ELITE
+B550M AORUS PRO
+B550M AORUS PRO AX
+B550M AORUS PRO-P
+B550M DS3H
+B550M DS3H AC
+B550M GAMING
+B550M H
+B550M S2H
+B560I AORUS PRO AX
+B560M AORUS ELITE
+B560M AORUS PRO
+B560M AORUS PRO AX
+B650 AORUS ELITE
+B650 AORUS ELITE AX
+B650 AORUS ELITE AX ICE
+B650 AORUS ELITE AX V2
+B650 AORUS ELITE V2
+B650 GAMING X AX
+B650E AORUS ELITE AX ICE
+B650M AORUS ELITE
+B650M AORUS ELITE AX
+B650M AORUS PRO
+B650M AORUS PRO AX
+B650M GAMING PLUS WIFI (MS-7E24)
+B650M-C
+B650M-CW
+B650M-CWX
+B650M-CX
+B660 DS3H AC DDR4
+B660 DS3H AC DDR4-Y1
+B660 DS3H DDR4
+B660 DS3H DDR4-Y1
+B660GTN
+B660M DS3H AX DDR4
+B75M-D3H
+B850 GAMING PLUS WIFI (MS-7E56)
+B850M GAMING PLUS WIFI6E (MS-7E81)
+B850M Steel Legend WiFi
+B85M-DGS
+BAE Systems (Loral)
+BC501
+BC511
+BC701
+BC901
+BF Goodrich Data.
+BHYVE
+BHYVE 
+BHyVe
+BINFNAN
+BIOS
+BIWIN 
+BL, 
+BLKAudibleAlarmControl
+BLKBatteryStatus
+BLKBatterySystem
+BLKBatterySystem.BLKCharge
+BLKBatterySystem.BLKVoltage
+BLKCharge
+BLKConfig
+BLKConfigApparentPower
+BLKConfigBatteryVoltage
+BLKConfigFrequency
+BLKConfigOverloadTransfer
+BLKConfigVoltage
+BLKControls
+BLKDelayBeforeReboot
+BLKDelayBeforeShutdown
+BLKDelayBeforeStartup
+BLKDevice
+BLKFrequency
+BLKHighVoltageTransfer
+BLKHighVoltageTransferMax
+BLKHighVoltageTransferMin
+BLKInput
+BLKInput.BLKFrequency|Input.Frequency
+BLKInput.BLKVoltage|Input.Voltage
+BLKLoadOff
+BLKLoadOn
+BLKLoadToggle
+BLKLowVoltageTransfer
+BLKLowVoltageTransferMax
+BLKLowVoltageTransferMin
+BLKModelString
+BLKModelStringOffset
+BLKOutput
+BLKOutput.BLKFrequency|Output.Frequency
+BLKOutput.BLKPercentLoad|PercentLoad
+BLKOutput.BLKVoltage|Output.Voltage
+BLKPercentLoad
+BLKPower
+BLKPowerState
+BLKPowerStatus
+BLKRunTimeToEmpty
+BLKStatus
+BLKStatus.BLKPowerStatus
+BLKStatus.BLKPowerStatus|Output.Overload|PresentStatus.Overload
+BLKStatus.BLKPowerStatus|PresentStatus.ACPresent
+BLKTemperature
+BLKTemperature|Temperature
+BLKTest
+BLKUPSType
+BLKVoltage
+BLKVoltageSensitivity
+BM9C1 QLC
+BM9H1
+BMG-G21
+BOARD\
+BOPS
+BRECIS
+BRN Phoenix
+BUFFALO IFC-PCI2ES
+BUFFALO IFC-PCIE2SA
+BX100SSD
+BX200SSD
+BX300SSD
+BX500SSD
+Background program page count
+Bacoc Inc
+BadCount
+Badami
+Baikal Electronics
+Balance
+Bandspeed
+Bank
+BankGroups
+BankGroups: %d, BanksPerGroup: %d, DiesPerPk: %d, DieDensity: %d gbit, IoWidth: x%d
+BankLocator
+Banks
+Banks: %d, CapPerDie: %d mbit, DieDensity: %d bit
+Banks: %d, CapPerDie: %d mbyte, DieDensity: %d bit
+Banks: %d, RowDensity: %d, DieDensity: %d bit
+BanksPerGroup
+Barefoot Networks
+Bartlett Lake
+Bartlett Lake-S
+Base Creation International Limited
+Base speed
+BaseClass
+BaseRatio
+BaseSpeed
+BattPackModelLevel
+Battery
+Battery Voltage
+Battery.Voltage
+BatteryID
+BatteryInsertion
+BatteryPresent
+BatterySupported
+BatterySystem
+BatterySystem.Voltage
+BatterySystem.Voltage|PowerSummary.Voltage|Battery.Voltage
+BatterySystemID
+BatteryVoltage
+Battery\
+Bay Microsystems
+Bay Networks (Synoptic)
+Bay Trail/Valleyview
+Baysand Inc
+Beckhoff Automation GmbH
+Beige Goby
+Beijing EC-Founder Co Ltd
+Beijing ESWIN Computing Technology
+Beijing Haawking Technology Co Ltd
+Beijing Hongda Jinming Technology Co Ltd
+Beijing InnoMem Technologies Co Ltd
+Beijing Oitech Technology Co Ltd
+Beijing Tongfang Microelectronics Co
+Beijing TrustNet Technology Co Ltd
+Beijing Unigroup Tsingteng MicroSystem
+Beijing Welldisk Electronics Co Ltd
+Beijinjinshengyihe Technology Co Ltd
+Being Advanced Memory
+Belkin
+BelowRemainingCapacityLimit
+Benchmark Elect. (AVEX)
+Berg Microelectronics Inc
+Bergamo
+Bestdon Technology Co Ltd
+Bestlink Systems
+Biao Ram Technology Co Ltd
+Big Innovation Company Limited
+BindId
+Bios (ISMBBios)
+Bios Revision
+Bios Version
+Biostar
+Biostar Microtech International Corp
+BitBlitz Communications
+Bitmain Technologies Inc.
+BittWare Inc
+Biwin
+Biwin Semiconductor (HK) Co Ltd
+Biwin Storage Technology Co Ltd
+Black Diamond Memory
+Black SN750/PC SN730/Red SN700
+Black SN850X
+Black Sesame Technologies Inc
+Blaize Inc
+Blu Wireless Technology
+Blue Cheetah Analog Design Inc
+Blue SN500/PC SN520
+Blue SN570 2TB
+Bluetooth
+Board
+Board (ISMBBoard)
+Bobcat
+Bochs
+Bochs 
+Bonaire
+Bonnell
+Bool
+Boolean
+Boost
+Boya Microelectronics Inc
+Brainsao GmbH
+Brand
+Bretelon Inc
+Bridge
+Bright Micro
+Bright Micron Technology
+Broad Reach Engineering Co
+BroadLight
+BroadcastToCharger
+Broadcom
+Broadwell
+Broadwell E/EX/EP
+Broadwell H/K
+Broadwell U/Y
+Brooktree
+Buck
+Buffalo
+Buffalo (Formerly Melco)
+Bulldozer (Orochi)
+Bus Speed
+Bus width
+BusRate
+BusSpeed
+BusWidthExtension
+Butterfly Network Inc
+ByRef 
+Byte
+Bytes
+Bytes/s
+BytesPerSector
+BytesS
+C (%d)
+C (raw: %d), Enabled: %s, Active: %s, ActiveLog: %s, Prochot ext\int: %s\%s, Valid: %s
+C (raw: %d), Enabled: %s, Tripped: %s, Valid: %s
+C (raw: %d), Hyst: %3.1f 
+C (source: %s)
+C, TCC offset: %d
+C-Corsa Technology
+C-Port Corporation
+C-States
+C-guys Incorporated
+C0 Residency
+C1 Residency
+C3 Residency
+C300
+C400
+C500
+C6 Residency
+C600
+C7 Residency
+C?C\CyC
+CALIBRATE
+CAMM2
+CCA_FREQUENCY
+CCD%d: 0x%0.2x (X3D: %s)
+CCDL
+CCLK_GLOBAL_FREQ
+CCM_READS
+CCM_WRITES
+CEITEC
+CERVO
+CFD Sales Inc
+CFD_CSSD-
+CFD_CSSD-S6TM128NMPQ
+CFD_CSSD-S6TM256NMPQ
+CFast
+CHARGING, 
+CHIPS & Systems Inc
+CKD Corporation Ltd
+CKminX05
+CKminX1
+CKminX2
+CM_Register_Notification
+CONNECTOR_PRESENT, 
+CORE_C0_0
+CORE_CC1_0
+CORE_CC6_0
+CORE_CPPC_EPP_0
+CORE_CPPC_MAX_0
+CORE_CPPC_MIN_0
+CORE_FIT_0
+CORE_FREQEFF_0
+CORE_FREQ_0
+CORE_FREQ_LIM_MAX_0
+CORE_FREQ_LIM_MIN_0
+CORE_IDDMAX_0
+CORE_POWER_0
+CORE_PSTATE_0
+CORE_SC_RESIDENCY_0
+CORE_TEMP_0
+CORE_VOLTAGE_0
+CORSAIR
+CORSAIR PERFORMANCE PRO
+COS Memory AG
+CPSBatteryHealth
+CPSFirmwareVersion
+CPSInputSensitivity
+CPU DRAM
+CPU Design
+CPU Fan
+CPU LogCores
+CPU PhysCores
+CPU Technology
+CPU+Graphics C0 Residency
+CPUCCD
+CPUCore
+CPUCores
+CPUCoresAvg
+CPUCoresMax
+CPUGraphics
+CPUID
+CPUMaxMultiplier
+CPUMinMultiplier
+CPUMultiplier
+CPUPackage
+CPUPhysicalCore
+CPUSOC
+CPUTctl
+CPUTdie
+CPU\
+CPU_ActiveCores
+CPU_AnyCoreC0_Residency
+CPU_C0_Residency
+CPU_C1_Residency
+CPU_C3_Residency
+CPU_C6_Residency
+CPU_C7_Residency
+CPU_CoreGraphicsC0_Residency
+CPU_CorePeakVoltage
+CPU_CoreSetVoltage
+CPU_DesiredFrequencyLimit
+CPU_EDC_Limit
+CPU_Fabric
+CPU_ForcedIdle_Residency
+CPU_GraphicsC0_Residency
+CPU_L3
+CPU_MaxFrequencyLimit
+CPU_MinFrequencyLimit
+CPU_PackageC10_Residency
+CPU_PackageC2_Residency
+CPU_PackageC3_Residency
+CPU_PackageC6_Residency
+CPU_PackageC7_Residency
+CPU_PackageC8_Residency
+CPU_PackageC9_Residency
+CPU_PackageForcedIdle_Residency
+CPU_PowerLimit
+CPU_PowerLimit2
+CPU_PowerLimit4
+CPU_SET_VOLTAGE
+CPU_SET_VOLTAGE_1
+CPU_SoCSetVoltage
+CPU_TDC_Limit
+CPU_TELEMETRY_CURRENT
+CPU_TELEMETRY_POWER
+CPU_TELEMETRY_VOLTAGE
+CPU_TELEMETRY_VOLTAGE_1
+CPU_Uncore
+CPU_UncoreMax
+CPU_UncoreMin
+CPU_VDDG_CCD
+CPU_VDDP
+CPU_VDD_MISC
+CPU_VRM_Core
+CPU_VRM_MISC
+CPU_VRM_SoC
+CRUCIAL
+CSI Halbleiter GmbH
+CSODIMM
+CSSD-S6T128NM3PQ
+CSSD-S6T256NM3PQ
+CSTATE_BOOST
+CS_UMC_READS
+CS_UMC_WRITES
+CStateConfig
+CUDIMM
+CUSO C5S-EVO
+CV6-CQ
+CV8-
+CVB-
+CVC-
+CWRL Labs
+CWSandbox
+CXMT
+CableModem
+Cabletron
+Cache
+CacheSize
+Cactus Technologies Limited
+Cal-Comp Industria de Semicondutores
+Calxeda Inc
+Cambridge Silicon Radio
+Camintonn Corporation
+Camomile      
+CanChangeLevel
+Canaan-Creative Co Ltd
+Cannon
+Cannon Lake
+Cannon Lake-U
+Cannot assign a %s to a %sECheckSynchronize called from thread $%x, which is NOT the main thread
+Cannot create file "%s". %s
+Cannot open file "%s". %s
+Capacity
+CapacityGranularity1
+CapacityGranularity2
+CapacityMode
+Capital Instruments Inc
+Caplink Technology Limited
+Caps
+Cardinal
+Carrizo
+Carry Technology Co Ltd
+Caspian Networks
+CastlePeak
+Catalyst
+Cavium Networks
+Cedarview
+Celestica
+CellGuide Ltd
+CellType
+Celsius
+Centaur Technology
+Centillium Communications
+Centon Electronics
+Century
+Century Micro Inc
+Ceremorphic Inc
+Certicom Corporation
+Cervoz Co Ltd
+Ceva
+Cezanne
+CfgMgr32.dll
+Chagall
+Chameleon Systems
+ChangedStatus
+ChannelCount
+Channels
+Channels (%d)
+Chao Yue Zhuo Computer Business Dept.
+Charge Electric Current
+Charge Level
+Charge Rate
+ChargeController
+ChargeECurrent
+ChargeLevel
+ChargeRate
+Charger
+ChargerConnection
+ChargerID
+ChargerSelectorSupport
+ChargerSpec
+Charging
+ChargingIndicator
+ChargingLevel.%s
+ChargingMode
+ChargingMode.Changed
+Chassis Fan
+Chelsio Communications
+Chemistry
+Chengboliwei Electronic Business
+Chengdu Fengcai Electronic Technology
+Cherry Trail/Braswell
+Chiaro
+Chicory Systems
+China Flash Co Ltd
+China Micro Semicon Co., Ltd.
+Chip Express
+Chip2Chip Incorporated
+ChipCraft Sp. z.o.o.
+ChipWrights
+Chipcon AS
+Chipset Technology Holding Limited
+Chrontel
+Chrysalis ITS
+Chun Well Technology Holding Limited
+Cicada Semiconductor
+Cimaron Communications
+Cirrus Logic
+Cisco Systems Inc
+ClariPhy Communications Inc
+Class %s not found%List does not allow duplicates ($0%x)#A component named %s already exists%String list does not allow duplicates
+Clear Logic
+ClearSpeed
+Clearpoint
+Clearwater Forest
+Clevo
+Clock Core
+Clock Memory
+CloudBEAR LLC
+Cloverview
+Cmd: 0x%0.8x, Args: 0x%0.8x, Rsp: 0x%0.8x
+CoAddRefServerProcess
+CoCreateInstanceEx
+CoInitializeEx
+CoReleaseServerProcess
+CoResumeClassObjects
+CoSuspendClassObjects
+CoWan
+Cochlear Ltd
+Codasip GmbH
+Code
+Code Name
+Coffee Lake
+Coffee Lake-H
+Coffee Lake-S
+Cogency Semiconductor
+Cognex
+Colfax
+Colllection
+Colorful Technology Ltd
+Columns
+Com-Tier
+Comet Lake
+Comet Lake-S
+Comet Lake-U
+Command Timeout
+Comments
+Communication
+CommunicationLost
+CompanyName
+Compaq
+Compete IT gmbH Co KG
+CompositionSurfaceLuid
+Compound Photonics
+CompuRAM GmbH
+CompuStocx (CSX)
+Comsys Communication Ltd
+Concept Computer
+Concord Idea Corporation
+ConditioningFlag
+Conexant (Rockwell)
+Coney Technology Co Ltd
+ConfigActivePower
+ConfigApparentPower
+ConfigCurrent
+ConfigFrequency
+ConfigHumidity
+ConfigPercentLoad
+ConfigPower
+ConfigTemperature
+ConfigVoltage
+Connect One Ltd
+ConnectState
+Connected
+ConnectionToSMBus
+ConnectionType
+Connex Technology Inc
+Continental Technology (Holdings)
+ContinuationCode
+Contour Semiconductor Inc
+Control-C hit
+ControlLib.dll
+ControlLib32.dll
+Controller
+Controller Busy Time
+Controller Voltage
+Convex Computer
+Coolers
+CopperGate Communications
+Copyright 
+Core
+Core 2
+Core C6
+Core Chance Co Ltd
+Core Max
+Core Min
+Core Peak
+Core Set
+Core power
+CoreC6
+CoreCount
+CoreEnabled
+CoreGfx
+CoreId
+Cores
+Cores Avg
+Cores Max
+CoresCount
+Corollary Inc
+Coronis Systems
+Corrent
+Corsair
+Cortina Systems
+Cortus SAS
+Costar Electronics Inc
+Cott Electronics Ltd
+Count
+Cray Research
+Creative Chips GmbH
+Creative World International Limited
+Credence Systems Corp
+Credo Technology Group Ltd
+Critical Composite Temperature Time
+Critical Warning
+Crocus Technology Inc
+Crosshair III Formula
+Crosspoint Solutions
+Crucial
+Crucial Technology
+Crystal Semiconductor
+Crystal Well
+Cswitch Corporation
+Cuckoo
+Cuckoo 
+Cumulative host sectors written
+Currency
+Current
+Current Helium Level
+Current Pending Sector Count
+Current limit
+CurrentBuildNumber
+CurrentMajorVersionNumber
+CurrentMinorVersionNumber
+CurrentNotRegulated
+CurrentOutOfRange
+Cuso
+Custom
+Cyan Skillfish
+Cyan Technologies
+CycleCount
+Cylinders
+Cypres
+Cypress
+D(DYD
+D-Broad Inc
+D1E4EB65-E70B-4518-B2EC-002E5090F7DF
+D3D 
+D3D 3D
+D3D Copy
+D3D Crypto
+D3D Overlay
+D3D Scene Assembly
+D3D Video Codec
+D3D Video Decode
+D3D Video Encode
+D3D Video Processing
+D3DDeviceId
+DATARAM
+DC SSD [Sentinel Rock Plus]
+DC_BTC
+DDIMM
+DDR1
+DDR2
+DDR3
+DDR4
+DDR5
+DEFG
+DEPO Computers
+DETERMINISM
+DEVICECUSTOMEVENT
+DEVICEINSTANCEENUMERATED
+DEVICEINSTANCEREMOVED
+DEVICEINSTANCESTARTED
+DEVICEINTERFACEARRIVAL
+DEVICEINTERFACEREMOVAL
+DEVICEQUERYREMOVE
+DEVICEQUERYREMOVEFAILED
+DEVICEREMOVECOMPLETE
+DEVICEREMOVEPENDING
+DEVSLP, 
+DEV_%0.4X
+DFI Corp,LTD
+DFI Inc
+DFI Inc.
+DF_CCD_WRITE_BW
+DIMM
+DIMMs per channel
+DISABLED_BY_MSB, 
+DISCHARGING, 
+DISCRETE
+DISK\
+DIT Technology Co Ltd
+DIX Ethernet
+DLLHandle
+DLLObjects
+DM1140
+DM1160
+DME1737
+DMI (SMBios)
+DMIProcessorId
+DMIProcessorId_S
+DMI_BIOS_VENDOR
+DMI_BIOS_VERSION
+DMI_BOARD_NAME
+DMI_BOARD_SERIAL
+DMI_BOARD_VENDOR
+DMI_BOARD_VERSION
+DMI_CHASSIS_TYPE
+DMI_CHASSIS_VENDOR
+DMI_IS_LAPTOP
+DMI_PRODUCT_FAMILY
+DMI_PRODUCT_NAME
+DMI_PRODUCT_SERIAL
+DMI_PRODUCT_VERSION
+DMI_SYS_VENDOR
+DRAM
+DRAM Manufacturer
+DRAM Stepping
+DSDT
+DSIN
+DSL Memory
+DSP Group
+DVCLAL
+DVO_VOLTAGE
+Dali
+Dallas Semiconductor
+Dane-Elec (C Memory)
+Dasima International Development
+Data
+Data Address Mark errors
+Data Read
+Data Units Read
+Data Units Written
+Data Written
+Data\main.ini
+Date
+Daten Tecnologia LTDA
+Datotek International Co Ltd
+Dec5Could not convert variant of type (%s) into type (%s)=Overflow while converting variant of type (%s) into type (%s)
+December
+Decimal
+Deciso B.V.
+Dedicated
+Dedicated Memory
+Dedicated Memory (used)
+Default
+Default string
+Degradation
+Degradation Level
+DelayBeforeReboot
+DelayBeforeShutdown
+DelayBeforeStartup
+Delkin Devices
+Dell
+Dell Computer Corporation
+Dell Inc.
+Dell Technologies
+Delta
+Delta Electronics
+Demand-dial
+Densbits Technology
+Density Banks
+Denso Corporation
+Denverton
+Description
+Design Art Networks
+DesignCapacity
+Designed Capacity
+Desired Frequency Limit
+Desktop
+Desktop Kit
+DestHeight
+DestWidth
+DevNode
+Device
+Device Path
+DeviceDesc
+DeviceId
+DeviceLocator
+DeviceWidth
+Devices
+Diablo Technologies Inc
+Dialog Semiconductor
+Diamond
+Diamond Rapids
+Diamond Rapids-X
+Diamondville/Pineview
+Dibcom
+DieCount
+DieDensity
+Diehl Aerospace
+DiesPerPackage
+DigiVision
+Digital Communications Technology Inc
+Digital Microwave
+Dimgrey Cavefish
+Dire Wolf
+Direct
+DirectionType
+Discharge Electric Current
+Discharge Rate
+DischargeECurrent
+DischargeRate
+Discharging
+Disconnected
+Discrete
+Disk Shift
+Disk full
+DiskId
+DiskKind
+Dispatch
+Display
+DisplayLink
+DisplayName
+DisplayName: %s
+Distance to TjMax
+DistanceToTjMax
+Division by zero
+DoCreate
+Docker
+Docker, Inc
+Docking
+Dolphin Integration
+Domosys
+Dongguan Crown Code Electronic Commerce
+Dongguan Guanma e-commerce Co Ltd
+Dongguan Yingbang Commercial Trading Co
+Dosilicon Co Ltd
+Dot Hill Systems
+Dotcast
+Double
+Douqi Technology
+Down
+Download
+DragonRange
+Draper Labs
+Drive Life Protection Status
+DriverId: %s
+DrvHWX64
+DrvHWX86
+Dual Core Processor
+Dual-Core Processor
+Dukosi
+Dune Networks
+Duplicates not allowed5Insufficient RTTI available to support this operation
+Dust Leopard
+Dynachip
+Dynamem Inc
+E-Core
+E-M Solutions
+E-Rockic Technology Company Limited
+E6D88973-A5D6-4E87-B6D8-C2CEC43E5EAA
+EADS Astrium
+ECC, 
+EC_TEMP
+ECurrent
+EDC Limit
+EDC_ACTUAL
+EDC_LIMIT_GFX
+EDC_LIMIT_SOC
+EDC_LIMIT_VDD
+EDC_VALUE_GFX
+EDC_VALUE_SOC
+EDC_VALUE_VDD
+EDC_VALUE_VDD_1
+EDC_WC
+EIV(Switzerland)
+EKMemory
+ELITEGROUP
+EM Microelectronic-Marin SA
+EMBEDDED
+EMC2103
+EMC2301
+EMC2302
+EMC2303
+EMC2305
+EMC6D100
+EMC6D101
+EMC6D102
+EMC6D103
+EMC6D103S
+EMC6W201
+ENDPOINT_INTERFACE, 
+EP45-DS3R
+EP45-UD3R
+EPP, 
+EPoX
+EPoX COMPUTER CO., LTD
+ER2-
+ESMT
+ESS Technology
+ETA Devices
+ETHERNET_CSMACD
+EVGA
+EX58-EXTREME
+EX58-UD3R
+EXCEEDED_LIMIT, 
+EXCELERAM
+EXCEPT
+EXEGate FZE
+EXPO
+EXPO, 
+EXTENDED DIMM
+Echelon Corporation
+Echow Technology Ltd
+EcoFlow
+Edgewater Computer Systems
+Effective Speed
+Effective output power
+EffectiveSpeed
+Efficiency
+Efinix Inc
+Eggtronic Engineering Spa
+Ehiway Microelectronic Science Tech Co
+Eight-Core Processor
+Elan Circuit Tech.
+Electric Current
+Elektrobit
+Element 14
+Element CXI
+Elite Flash Storage
+Elite Semiconductor
+Elkhart Lake
+Elmos Semiconductor AG
+Elpida
+Embedded
+Ember Corporation
+Emerald Rapids
+Emerson Automation Solutions
+Emphany Systems Inc
+Empty
+Emulex
+Emuzed
+Emzior, LLC
+EnablePolling
+Enabled
+Encryption
+End-to-End error
+Endicott Interconnect Technologies
+Endurance Remaining
+Endurant
+Energous
+Energy Micro
+Enhance 3000 Inc
+Enhanced Performance Profiles (EPP) (%d)
+Enigma Semiconductor Inc
+Enikia Incorporated
+Enthusiast
+Entropic Communications
+Enuclia Semiconductor Inc
+Enverv Inc
+Eon Silicon Devices
+Eoplex Inc
+Eorex Corporation
+EpicGear
+Epigram
+Equator Technology
+Erase Fail Count
+Ericsson Components
+Ericsson Modems
+Ericsson Technology
+Error
+Error reading %s%s%s: %s
+Esperanto Technologies
+Espressif Systems (Shanghai) Co Ltd
+Essencore Limited
+Eta Compute
+Ethernet (802.3)
+Etron
+Etron Technology Inc
+Eudar Technology Inc
+Euphonic Technologies Inc
+Euronet Technology Inc
+European Silicon Str.
+Eurotechnique
+EventID=
+Everspin Technologies
+Exar
+Exascend
+Exbit Technology A/S
+Excalibrus Technologies Ltd
+Excavator (Bristol Ridge)
+Excavator (Carrizo)
+Excavator (Stoney Ridge)
+Excel Semiconductor
+Exception in safecall method
+Excess Bandwidth
+Execution
+Exel
+Exelis
+ExportManager
+Express
+Extension
+External exception %x
+Extreme
+Extreme Engineering Solutions Inc
+Extreme Packet Devices
+Eyenix Co Ltd
+F.Value
+F5 Networks
+F6E128B0-607E-4095-BB6F-4B685720F279.0
+F71808E
+F71858
+F71862
+F71869/F71869A/F71811
+F71878AD
+F71882
+F71889AD/F71889ED/F71889F
+FACP
+FANXIANG 
+FCI USA Inc
+FCLK_DRAM_BUSY
+FCLK_DRAM_SETPOINT
+FCLK_FREQ
+FCLK_FREQ_EFF
+FCLK_P0_FREQ
+FDDI
+FDK Corporation
+FH67
+FIDELIX
+FILTER_INTERFACE, 
+FIREGL
+FIREMV
+FIRESTREAM
+FIT_ACTUAL
+FIT_LIMIT
+FIT_VALUE
+FIT_WC
+FOXCONN
+FPCI
+FRBL: %d, NFVC: %d, NFBC: %d
+FROM30 Co Ltd
+FS-Semi Company Ltd
+FSFilter Anti-Virus
+FUJ02E3
+FUJITSU
+FUNC
+FUSION
+Fabric
+Fabu Technology
+Facebook Inc
+Failed to get data for '%s'
+Failed to set data for '%s'
+Fairchild
+False
+Family
+Fan Max
+Fan Min
+FanMax
+FanMin
+FanXiang
+Faraday Technology
+Fast-Chip
+Fastest
+Fatal1ty AB350 Gaming K4
+Faurecia Clarion Electronics
+Fddi
+Feature not implemented Method called on disposed object
+February
+Feiya Technology
+Field
+Fiji
+File access denied
+FileDescription
+FileName: %s
+FileSystem
+FileVersion
+Fintek
+FireFlight
+Firecron Ltd
+FirmwareRevision
+FirmwareVersion
+First
+First International Computer
+FirstUpdateInterval
+First\Second: BankGroups: %d\%d, BanksPerGroup: %d\%d, DiesPerPk: %d\%d, DieDensity: %d\%d gbit, IoWidth: x%d\%d
+First\Second: Rows: %d\%d, Columns: %d\%d
+Fitipower Integrated Technology Co Ltd
+Flags
+Flash Chi
+Flasys
+Flextronics (Orbit Semiconductor)
+Flexxon PTE Ltd
+FlipEntryCount
+FlipEntryStatusAfterFlip
+FlipFenceId
+FlipInterval
+FlipSubmitSequence
+Floating point division by zero
+Floating point overflow
+Floating point underflow
+Flow
+FlowID
+Flying Height
+Focus Enhancements
+Fodus Communications
+Foerd Technology Co Ltd
+Forced Idle Residency
+ForcedIdle
+FormFactor
+Foxconn
+Foxline
+Foxtronn International Corporation
+Frame Buffer
+Fraunhofer IIS
+Fraunhofer IPMS
+Free Fall Protection
+Freescale (Motorola)
+Fremont Micro Devices Ltd
+Frequency
+Frequency (base)
+FrequencyOutOfRange
+Friday
+FsAltitude
+FsGroup
+Fujitsu
+Fulcrum Microsystems
+Full
+Full Capacity
+Full Charged Capacity
+Full output power
+FullChargeCapacity
+FullChargeCapacity0
+FullChargeCapacity1
+FullChargeCapacity2
+FullChargedCapacity
+FullyCharged
+FullyDischarged
+Func
+Fusontai Technology
+Future Waves UK Ltd
+FuturePath Technology (Shenzhen) Co
+G-sense Error Rate
+G.Skill Intl
+G1001
+G1012
+G41M-Combo
+G41MT-S2
+G41MT-S2P
+GA-970A-UD3
+GA-MA770T-UD3
+GA-MA770T-UD3P
+GA-MA785GM-US2H
+GA-MA785GMT-UD2H
+GA-MA78LM-S2H
+GA-MA790X-DS4
+GA-MA790X-UD3P
+GA100
+GA102
+GA104
+GA107
+GB/s
+GBMD
+GByteS
+GCT Semiconductor Inc
+GDDR2
+GDDR3
+GDDR4
+GDDR5
+GDDR5X
+GDDR6
+GDDR6X
+GDDR7
+GDDR7X
+GDRAMARS
+GDRAMARS GMT1000
+GE Aviation Systems LLC.
+GENNUM
+GENUSION Inc
+GEO Semiconductors
+GF100
+GF104
+GF106
+GF108
+GF110
+GF114
+GF116
+GF117
+GF118
+GF119
+GFX_BUSY
+GFX_EDC_LIM
+GFX_FREQ
+GFX_FREQEFF
+GFX_GLOBAL_FREQ
+GFX_IDDMAX
+GFX_TEMP
+GFX_VOLTAGE
+GHCI
+GIGA-BYTE Technology Co Ltd
+GIGABYTE 
+GJ*+
+GK104
+GK106
+GK107
+GK110
+GK208
+GK20A
+GLOBALFOUNDRIES
+GM107
+GM108
+GM204
+GM206
+GMR Head Amplitude
+GP000
+GP100
+GP102
+GP104
+GP106
+GP107
+GP108
+GPL, 
+GPU Fan
+GPU Type
+GPU%s%d
+GPU%s%d%s%d%s%d
+GPU%s%d%s0x%0.4x%s0x%0.4x
+GPUBoard
+GPUBusInterface
+GPUCPUDRAM
+GPUCore
+GPUD3d
+GPUDedicatedMemory
+GPUDedicatedMemoryUsed
+GPUFrameBuffer
+GPULiquid
+GPUPCIERx
+GPUPCIETx
+GPUPLX
+GPUPPT
+GPUPerfMon
+GPUSOC
+GPUShader
+GPUSharedMemory
+GPUSharedMemoryUsed
+GPUSocket
+GPUVRMCore
+GPUVRMMemory
+GPUVRMSOC
+GPUVideoEngine
+GPU_CoreMax
+GPU_CoreMin
+GPU_Media
+GPU_Render
+GPU_VRM_SA
+GSI Technology
+GT200
+GT212
+GT214
+GT215
+GT216
+GT218
+GT21A
+GT21C
+GUANCUN
+GV100
+GV10B
+Gadzoox Networks
+Gaisler Research AB
+Galaxy Microsystems Ltd
+Galaxy Power
+Galazar Networks
+Galileo Tech
+Galois Inc
+Galvantech
+Gang
+GangID
+GateChange Technologies
+GateField
+Gateway
+Gazda
+Gemini Lake/R
+Gemstone Communications
+Generic
+Genesis Microchip Inc
+Genesys
+Genesys Logic Inc
+Geniachip (Roche)
+Genoa
+GenuineIntel
+Gerad Technologies
+GetDiskFreeSpaceExW
+Ghost Wolf
+Giantec Semiconductor Inc
+GigaDevice Semiconductor
+GigaDevice Semiconductor (Beijing) Inc
+Gigabyte
+Gigabyte Technology Co., Ltd.
+Gigacom Semiconductor LLC
+Gigaram
+Gigaram Inc
+Gingle Technology Co Ltd
+Global
+Global Locate
+Global Mixed-mode Technology Inc
+Global\%s
+GlobeSpan
+Gloway International (HK)
+Gloway International Co Ltd
+Goal Semiconductor
+Gold Key Technology Co Ltd
+Gold P31/BC711/PC711
+Golden Cove
+Golden Empire
+Goldenmars Technology
+Goldenmars Technology Inc
+Goldenram
+Goldmont
+Goldmont Plus
+Goldtech Electronics Co Ltd
+Gomos Technology Limited
+Good
+Good Block Count
+Good Wealth Technology Ltd
+Google Inc
+Gowe Technology Co Ltd
+Gowin Semiconductor Corp
+Grand Ridge
+Granite Rapids
+Granite Rapids-D
+Granite Rapids-X
+GraniteRidge
+Graphcore
+Graphics
+Graphics C0 Residency
+Graphics driver
+Graychip
+Great Technology Microcomputer
+Green Plug
+Green SN350/SN560E
+GreenWaves Technologies
+Greenfield Networks
+Greenliant Systems Ltd
+Groq Inc
+Group
+Group RZX Technology LTDA
+Group Star Technology Co Ltd
+Groupe LDLC
+Groups: %d, BanksPerGroup: %d, CapPerDie: %d mbit, DieDensity: %d bit
+GroupsUpdater
+Gstar Semiconductor Co Ltd
+Guangdong OPPO Mobile Telecommunication
+Guangdong StarFive Technology Co
+Guangzhou Guang Xie Cheng Trading
+Guangzhou Hao Jia Ye Technology Co
+Guangzhou Huayan Suning Electronic
+Guangzhou Longdao Network Tech Co
+Guangzhou MiaoYuanJi Technology
+Guangzhou Riss Electronic Technology
+Guangzhou Shuvrwine Technology Co
+Guangzhou Si Nuo Electronic Technology.
+Guangzhou Siye Electronic Technology
+Guangzhou Taisupanke Computer Equipment
+Guangzhou Xinyi Heng Computer Trading Firm
+Guangzhou Zhong Hao Tian Electronic
+Guangzhou Zhouji Electronic Co Ltd
+Guangzhou ZiaoFu Tranding Co Ltd
+Guizhou Huaxintong Semi-Conductor
+H55-USB3
+H55N-USB3
+H61M-DGS
+H61M-DS2 REV 1.2
+H61M-USB3-B3 REV 2.0
+H67A-UD3H-B3
+H67A-USB3-B3
+H81M-HD3
+H97-D3H-CF
+HADCO Corporation
+HANA Micron
+HANYE-Q55
+HARDWARE_INTERFACE, 
+HAS_CONNECTIVITY, 
+HAXMHAXMHAXM
+HDDPartition
+HDDRead
+HDDReaded
+HDDSmartAttr
+HDDWrite
+HDDWritten
+HDD_PowerOnCount
+HDD_PowerOnHours
+HGST
+HGST 
+HH:mm
+HH:mm:ss
+HID Device
+HID Device | %s
+HIDProp
+HIJJ
+HIMA Paul Hildebrandt GmbH Co KG
+HITACHI
+HITACHI_DK
+HKCC
+HKCR
+HKCU
+HKDD
+HKEY_CLASSES_ROOT
+HKEY_CURRENT_CONFIG
+HKEY_CURRENT_USER
+HKEY_DYN_DATA
+HKEY_LOCAL_MACHINE
+HKEY_PERFORMANCE_DATA
+HKEY_USERS
+HKLM
+HKLM\HARDWARE\DESCRIPTION\System\CentralProcessor\0\\Update Revision
+HKLM\SYSTEM\CurrentControlSet\Control\Power\\PlatformAoAcOverride
+HKLM\SYSTEM\CurrentControlSet\Control\Session Manager\Power\\FwPOSTTime
+HKPD
+HMD Electronics AG
+HMicro
+HOSIN Global Electronics Co Ltd
+HS-SSD-
+HSTL 1.5 V
+HT Micron
+HTFMAX_FREQUENCY
+HUAWEI
+HWHelper
+HWHelper.dll
+HWHelper64.exe
+HW_GPU_FM_METRICS
+HYBRID, 
+HYNIX 
+HYPERTEC
+Habana Labs Ltd
+Hagiwara Sys-Com
+Haier (Beijing) IC Design Co
+Haiguang Integrated Circuit Design
+Hainan
+Hal Computers
+Han Stor
+HanBit Electronics
+Handle
+HandlerKind
+Hangzhou Hikstorage Technology Co
+Haotian Jinshibo Science Tech
+Hardware ECC Recovered
+Harman
+Harmony Semiconductor Corp
+Harris
+Haswell
+Haswell DT
+Haswell E/EX/EP
+Haswell U
+Hawaii
+HawkPoint
+Head Flying Hours
+Head Stability
+Health Status
+HealthStatus
+Hefei Core Storage Electronic Limited
+Hefei Guangxin Microelectronics Co Ltd
+Hefei Konsemi Storage Technology Co Ltd
+Hefei Laiku Technology Co Ltd
+Heidelberg University
+Helium Condition Lower
+Helium Condition Upper
+Helix AG
+Hengchi Zhixin (Dongguan) Technology
+Heoriady
+Hermes Testing Solutions Inc
+Hewitt Lake
+Hewlett Packard
+Hewlett Packard Enterprise
+Hewlett-Packard
+Hex Five Security Inc
+Hexon Technology Pte Ltd
+Hi/fn
+HiNT Corporation
+HiSilicon Technologies
+High Bandwidth Access
+High Bridge Solutions Industria Eletronica
+High Density Devices AS
+High Fly Writes
+HighVoltageTransfer
+HighX
+Hikvision
+Hilscher Gesellschaft
+Himax Technologies Inc
+History
+Hitachi
+Holtek Semiconductor Inc
+Hon Hai Precision Industry
+Hon-Hai Precision
+Honeywell
+Hong Kong Gaia Group Co Limited
+Hong Kong Hyunion Electronics
+Hong Kong Hyunion Electronics Co Ltd
+Hong Kong Zetta Device Technology
+HongKong Hyunion Electronics Co Ltd
+Hongkong Hyunion Electronics Co Ltd
+Hongkong Xinlan Guangke Co Ltd
+Hoodisk Electronics Co Ltd
+Horizon Robotics
+Host Read Commands
+Host Write Commands
+Host program page count
+Hot Spot
+HotSpot
+Hua Nan San Xian Technology Co Ltd
+Hua Wei Technology Co Ltd
+Hughes Aircraft
+Humidity
+Hunan RunCore Innovation Technology
+Hybrid
+HybridPresentMode
+Hygon
+Hyper-V
+Hyper-V 
+Hyperchip
+Hypertec
+Hypervisor
+Hyundai Inc
+Hyundai Technology
+I & C Technology
+I''M Intelligent Memory Ltd
+I-O Data Device Inc
+I.T.T.
+I/O error %d
+I3 Design System
+I801 SMBUS
+IBM 
+ICMAX Technologies Co Limited
+ICYC Semiconductor Co Ltd
+ID: 0x%0.4x, CC: 0x%0.2x, MC: 0x%0.2x
+IDE ctrls (%d)
+IEEE 1394
+IEEE 802.11
+IEEE1394
+IEEE80216_WMAN
+IG5208
+IG5216
+IG5220
+IG5222
+IG5236
+IG5636
+IG5638
+IG5666
+IG5668
+IG5669
+IIT Madras
+ILC Data Device
+IM2S
+IMEX Cap AG
+IMON
+IMS Electronics Co Ltd
+IMSS
+INDILINX
+INDUSYS GmbH
+INTEGRATED
+INTEL
+INTEL SSDSC2BW
+INTEL SSDSC2CT
+INTEL SSDSC2CW
+INTENSO
+INTENSO 
+INTERNET, 
+INVECAS Inc
+IOData
+IPASON
+IPtronics AS
+IQ-Analog Corporation
+ISATAP
+ISO88025_TOKENRING
+ISOA Incorporated
+ISSS
+IT8528E
+IT8603E/IT8623E
+IT8606E
+IT8607E
+IT8613E
+IT8620E
+IT8622E
+IT8625E
+IT8628E
+IT8631E
+IT8655E
+IT8665E
+IT8686E
+IT8688E
+IT8689E
+IT8695E/IT87952E
+IT8705F/SIS950
+IT8712F
+IT8716F/IT8726F
+IT8718F
+IT8720F
+IT8721F/IT8758E
+IT8728F
+IT8732F
+IT8736F
+IT8738E
+IT8771E
+IT8772E
+IT8781F
+IT8782F
+IT8783E/IT8783F
+IT8786E
+IT8790E
+IT8791E/IT8792E/IT8795E
+ITE IT8212
+ITRenew Inc
+Ice Lake
+Ice Lake-D
+Ice Lake-SP
+Ice Lake-U/Y
+IceFyre Semiconductor
+Icera Semiconductor
+IdTable
+Idaho Scientific
+Idea! Electronic Systems
+Identify
+Ikanos Communications
+Ikegami Tsushinki Co Ltd
+ImageFileName
+ImageName
+ImagePath
+Imaging Works Inc
+Impinj
+Improv Systems
+InCurrent
+InFrequency
+InSilica
+InVoltage
+Incorrect aligned structure
+IndependentFlip
+Index
+Index is out of range (%d)
+Index out of bounds (%d)
+Index: 0x%0.2x, Data: 0x%0.2x
+Indie Semiconductor
+Indilinx
+Induced Op-Vibration Detection
+Infineon (Siemens)
+Infinera Corporation
+InfiniBand
+Infiniband
+Infinite-Memories
+Infomax
+Infrant Technologies
+Ingenic Semiconductor Co Ltd
+InhibitCharge
+InicoreInc
+Initialization error.
+InitializeConditionVariable
+Initialized
+Initio
+Inmos
+InnoDisk Corporation
+Innofidei
+Innogrit
+Innovaciones Microelectronicas
+Innovasic Semiconductor
+Innovation IT
+Innovics Wireless
+Innovium Inc
+Inova Semiconductors GmbH
+Inphi Corporation
+Input
+Input Current
+Input Frequency
+Input Voltage
+Input.ActivePower
+Input.Current
+Input.Frequency
+Input.Voltage
+InputID
+Insignis Technology Corporation
+Inspur Electronic Information Industry
+InstId: %s, DevId: %s, Objects: %d
+Installed
+InstanceId
+Instrumentation
+Insyte
+Int64
+Integ. Memories Tech.
+Integer
+Integer overflow Invalid floating point operation
+Integrated
+Integrated CMOS (Vertex)
+Integrated Memory System
+Integrated Silicon Solution (ISSI)
+Integrated Silicon Solution Israel Ltd
+Integrated Silicon Solutions
+Integrated Technology Express
+Intel
+Intel Corp
+Intel Extreme Memory Profiles (XMP) (%d)
+Intel HAXM
+Intel PCH
+Intel PCH Catastrophic
+Intel/Solidigm
+IntelControlLib.dll
+IntelControlLib32.dll
+Intelimem
+Intelligence Silicon Technology
+Intelligent
+Intellitech Corporation
+Intenso
+InterDigital Communications
+Interface not supported
+InterfaceGuid
+InterfaceName
+InterfaceType
+InterfaceVersion
+InterfaceVersionS
+InternalChargeController
+InternalFailure
+InternalName
+Internet Machines
+InterruptSMI, 
+Intersil
+Intl. CMOS Technology
+Intrinsity
+Inuitive
+Invalid ACount
+Invalid APosition
+Invalid NULL variant operation%Invalid variant operation (%s%.8x)
+Invalid PNPDevice creation handler.
+Invalid StringBaseIndex
+Invalid Timeout value: %s0SpinCount out of range. Must be between 0 and %d
+Invalid access$Error creating variant or safe array)Variant or safe array index out of bounds
+Invalid argument
+Invalid argument to date encode
+Invalid argument to time encode
+Invalid characters in path
+Invalid class typecast0Access violation at address %p. %s of address %p
+Invalid code pageNNo mapping for the Unicode character exists in the target multi-byte code page
+Invalid count (%d)
+Invalid data type for '%s' List capacity out of bounds (%d)
+Invalid date string: %s
+Invalid destination array"Character index out of bounds (%d)
+Invalid destination index (%d)
+Invalid driver params.
+Invalid file name - %s
+Invalid group name (%s)#Unexpected char for root element: .
+Invalid index for array: %s.Unexpected character while parsing indexer: %s0Empty name not allowed in dot notation, use ['']
+Invalid index type
+Invalid number of arguments (%d of max %d)
+Invalid numeric input
+Invalid pointer operation
+Invalid property path
+Invalid property value
+Invalid source array
+Invalid time Offset string: %s#MD5: Cannot update a finalized hash.Cannot start a task that has already completed
+Invalid time string: %s
+Invalid variant operation
+Invalid variant type
+Invalid variant type conversion
+IoWidth
+IrDA
+Is not present
+IsHybrid
+IsInstalled
+IsInstalled: %s
+IsLoaded: %s
+IsOpened: %s
+IsOptimal
+IsPaused
+IsRunning
+IsShared
+IsSupported: %s
+IsValid
+IsWow64Process: %s
+Ishoni Networks
+Itautec SA
+Itec Memory
+Item not found
+ItemsCount (max)
+Ivy Bridge
+Ivy Bridge-E/EX/EP
+Ivy Bridge-M
+J&A Information Inc
+JHICC
+JISHUN
+JJT Solution Co Ltd
+JMICRON
+JMicron
+JSC EDC Electronics
+JSC ICC Milandr
+JTAG Technologies
+JUHOR
+Jade Star Technologies
+Jaguar
+January
+Jasmine Networks
+Jasper Lake
+Javad GNSS Inc
+Jazer
+Jennic
+Jesis
+Jetway
+Jiangsu Huacun Electronic Technology
+Jiangsu Xinsheng Intelligent Technology
+JinSheng Electronic (Shenzhen) Co Ltd
+Jinshen
+Jinyu
+Jone
+July
+Jump Trading
+June
+Juniper Networks
+Just Young Computer
+KC600
+KINGBOX Technology Co Ltd
+KINGMAX 
+KINGSPEC 
+KINGSTON
+KIOXIA
+KLEVV
+KLEVV 
+KSG60
+KVM Hyper-V
+KVM Virtual Machine
+KVMKVMKVM
+Kabini
+Kaby Lake
+Kaby Lake-R
+Kaby Lake-S (H/G/X)
+Kandit Technology Co Ltd
+Kandou Bus SA
+Kaveri
+Kawasaki Steel
+KeepData Original Chips
+Kembona
+Kendin Communications
+Kentron Technologies
+Key Stream
+KeyEye Communications
+Keymos Electronics Co., Limited
+Keysight Technologies
+Kian Tech LLC
+Kimtigo Semiconductor (HK) Limited
+Kind
+KindEx
+King Kong
+King Tiger Technology
+KingSpec
+Kingbank Technology Co Ltd
+KingboMars Technology Co Ltd
+Kingcore
+Kinglife
+Kingmax
+Kingmax Semiconductor
+Kingred Electronic Technology Ltd
+Kingston
+Kingxcon
+Kioxia
+Kioxia Corporation
+Klic
+Kllisre
+Koitek Electronic Technology (Shenzhen) Co
+Kongsberg Maritime
+Korea Uhbele International Group Ltd
+Kowin Memory Technology Co Ltd
+Krackan Point
+Krackan Point2
+Kreton Corporation
+KubeVirt
+KubeVirt 
+Kuso
+Kyokuto Electronic Inc
+L1 Data
+L1 Instruction
+L3 Cache
+L3_EDC_CAC_0
+L3_EDC_LIMIT_0
+L3_EDC_RESIDENCY_0
+L3_FIT_0
+L3_FREQ_0
+L3_FREQ_1
+L3_FREQ_EFF_0
+L3_IDDMAX_0
+L3_LOGIC_POWER_0
+L3_TEMP_0
+L3_TEMP_1
+L3_VDDM_POWER_0
+LAPQC71
+LBA, 
+LENSE
+LEORICE
+LEXAR
+LEXAR 
+LG Semi (Goldstar)
+LGEX0820
+LIF Socket
+LION
+LITE-ON IT Corporation
+LITEON
+LITEON IT LMT
+LITEON S960
+LM78
+LM79
+LM80
+LM81
+LM85
+LM87
+LM96000
+LM96080
+LOCAL, 
+LOGIC Devices
+LOKI
+LOW_POWER, 
+LP BI P45-T2RS Elite
+LP DK P55-T3eH9
+LP UT 790FX
+LP UT NF4 Expert
+LPDDR2
+LPDDR3
+LPDDR4
+LPDDR5
+LRDIMM
+LSI Logic
+LVTTL (not 5 V tolerant)
+Label
+Lakefield
+Lakemont
+Lanson Memory Co Ltd
+Lanstar Semiconductor
+Lantiq Deutschland GmbH
+Laptop
+Lara Technology
+Last BIOS time
+LattePanda
+Lattice Semi.
+Layer N Networks
+LayerIndex
+LeCroy
+LeWiz Communications
+Lead-acid
+Leahkinn Technology Limited
+Left
+Legacy Electronics
+LegalCopyright
+LegalTrademarks
+Legend
+Legend Silicon Corp
+Legerity
+Legrand
+Leica Geosystems AG
+Lenovo
+Letter
+Level
+Level2
+Level3
+Level5 Networks
+Level: %s
+Level=
+Levels
+Lexar
+Lexar Co Limited
+Lexar Media
+Li-I
+LiSion Technologies Inc
+Libit Signal Processing
+Liebert
+Life Left
+Lifelong
+Lifetime Memory Products
+LightSand Communications
+LightSpeed Semi.
+Lightning Mountain
+LineSize
+Ling Rui Technology (Shenzhen) Co Ltd
+Link: %s
+Linux KVM Hv
+Linvex Technology
+Linzhi Hong Kong Co Limited
+Liquid
+List count out of bounds (%d)
+List index out of bounds (%d)+Out of memory while expanding memory stream)%s has not been registered as a COM class
+Litchfield Communication
+Lithium-ion
+Lithography
+Llano
+Load
+Load Friction
+Load In-time
+Load/Unload Cycle Count
+Load/Unload Retry Count
+Loaded Hours
+LocalTalk
+LocationInformation
+Locator
+Locked
+Lockheed Martin LMHS
+Logical Core
+Logical Core #
+LogicalCoreCount
+Logitec
+Loopback
+Lorom Industrial Co Ltd
+LowVoltageTransfer
+Lowrance Electronics
+Lucent (AT&T)
+Lucienne
+Luminous Computing Inc
+Lunar Lake
+Lunar Lake-M
+LuoSilk
+Lyczar
+Lynnfield/Clarksfield/Jasper Forest
+Lynxi Technologies Ltd Co
+Lyontek Inc
+M.H.S. SAS
+M2000 Inc
+M2N-SLI DELUXE
+M300
+M400
+M4A79XTD EVO
+M500
+M500SSD
+M600
+MACH-WX9
+MACNICA DHW LTDA
+MACROVIP
+MACROVIP 
+MAG B850 TOMAHAWK MAX WIFI (MS-7E62)
+MAG B850M MORTAR WIFI (MS-7E61)
+MAG X870 TOMAHAWK WIFI (MS-7E51)
+MAP1001
+MAP1002
+MAP1003
+MAP1201
+MAP1202
+MAP1601
+MAP1602
+MAP1608
+MARVELL
+MAT0012
+MAT0013
+MAT0018
+MAT0019
+MAXIO
+MAXTOR
+MAXTOR 4K
+MAXTOR 6H
+MAXTOR 6L0
+MAXTOR 7H500
+MAX_SOC_VOLTAGE
+MAX_VOLTAGE
+MBit Wireless Inc
+MCC\
+MCHBarAddr
+MCLogic Inc
+MCP77
+MCP79
+MCP89
+MDT Technologies GmbH
+MEC0003
+MEG X570 ACE
+MEG X570 ACE (MS-7C35)
+MEG X570 UNIFY
+MEG X570 UNIFY (MS-7C35)
+MEIBIG
+MEICANTCONTINUE
+MEICLOSE
+MEICONTINUE
+MEIPLWAIT
+MEIPRINT
+MEIRESTART
+MEISAVE
+MEISEND
+MEISEND32
+MEISHOW
+MEJEC
+MEMCLK_FREQ
+MEMCLK_FREQ_EFF
+MEMORFI
+MGV Memory
+MHS Electronic
+MICRO-DIMM
+MICRON
+MICRON 1100
+MICRON 1300
+MICRON M500
+MICRON M510
+MICRON M550
+MICRON M600
+MICRON_1100
+MICRON_1300
+MICRON_M500
+MICRON_M510
+MICRON_M550
+MICRON_M600
+MIMOS Semiconductor
+MINI-CDIMM
+MINI-RDIMM
+MINI-UDIMM
+MINRES Technologies GmbH
+MIPS Technologies
+MISC_TELEMETRY_CURRENT
+MK Founder Technology Co Ltd
+MLOONG
+MM/dd/yyyy
+MMC Networks
+MMIOFlip
+MONOLITHIC, 
+MOSAID Technologies
+MOVEKING
+MP1_FW_LOAD
+MPG B850 EDGE TI WIFI (MS-7E62)
+MPG X570 GAMING PLUS (MS-7C37)
+MSC Technologies GmbH
+MSC Vertriebs GmbH
+MSI 
+MTFD
+MTFDDA
+MTRON
+MTron
+MU01
+MX100SSD
+MX200SSD
+MX300SSD
+MX500SSD
+Mach Xtreme Technology Ltd
+Macronix
+Magis Works
+Magnum Semiconductor Inc
+Makway International
+Malaysia Micro Solutions
+Malleable Technologies
+ManufactureDate
+Manufacturer
+ManufacturerAccess
+ManufacturerData
+ManufacturerDate
+March
+Marvell
+Marvell 88NV1160
+Marvell Semiconductors
+Massana Design
+MasterMode
+Mathstar
+Matisse
+Matsushita Battery
+Mavrix Technology Inc
+Max Frequency Limit
+Max Multiplier
+Max Speed
+Max efficiency
+Max turbo
+MaxCpuId
+MaxCpuIdExt
+MaxFrequency
+MaxLevel
+MaxLinear Inc
+MaxPower
+MaxSpeed
+Maxell Corporation of America
+Maxerror
+Maxim Integrated Product
+Maximum
+Maximum Life Span
+Maxio
+Maxio MAP
+Maxiotek
+Maxsun
+Media
+Media Vision
+Media Wearout Indicator
+Media and Data Integrity Errors
+MediaTek
+MediaType
+Mediaworks Integrated Systems
+Medion
+Medusa Point1
+Medusa Point2
+Medusa Point3
+Megic
+Mellanox Technologies
+Meminsights Technology
+Memoright Corporation
+Memory
+Memory Bandwidth
+Memory Bus Width
+Memory Card Technology
+Memory Chip Controller
+Memory Chip Controller #%d
+Memory Corp NV
+Memory Device #%d (ISMBMemoryDevice)
+Memory Exchange Corp
+Memory Experts Intl
+Memory Free
+Memory Max
+Memory Min
+Memory Reserved
+Memory Size
+Memory Timings
+Memory Type
+Memory Used
+Memory Vendor
+Memory type
+MemoryCard
+MemoryFree
+MemoryMax
+MemoryMin
+MemoryReserved
+MemoryType
+MemoryUsed
+Memorysolution GmbH
+Memphis Electronic
+MemxPro Inc
+Mendocino
+Merak Nvme Ssd Controller
+Mercury Systems
+Mero
+Merom
+Merom-L
+Merriefield
+MetaLink Technologies
+MetaRAM
+Metanoia
+Meteor Lake
+Meteor Lake-H
+Meteor Lake-U
+Method
+Methode Electronics Inc
+Metorage Semiconductor Technology Co
+Micro Linear
+Micro Memory Bank
+Micro Star International
+Micro-Star 
+Micro-Star International
+MicroDisplay Corporation
+MicroSSD
+Microchip Technology
+Microchip Technology (SMSC)
+Microcode Revision
+Microelectronics Institute ZTE
+Micron
+Micron CMS
+Micron Technology
+Micron/Crucial
+Micronas (ITT Intermetall)
+Microsoft
+Microsoft Corporation
+Microsoft Hv
+Microsoft Hyper-V
+Microsoft x86-to-ARM
+Microsoft-Windows-WER-SystemErrorReporting
+MicrosoftXTA
+Milan
+Min Frequency Limit
+Min Multiplier
+Min Speed
+MinFrequency
+MinLevel
+MinPower
+MinSpeed
+Mindspeed
+Ming Xin Limited
+Minimum Spares Remaining
+Mitac International
+Mitsubishi
+MoSys
+MobilEye Technologies
+Mobilygen Corporation
+Model
+Modu Ltd
+Module Organization
+Module size
+Module type
+ModuleReset
+Molex Incorporated
+Monday
+Monolithic
+Monolithic Memories
+Monolithic Power Systems Inc
+Montage Technology Group
+Montalvo Systems
+Month
+Moorefield
+Morphics Technology
+Morse Micro
+Mosel
+Mostek
+Motherboard
+Movidia Ltd
+MtekVision (Atsana)
+Mullins
+Multi Dimensional Cons.
+Multi Load Stack
+Multi-Zone Error Rate
+MultiLink Technology
+Multigig Inc
+Multimedia
+Multiplier
+Muscle Power
+Mushkin
+Mushkin Enhanced Memory
+Music Semi
+Must wait on at least one eventECannot call BeginInvoke on a TComponent in the process of destruction3A regular expression specified in RegEx is required:%s Service Pack %4:d (Version %1:d.%2:d, Build %3:d, %5:s)
+Mustang
+MyTek Electronics Corp
+MyWo AS
+Myson Century Inc
+Mysticom
+Mythic Inc
+N-trig Ltd
+NAND
+NAND Writes
+NB Fan
+NCQ, 
+NCT5532D/NCT6779D
+NCT5572D/NCT6771F/NCT6772F/NCT6775F/W83677HG-I
+NCT5573D/NCT5577D/NCT6776D/NCT6776F
+NCT6102D/NCT6104D/NCT6106D
+NCT6116D
+NCT6683D
+NCT6686D
+NCT6687D
+NCT6791D
+NCT6792D
+NCT6793D
+NCT6795D
+NCT6796D
+NCT6796D-S/NCT6799D-R
+NCT6797D
+NCT6798D
+NDIS loopback
+NDS Americas Inc
+NEC 
+NERA ASA
+NETAC 
+NETWORK\
+NEUCHIPS Corporation
+NEXCOM
+NONE
+NONE, 
+NOPQR!SS!T!UV!!!SW!X!YZ![\!]^!!\!_`!!a!!!!!!!b!!c!!c!!!dceffg!!!!!h!
+NOR-MEM
+NOT_AUTHENTICATED, 
+NOT_MEDIA_CONNECTED, 
+NOT_POWERED, 
+NSITEXE Inc
+NT KERNEL LOGGER
+NUVIA Inc
+NV40
+NV41
+NV42
+NV43
+NV44
+NV44A
+NV46
+NV47
+NV49
+NV4B
+NV4C
+NV4E
+NV50
+NV63
+NV67
+NVCP, 
+NVIDIA
+NVIDIA 
+NVME
+NVME MSI 
+NVMM
+NVMM 
+NVMe
+NVMe 
+NVMe_ASMedia
+NVMe_Intel
+NVMe_Intel_Rst
+NVMe_Intel_Vroc
+NVMe_JMicron
+NVMe_Realtek
+NVMe_Storage
+NVMe_Sumsung
+NXP (Philips)
+Name
+Name: %s
+Nanjing UCUN Technology Inc
+Nanjing Yihuo Technology
+NanoAmp Solutions
+Nantronics Semiconductors
+Nanya
+Nanya Technology
+Naples
+National
+National Instruments
+National Semiconductor
+Native 802.11
+NavCom Technology Inc
+Navi 10
+Navi 12
+Navi 14
+Navy Flounder
+Nazomi Communications
+Nchip
+NeedReplacement
+Nehalem
+Nehalem-EP/ES/WS/Bloomfield
+Nehalem-EX/Beckton
+Nemostech Inc
+Neo Forza
+NeoMagic
+Neoaxiom Corporation
+Neotion
+Nespeed Sysems
+NetBurst
+NetCell Corporation
+NetEffect Inc
+NetLogic Microsystems
+Netac
+Netac Technology Co Ltd
+Netergy Microelectronic
+Neterion Inc
+Nethra Imaging
+Nethra Imaging Inc
+Netlist
+Netronome
+Netsol
+Network
+Network Intelligence
+NetworkDownload
+NetworkGuid
+NetworkType
+NetworkUpload
+Netxen
+NeuMem Co Ltd
+New Coastline Global Tech Industry Co
+New Japan Radio Co Ltd
+New Media
+NewParser
+NewState
+Newly Added Bad Flash Block
+Newport Communications
+Newport Digital
+Newport Media Inc
+Newzone Corporation
+NextIO Inc
+NextWave Broadband Inc
+NiCd
+NiMH
+NiZn
+Nickel
+Nimbus Technology
+Nippon Steel Semi. Corp
+No (transport)
+No argument for format '%s'"Variant method calls not supported
+Node
+Node: %d, CCD: %d, CCX: %d, PackageId: %d, CoreId: %d, ThreadId: %d
+Node: %d, CCD: %d, PackageId: %d, CoreId: %d
+Noise
+Nokia
+Nominal
+Nominal: %3.2f V
+Non-cents Productions
+None
+Nordic VLSI ASA
+Northern Telecom
+Northrop Grumman
+Not Applicable
+Not Specified (Monolithic)
+Not up, Pending
+Nova Lake
+Nova Lake-L
+Nova Lake-S
+Nova-Systems GmbH
+NovaTech Solutions S.A.
+Novafora Inc
+Novanet Semiconductor
+Novatel Wireless
+November
+Nuclei System Technology Co Ltd
+Nucleu Semiconductor
+Null
+Number of Error Information Log Entries
+Numonyx Corporation
+Nuvoton
+Nvidia
+O''Neil Product Development
+O-Cubes Shanghai Microelectronics
+OCMEMORY
+OCPC
+OCZ 
+OCZ-
+OKI Semiconductor
+OKToUse
+OLE error %.8x.Method '%s' not supported by automation object/Variant does not reference an automation object7Dispatch methods do not support more than 64 parameters
+OLOy Technology
+OM Nanotech Pvt. Ltd
+ONE Semiconductor
+ONiO As
+OPTANE
+ORICO Technologies Co. Ltd.
+Oak Technology Inc
+Oasis Semiconductor
+Object lock not owned(Monitor support function not initialized
+ObjectKind
+Observer is not supportedLCannot have multiple single cast observers added to the observers collection4The object does not implement the observer interfaceGNo single cast observer with ID %d was added to the observer collectionFNo multi cast observer with ID %d was added to the observer collection
+Octalica
+Octasic
+October
+Offline Seek Performance
+Offset
+Oland
+OleStr
+Olympic Ridge
+Omnivision
+On Demand Microelectronics
+Onda Electric Co Ltd
+One or more errors occurred
+Onex Communications
+Open HW Group
+Open-Silicon
+OpenBSD VMM
+OpenBSDVMM58
+OpenStack
+OpenStack 
+Operable
+Operation Cancelled
+Operation aborted
+Operation not supported
+OperationalStatus
+Oplus Technologies
+Optane
+Opteron (Barcelona)
+Opteron (Istanbul)
+Opteron (Magny Cours)
+Opteron (Shanghai)
+Opteron/Phenom/Athlon
+Optichron Inc
+Optillion
+OptionalMfgFunction1
+OptionalMfgFunction2
+OptionalMfgFunction3
+OptionalMfgFunction4
+OptionalMfgFunction5
+Optosys Technologies
+Opulan Technologies
+Oracle Corporation
+Orca Systems
+OriginalFilename
+Other
+Other (ICCmax\PL4\SVID)
+Out of memory
+OutCurrent
+OutFrequency
+OutOfFrameDirectFlipPresentCount
+OutVoltage
+Outbyte
+Outlet
+OutletID
+OutletSystem
+OutletSystemID
+Output
+Output Current
+Output Frequency
+Output Voltage
+Output.Boost|PresentStatus.Boost
+Output.Buck|PresentStatus.Buck
+Output.ConfigActivePower
+Output.ConfigApparentPower
+Output.ConfigApparentPower|Flow.ConfigApparentPower
+Output.Current
+Output.Frequency
+Output.Overload|PresentStatus.Overload
+Output.Voltage
+OutputConnection
+OutputID
+OverCharged
+OverTemperature
+Overload
+Owner
+Oxford
+P-Core
+P.A. Semi Inc
+P1 [Frampton2]
+P1 [Frampton]
+P2/P3/P3 Plus
+P3 Plus
+P300
+P35-DS3
+P35-DS3L
+P400
+P41 Plus [Echo Harbor]
+P44 Pro [Hollywood Beach]
+P5 Plus
+P5 [SlashP5]
+P500
+P55 Deluxe
+P55-UD4
+P55A-UD3
+P55M-UD4
+P5W DH Deluxe
+P600
+P64V6
+P64V7
+P67A-GD80
+P67A-GD80 (MS-7672)
+P67A-UD3-B3
+P67A-UD3R-B3
+P67A-UD4-B3
+P6X58D-E
+P8P67
+P8P67 EVO
+P8P67 PRO
+P8P67 REV 3.1
+P8P67-M PRO
+P8Z68-V PRO
+P8Z77-V
+P9X79
+PACKAGEINFO
+PACKAGE_POWER
+PARTITION
+PATA
+PATH
+PATRIOT
+PAUSED, 
+PC SN
+PC SN5000S
+PC SN540/Green SN350
+PC SN735/Black SN750 SE
+PC SN740
+PC SN810/Black SN850
+PC-AM2RD790
+PC10
+PC400
+PC401
+PC6 (no retention)
+PC6 (retention)
+PC601
+PC611
+PC7 (shrink)
+PC811
+PCCOOLER
+PCH Fan
+PCH_DIM0
+PCH_DIM1
+PCH_DIM2
+PCH_DIM3
+PCH_DIM4
+PCI Devices (%d)
+PCIDeviceId
+PCIE 1.1
+PCIE 2.0
+PCIE 3.0
+PCIE 4.0
+PCIE 5.0
+PCIE Rx
+PCIE Tx
+PCIELanes
+PCIVendorId
+PCI[_|\\]VEN_([A-Fa-f0-9]{1,4})&.*
+PCIe
+PCIe NVMe SSD
+PCMCIA
+PEAK_CCLK_FREQ
+PEAK_TEMP
+PEAK_VOLTAGE
+PEAK_VOLTAGE_1
+PECI
+PEZY Computing
+PHISON
+PHISON 
+PHOTOFAST
+PICOCOM
+PIIX4 SMBUS
+PL2\PL3
+PLEXTOR
+PLX Technology
+PM971 BGA
+PM9A1/PM9A3/980 PRO
+PM9B1
+PM9C1a
+PM9D3a
+PMC-Sierra
+PMIC High Temperature
+PM_CLDO12
+PNP0C09
+PNP0C14
+PNPDevice
+PNPDeviceId
+PNY 
+PNY Technologies Inc
+POWER_ON_LINE, 
+POWER_REPORTING_DEVIATION
+PPT_ACTUAL
+PPT_FREQUENCY
+PPT_FREQUENCY_APU
+PPT_FREQUENCY_FAST
+PPT_LIMIT
+PPT_LIMIT_APU
+PPT_LIMIT_FAST
+PPT_LIMIT_SLOW
+PPT_VALUE
+PPT_VALUE_APU
+PPT_VALUE_FAST
+PPT_VALUE_SLOW
+PPT_WC
+PQShield Ltd
+PRIME
+PRIME B650-PLUS
+PRIME X370-PRO
+PRIME X470-PRO
+PRIME X570-PRO
+PRIME X870-P
+PRIME Z690-A
+PRO B550-VC (MS-7C56)
+PRO B650-A WIFI (MS-7D75)
+PRO B840-P WIFI (MS-7E57)
+PRO B850-P WIFI (MS-7E56)
+PROART B760-CREATOR D4
+PROART X870E-CREATOR WIFI
+PROCHOT
+PROCHOT_FREQUENCY
+PROXMEM
+PS31
+PS50
+PS5007-E7
+PS5008-E8
+PS5012-E12
+PS5013-E13
+PS5015-E15
+PS5016-E16
+PS5018-E18
+PS5019-E19
+PS5020-E20
+PS5021-E21
+PS5026-E26
+PS5027-E27T
+PS5028-E28
+PS5029-E29T
+PS5031-E31T
+PS5037-E37T
+PS5302-X2
+PSENN
+PSI0_LIMIT_SOC
+PSI0_LIMIT_VDD
+PSI0_RESIDENCY_SOC
+PSI0_RESIDENCY_VDD
+PSSD
+PULP Platform
+PUSKILL
+PVC10
+PWCM_BatterySystem
+PWCM_DelayBeforeShutdown
+PWCM_DelayBeforeStartup
+PWCM_DesignCapacity
+PWCM_Frequency
+PWCM_Input
+PWCM_InternalChargeController
+PWCM_ManufacturerDate
+PWCM_ManufacturerName
+PWCM_Output
+PWCM_PercentLoad
+PWCM_PowerConverter
+PWCM_PrimaryBatterySupport
+PWCM_SerialNumber
+PWCM_ShutdownRequested
+PWCM_SpecificationInfo
+PWCM_Temperature
+PWCM_Test
+PWCM_UPS
+PWCM_UPS.PWCM_ManufacturerDate|ManufacturerDate
+PWCM_UPS.PWCM_ManufacturerName|iManufacturer
+PWCM_UPS.PWCM_SerialNumber|iSerialNumber
+PWCM_Voltage
+PX-128M2P
+PX-256M2P
+Package
+Package C10 Residency
+Package C2 Residency
+Package C3 Residency
+Package C6
+Package C6 Residency
+Package C7 Residency
+Package C8 Residency
+Package C9 Residency
+Package Forced Idle Residency
+PackageC6
+PackageId
+PackageLimit
+PackageRanks
+Packard Bell
+PacketType
+Page
+Page: 0x%0.4x, Usage: 0x%0.4x
+PageSize
+Paisen Network Technology Co Ltd
+Palma Ceia SemiDesign
+Panasonic
+Panram International Corporation
+Panther Lake
+Parade Technologies Inc
+Paradromics
+Parallels
+Parameter count mismatch<Type '%s' is not declared in the interface section of a unit7VAR and OUT arguments must match parameter type exactly"%s (Version %d.%d, Build %d, %5:s)
+ParkerVision Inc
+Part
+Part number
+Part of Outbyte Camomile
+PartNumber
+Passif Semiconductor
+Passive
+Path
+Path ended with an open bracket
+Path ended with an open string
+Patriot
+Patriot 
+Patriot Memory (PDP Systems)
+Patriot Scientific
+PbAc
+PciAddr
+Pegasus Semiconductor (Shanghai) Co
+Pegatron
+Penryn
+Pensando Systems Inc.
+Penwell
+Perceive
+Percello Ltd
+Percent
+PercentLoad
+Percentage Used
+Peregrine Semiconductor
+PerfLimitReasons
+PerfLimitReasons_S
+Performance
+Performance Monitor
+Performance Semi.
+Pericom
+Permanent Potential Limited
+PhIsOnNo
+Phenom/Athlon
+Phison
+Phison Electronics Corporation
+Phobos Corporation
+Phoenix
+Phoenix2
+Phoenixtec
+PhoneLine
+Phonex Broadband
+PhotoFast Global Inc
+Physical Core
+Physical Core #
+PhysicalAddress
+PhysicalAddressLength
+PhysicalCoreCount
+PhysicalDrive
+PhysicalMediaType
+Phytium
+Phyworks
+Picasso
+Picocel Co Ltd (Paion)
+Picochip Designs Ltd
+Pijnenburg Securealink
+Piledriver (Orochi)
+Piledriver (Richland)
+Piledriver (Trinity)
+Pingtouge (Shanghai) Semiconductor Co
+PinnacleRidge
+Pioneer High Fidelity Taiwan Co. Ltd
+Pitcairn
+PixelDisplay Inc
+Pixelworks Inc
+Pixim
+Pjjjj
+PlaneCount
+Platinum P41/PC801
+Plato Networks Inc
+Plexton Holdings Limited
+Plextor
+Plus Logic
+Point-to-multipoint
+Point-to-point
+Polaris 10
+Polaris 11
+Polaris 12
+PortalPlayer
+Positivo BGH
+Positivo Informatica Ltd
+Potentia Power Systems
+PoweV Electronic Technology Co Ltd
+Power
+Power Active Co Ltd
+Power Cycle Count
+Power Cycles
+Power Fan
+Power General
+Power LSI
+Power Limit
+Power Limit 2
+Power Limit 4
+Power Loss Protection Failure
+Power Manager
+Power On Count
+Power On Hours
+Power Quotient International
+Power Supply
+Power limit
+Power-Off Retract Cycle
+Power-On Hours
+Power-One
+Power-off Retract Count
+PowerCOM
+PowerConverter
+PowerConverterID
+PowerFail
+PowerFlash Semiconductor
+PowerLine
+PowerManager
+PowerSummary
+PowerSummary.CapacityMode
+PowerSummary.FullChargeCapacity
+PowerSummary.RemainingCapacity
+PowerSummary.RunTimeToEmpty
+PowerSummary.Voltage
+PowerSummary.Voltage|Battery.Voltage
+PowerSummary.iVersion
+PowerSummaryID
+PowerSupply
+Powerchip Semiconductor
+Powervar
+PrairieComm
+Predator
+Predator 
+Prescott/Prescott/Northwood/Willamette
+Present
+PresentCount
+PresentIdOrPhysicalAddress
+PresentStatus
+PresentStatus.ACPresent
+PresentStatus.Charging
+PresentStatus.Discharging
+PresentStatus.FullyCharged
+Price Point
+Primarily AC
+Primarion
+PrimaryBattery
+PrimaryBatterySupport
+PrimaryBusWidth
+PrimaryBusWidthPerChannel
+Princeton Technology
+Privileged instruction
+Pro WS X570-ACE
+ProArt X570-CREATOR WIFI
+ProMos/Mosel Vitelic
+ProcessID
+ProcessId
+Processing
+Processor
+Processor #%d (ISMBCPU)
+ProcessorId
+ProcessorType
+Procket Networks
+ProductFamily
+ProductId
+ProductName
+ProductVersion
+Profichip GmbH
+Profile
+Profile #
+Profile type
+Profile1
+Profile2
+Profile3
+Program Fail Count
+Program Fail Count Total
+Programmable Silicon Solutions
+ProhibitDTD
+Prolific
+Properties
+Properties: 
+Property %s does not exist
+Property is read-only
+Protected Logic Corporation
+Protocol Engines
+Protocols
+Provider[@Name=
+Provigent
+PsiKick
+PulseRain Technology
+Pulse~LINK Inc
+Puma
+Purple Ray
+Puya Semiconductor
+Puya Semiconductor (Shenzhen)
+Pycon
+QEMU
+QEMU 
+QEMU Virtual
+QNX 
+QRST
+QXNQSBMV
+Qbit Semiconductor Ltd
+Qidan
+Qimonda
+Qimonda AG
+QinetiQ Group plc
+Qingdao Thunderobot Technology Co Ltd
+Qlogic
+Qorvo Inc
+Quad Core Processor
+Quad-Core Processor
+Quadratica LLC
+Quadratics Superconductor
+Quake Technologies
+Qualcomm
+Quality Semiconductor
+Quanta Computer
+Quark
+Quartics Inc
+Quick Emulator
+Quicklogic
+Quixant Ltd
+R&D Center ELVEES OJSC
+R.Value
+R5, 10 Compute Cores 4C+6G
+R7, 12 COMPUTE CORES 4C+8G
+RADEON R2, 4 COMPUTE CORES 2C+2G
+RADEON R4, 5 COMPUTE CORES 2C+3G
+RADEON R5, 10 COMPUTE CORES 4C+6G
+RADEON R5, 5 COMPUTE CORES 2C+3G
+RADEON R7
+RADEON R7, 10 COMPUTE CORES 4C+6G
+RADEON R7, 12 COMPUTE CORES 4C+8G
+RAM Components
+RAMLatency
+RAMSlot
+RAMValue
+RAM\Total
+RANSOR
+RATL
+RC Module
+RDIMM
+RDRAM
+REALTEK
+REALTEK_RL6447
+REALTEK_RL6468
+REALTEK_RL6531
+REALTEK_RL6577
+REALTEK_RL6643
+REALTEK_RL6817
+RECADATA
+REFImax
+RF Micro Devices
+RFC1
+RFC2
+RFC4
+RFCSB
+RIVAI Technologies (Shenzhen) Co Ltd
+ROC_POWER
+ROG CROSSHAIR VIII DARK HERO
+ROG CROSSHAIR VIII FORMULA
+ROG CROSSHAIR VIII HERO
+ROG CROSSHAIR VIII HERO (WI-FI)
+ROG CROSSHAIR VIII IMPACT
+ROG CROSSHAIR X670E EXTREME
+ROG CROSSHAIR X670E GENE
+ROG CROSSHAIR X670E HERO
+ROG CROSSHAIR X870E APEX
+ROG CROSSHAIR X870E HERO
+ROG MAXIMUS X APEX
+ROG MAXIMUS X HERO (WI-FI AC)
+ROG MAXIMUS XI FORMULA
+ROG MAXIMUS XII FORMULA
+ROG MAXIMUS XII HERO (WI-FI)
+ROG MAXIMUS Z690 EXTREME GLACIAL
+ROG MAXIMUS Z690 FORMULA
+ROG MAXIMUS Z690 HERO
+ROG MAXIMUS Z790 DARK HERO
+ROG MAXIMUS Z790 FORMULA
+ROG MAXIMUS Z790 HERO
+ROG STRIX B550-E GAMING
+ROG STRIX B550-F GAMING (WI-FI)
+ROG STRIX B550-I GAMING
+ROG STRIX B760-I GAMING WIFI
+ROG STRIX B850-I GAMING WIFI
+ROG STRIX X470-I GAMING
+ROG STRIX X570-E GAMING
+ROG STRIX X570-E GAMING WIFI II
+ROG STRIX X570-F GAMING
+ROG STRIX X570-I GAMING
+ROG STRIX X670E-A GAMING WIFI
+ROG STRIX X670E-E GAMING WIFI
+ROG STRIX X670E-F GAMING WIFI
+ROG STRIX X870-I GAMING WIFI
+ROG STRIX X870E-E GAMING WIFI
+ROG STRIX Z390-E GAMING
+ROG STRIX Z390-F GAMING
+ROG STRIX Z390-I GAMING
+ROG STRIX Z690-A GAMING WIFI D4
+ROG STRIX Z790-E GAMING WIFI
+ROG STRIX Z790-E GAMING WIFI II
+ROG STRIX Z790-I GAMING WIFI
+ROG ZENITH EXTREME
+ROG ZENITH II EXTREME
+ROPs
+RRDL
+RRDS
+RTS5732
+RTS5733
+RTS5735
+RTS5762
+RTS5762/63
+RTS5763DL
+RTS5765/66
+RTS5765/66/72
+RTS5765DL
+RTS5770DL
+RTS5771
+RTS5772
+RTS5772DL
+RWA (Hong Kong) Ltd
+Radeon R5, 6 Compute Cores 2C+4G
+Radeon R5, 8 Compute Cores 4C+4G
+Radeon R6, 10 Compute Cores 4C+6G
+Radeon R7, 10 Compute Cores 4C+6G
+Radeon R7, 12 Compute Cores 4C+8G
+Radia Communications
+Radiata Inc
+Radiospire Networks
+RamCENTER Technology
+Ramaxel Technology
+Rambus Inc
+Ramonster Technology Co Ltd
+Ramos Technology
+Rampage Extreme
+Rampage II GENE
+Ramsta
+Ramsta 
+Ramsway
+Ramtron
+Range check error
+RankMix
+Ranks
+Ranks: %d, Device Width: %d bit
+Raphael
+Rapport Inc
+Raptor Lake
+Raptor Lake-P/H/U
+Raptor Lake-S
+Raptor Lake-S/HX
+Raqia Networks
+Raspberry Pi Trading Ltd
+Ratio
+Raven
+RavenRidge
+RavenRidge2
+Raw version
+Rayson Hi-Tech (SZ) Limited
+Raysun Electronics International Ltd
+Raytheon
+Raza Microelectronics
+RazerReadWriteGuardMutex
+Read
+Read Channel Margin
+Read Error Rate
+Read Error Retry Rate
+Read activity
+Read beyond end of file
+Read speed
+Read, 
+ReadSpeed
+Realchip
+Reallocated Sectors Count
+Reallocation Event Count
+Realtek
+RecADATA
+Recalibration Retries
+Receive Only
+Rechargeable
+Recore Systems B.V.
+Red Digital Cinema
+RedSwitch
+Redpine Signals
+Redux Communications
+Refinement
+Refresh Period
+Regent Sharp International Limited
+Registers (ext):
+Registers:
+RelChip Inc
+RelativeStateOfCharge
+Reliance Memory Inc
+Remaining Capacity
+Remaining Life
+Remaining Time
+RemainingCapacity
+RemainingCapacity0
+RemainingCapacity1
+RemainingCapacity2
+RemainingCapacityLimit
+RemainingTime
+RemainingTimeLimit
+RemainingTimeLimitExpired
+Rembrandt
+Render
+Renesas
+Renesas Electronics
+Renoir
+ReportID
+Reported Uncorrectable Errors
+ResetToZero
+Residency regulation
+Resonext Communications
+Result
+Revision
+Richtek Power
+Ricoh Ltd
+Ritek Corp
+Ritek Corporation
+Rivos Inc
+Roa Logic BV
+Robert Bosch
+Rochester Electronics
+Rockchip Electronics Co Ltd
+Rocket Lake
+Rocket Lake-S
+Rockwell Collins
+Rohm Company Ltd
+Rome
+Rosenhorn
+RowDensity
+Rows
+Rows: %d, Columns: %d
+Run Out Cancel
+RunTimeToEmpty
+Runcom Technologies
+Rushmore
+S.M.A.R.T.
+S.M.A.R.T. (%d)
+S.M.A.R.T., 
+S3Plus Technologies SA
+S4LV008 [Pascal]
+SA530
+SABRENT 
+SAMSUNG
+SAMSUNG 
+SAMSUNG HM
+SAMSUNG MP
+SAMSUNG SP
+SAMSUNG SV
+SANDFORCE
+SANDISK
+SAPPHIRE Inc.
+SATA
+SATA (ATA IDENTIFY)
+SATA Downshift Error Count
+SBMC
+SBO Hearing A/S
+SC311
+SC401
+SCH3112/SCH3114/SCH3116
+SCH5027
+SCH5127
+SCM Microsystems
+SCSI ctrls (%d)
+SCWW
+SCY 
+SCY-
+SD ULTRA
+SDLF1
+SDR SDRAM
+SDRAM
+SDSSDP
+SDSSDRC
+SEAGATE
+SELECT * FROM MSStorageDriver_FailurePredictData
+SELECT * FROM MSStorageDriver_FailurePredictThresholds
+SELECT * FROM Win32_DiskDrive
+SELECT * FROM Win32_PnPSignedDriver WHERE (Description LIKE "%SMBUS%" OR Description LIKE "%SM BUS%")
+SELF_REFRESH
+SILCOM
+SILICON IMAGE SII 
+SILICONHARDDISK
+SK HYNIX
+SK Hynix
+SK hynix
+SKHYNIX
+SKHynix
+SKIN_TEMP_MARGIN
+SL Link Co Ltd
+SL, 
+SM2246AA
+SM2246EN/XT
+SM2256/S
+SM2256AB
+SM2258/XT
+SM2258AB
+SM2259/XT
+SM2259AB
+SM2259AC
+SM2259XT2
+SM2260
+SM2261XT
+SM2262
+SM2262/SM2262EN
+SM2262EN
+SM2263
+SM2263EN
+SM2263EN/SM2263XT
+SM2263XT
+SM2264
+SM2265
+SM2267
+SM2267XT
+SM2268XT
+SM2268XT2
+SM2269XT
+SM2270
+SM2504XT
+SM2508
+SM8366
+SM951/PM951
+SM961/PM961/SM963
+SM981/PM981/PM983
+SMARDTV SNC
+SMBAlarmWarning
+SMBBatteryMode
+SMBBatteryStatus
+SMBChargerMode
+SMBChargerSpecInfo
+SMBChargerStatus
+SMBErrorCode
+SMBSelectorInfo
+SMBSelectorPresets
+SMBSelectorState
+SMBUS
+SMBUS_BLOCK_DATA, 
+SMBUS_BYTE, 
+SMBUS_BYTE_DATA, 
+SMBUS_PROC_CALL, 
+SMBUS_QUICK, 
+SMBUS_WORD_DATA, 
+SMIC
+SMR, 
+SMSC (Standard Microsystems)
+SMU Version
+SMU_FW_LOAD
+SMaL Camera Technologies
+SN00
+SN07
+SN560/SN740/SN770/SN5000
+SN750/PC SN720
+SNOAMOO (Shenzhen Kai Zhuo Yue)
+SNY5001
+SO-DIMM
+SOCKET_POWER
+SOC_SET_VOLTAGE
+SOC_TELEMETRY_CURRENT
+SOC_TELEMETRY_POWER
+SOC_TELEMETRY_VOLTAGE
+SOC_TEMP
+SOLDER_DOWN
+SOLID
+SOLIDIGM
+SOYO
+SPCC
+SPCC 
+SPD #
+SPD Size
+SPDWriteDisable, 
+SPD\
+SPD_1_0_VLDO
+SPD_1_8_VLDO
+SPD_DLLHandle
+SPD_PMIC_TEMP_HIGH
+SPD_VBIAS
+SPD_VDD
+SPD_VDDQ
+SPD_VIN_BULK
+SPD_VIN_BULK_OVER
+SPD_VIN_BULK_UNDER
+SPD_VIN_MGMT
+SPD_VIN_MGMT_OVER
+SPD_VPP
+SPFC
+SRESRESRESRE
+SSD 600p
+SSD 660p
+SSD 670p [Keystone Harbor]
+SSD 700p
+SSD DC P4101/Pro 7600p/760p/E 6100p
+SSD I100
+SSD I110
+SSD P4
+SSD U100
+SSD U110
+SSD, 
+SSD, Ata
+SSD, NVMe
+SSDT
+SSSI
+SSSTC 
+SSTL 1.8 V
+SSTL 2.5 V
+SSTL 3.3 V
+STAPM_FREQUENCY
+STAPM_LIMIT
+STAPM_VALUE
+STEC (Silicon Tech)
+STMicro
+STMicroelectronics
+STREAMING, 
+STT_FTM
+STT_LIMIT_APU
+STT_LIMIT_DGPU
+STT_VALUE_APU
+STT_VALUE_DGPU
+SUBSYS
+SUBSYS_%0.4X
+SUPER TALENT
+SUPPORTED, 
+SYSTEM\CurrentControlSet\Enum\
+SYSTEM\CurrentControlSet\Services\%s
+SYSTEM\CurrentControlSet\Services\nvlddmkm\Enum
+Sabrent
+Saifun Semiconductors
+Salicru
+Saltwell
+SambaNova Systems
+Samsung
+SanDisk
+SanMax Technologies Inc
+SandCraft
+SandForce
+SandForce Inc
+Sandboxie
+Sandboxie Plus
+Sandburst
+Sandy Bridge
+Sandy Bridge-E/EX/EP
+Sandy Bridge-M
+Sanera Systems
+Sanmina Corporation
+Sanyo
+Sapphire
+Sapphire Rapids
+Sarnoff Corporation
+SatASM1352R
+Satellite
+Satixfy Ltd
+Satron Handelsges
+Saturday
+Scaleo Chip
+Scanimetrics Inc
+ScannedPhysicalAddress
+Sci-worx GmbH
+ScsiMiniPort
+SeLoadDriverPrivilege
+Seagate
+Seagate Technology PLC
+Second
+SectorsPerTrack
+Seek Error Rate
+Seek Time Performance
+Seeker Technology Limited
+Seeq
+Seiko Epson
+Seiko Instruments
+SelectorRevision
+Semicon Devices Singapore
+Semiconductor Mfg Intl Corp
+Semidrive
+Semidynamics Technology Services SLU
+SemsoTai (SZ) Technology Co Ltd
+Semtech Corporation
+Send Only
+Send and Receive
+SensV=%s, RawV=(%d,%d,%d,%d,%d,%d,%d,%d)
+Sensio Technologies Inc
+Sensor
+Sensors
+September
+Septentrio NV
+Serial
+Serial number
+SerialNumber
+Settings
+Shader
+Shanghai Biren Technology Co Ltd
+Shanghai Fudan Microelectronics
+Shanghai Fudi Investment Development
+Shanghai Han Rong Microelectronics Co
+Shanghai Kuxin Microelectronics Ltd
+Shanghai Ningyuan Electronic Technology
+Shanghai Rei Zuan Information Tech
+Shanghai Synsense Technologies Co Ltd
+Shanghai Yili Computer Technology Co
+Shanghai Zhaoxin Semiconductor Co
+Shangxin Technology Co Ltd
+Shared Memory
+Shared Memory (used)
+Shark Gaming
+Sharp
+Shen Zhen XinShenHua Tech Co Ltd
+ShenZhen AZW Technology Co Ltd
+ShenZhen Juhor Precision Tech Co Ltd
+ShenZhen MercyPower Tech
+Shenshan (Shenzhen) Electronic
+Shenshen Xinxintao Electronics Co Ltd
+Shenzen Recadata Storage Technology
+Shenzhen 9 Chapter Technologies Co
+Shenzhen Actseno Information Technology
+Shenzhen Baihong Technology Co Ltd
+Shenzhen Banghong Electronics Co Ltd
+Shenzhen Bigway Tech Co Ltd
+Shenzhen Boyuan Computer Technology
+Shenzhen CHN Technology Co Ltd
+Shenzhen Chengyi Qingdian Electronic
+Shenzhen Chixingzhe Tech Co Ltd
+Shenzhen Chixingzhe Technology Co
+Shenzhen Chixingzhe Technology Co Ltd
+Shenzhen Chuangshifeida Technology
+Shenzhen City Futian District Qing Xuan Tong Computer Trading Firm
+Shenzhen City Gcai Electronics
+Shenzhen City Parker Baking Electronics
+Shenzhen Cloud Security Storage Co
+Shenzhen Cooyes Technology Co Ltd
+Shenzhen Cwinner Technology Co Ltd
+Shenzhen Dalu Semiconductor Technology
+Shenzhen Daxinlang Electronic Tech Co
+Shenzhen Developer Microelectronics Co
+Shenzhen Eaget Innovation Tech Ltd
+Shenzhen Elicks Technology
+Shenzhen Envida Technology Co Ltd
+Shenzhen Fanxiang Information Technology
+Shenzhen Farasia Science Technology
+Shenzhen Feisrike Technology Co Ltd
+Shenzhen Fengwensi Technology Co Ltd
+Shenzhen Futian District Bo Yueda Elec
+Shenzhen Futian SEC Electronic Market
+Shenzhen Giant Hui Kang Tech Co Ltd
+Shenzhen Goodix Technology Co Ltd
+Shenzhen Guangshuo Electronics Co Ltd
+Shenzhen Hangshun Chip Technology
+Shenzhen HenQi Electronic Commerce Co
+Shenzhen HongDingChen Information
+Shenzhen Huafeng Science Technology
+Shenzhen Huang Pu He Xin Technology
+Shenzhen Huatop Technology Co Ltd
+Shenzhen Hui ShingTong Technology
+Shenzhen Hystou Technology Co Ltd
+Shenzhen Ingacom Semiconductor Ltd
+Shenzhen JIEPEI Technology Co Ltd
+Shenzhen Jaguar Microsystems Co Ltd
+Shenzhen Jieshuo Electronic Commerce
+Shenzhen Jinge Information Co Ltd
+Shenzhen Jingyi Technology Co Ltd
+Shenzhen Jintang Fuming Optoelectronics
+Shenzhen Jiteng Network Technology Co
+Shenzhen Juyang Innovative Technology
+Shenzhen Kaizhuoyue Electronics Co Ltd
+Shenzhen Kefu Technology Co Limited
+Shenzhen King Power Electronics
+Shenzhen KingDisk Century Technology
+Shenzhen Larix Technology Co Ltd
+Shenzhen LianTeng Electronics Co Ltd
+Shenzhen Lomica Technology Co Ltd
+Shenzhen Longsys Electronics Co Ltd
+Shenzhen Meixin Electronics Ltd
+Shenzhen Mic Electronics Technolog
+Shenzhen Micro Innovation Industry
+Shenzhen Monarch Memory Technology
+Shenzhen Netforward Micro Electronic
+Shenzhen Ninespeed Electronics Co Ltd
+Shenzhen O''Yang Maile Technology Ltd
+Shenzhen OSCOO Tech Co Ltd
+Shenzhen Pango Microsystems Co Ltd
+Shenzhen Peladn Technology Co Ltd
+Shenzhen Pengcheng Xin Technology
+Shenzhen Pengxiong Technology Co Ltd
+Shenzhen Pradeon Intelligent Technology
+Shenzhen Qianhai Weishengda Electronic Commerce Company Ltd
+Shenzhen Qiji Technology Co Ltd
+Shenzhen Quanji Technology Co Ltd
+Shenzhen Quanxing Technology Co Ltd
+Shenzhen Reeinno Technology Co Ltd
+Shenzhen Ronisys Electronics Co Ltd
+Shenzhen RuiRen Technology Co Ltd
+Shenzhen Ruiyingtong Technology Co
+Shenzhen SKIHOTAR Semiconductor
+Shenzhen SOVERECA Technology Co
+Shenzhen SXmicro Technology Co Ltd
+Shenzhen Sati Smart Technology Co Ltd
+Shenzhen Secmem Microelectronics Co
+Shenzhen Shangzhaoyuan Technology
+Shenzhen Shi Bolunshuai Technology
+Shenzhen Sipeed Technology Co Ltd
+Shenzhen Sooner Industrial Co Ltd
+Shenzhen Speedmobile Technology Co
+Shenzhen Suhuicun Technology Co Ltd
+Shenzhen Sunhome Electronics Co Ltd
+Shenzhen Sunny Technology Co Ltd
+Shenzhen Superway Electronics Co Ltd
+Shenzhen Taike Industrial Automation Co
+Shenzhen Technology Co Ltd
+Shenzhen Tianyu Jieyun Intl Logistics
+Shenzhen Toooogo Memory Technology
+Shenzhen Veineda Technology Co Ltd
+Shenzhen WODPOSIT Technology Co
+Shenzhen Weien Electronics Co. Ltd.
+Shenzhen Winconway Technology
+Shenzhen Xin Hong Rui Tech Ltd
+Shenzhen XinRuiYan Electronics
+Shenzhen Xingmem Technology Corp
+Shenzhen Xinhongyusheng Electrical
+Shenzhen Xinlianxin Network Technology
+Shenzhen Xinshida Technology Co Ltd
+Shenzhen Xinxinshun Technology Co
+Shenzhen Xinxinzhitao Electronics Business
+Shenzhen Xinyuze Technology Co Ltd
+Shenzhen YC Storage Technology Co Ltd
+Shenzhen Yikesheng Technology Co Ltd
+Shenzhen Yilong Innovative Co Ltd
+Shenzhen Yingjiaxun Industrial Co Ltd
+Shenzhen Yinxiang Technology Co Ltd
+Shenzhen Yong Sheng Technology
+Shenzhen Youzhi Computer Technology
+Shenzhen Yze Technology Co Ltd
+Shenzhen ZST Electronics Technology
+Shenzhen Zhifeng Weiye Technology
+Shenzhen Zhixin Chuanglian Technology
+Shenzhen Zhongguang Yunhe Trading
+Shenzhen Zhongshi Technology Co Ltd
+Shenzhen Zhongteng Electronic Corp Ltd
+Shenzhen Zhongtian Bozhong Technology
+Shenzhen Zhuqin Technology Co Ltd
+ShenzhenWooacme Technology Co Ltd
+ShenzhenYing Chi Technology Development
+Shikatronics
+Shimada Peak
+ShineDisk
+Shock During Write
+ShortInt
+Shunlie
+ShutdownImminent
+ShutdownRequested
+Shuttle
+SiBEAM Inc
+SiCon Video
+SiConnect
+SiCortex Inc
+SiEngine Technology Co., Ltd.
+SiFive Inc
+SiGe Semiconductor
+SiMa Technologies
+SiPearl
+SiRF Technology
+SiTel Semiconductor BV
+Siano Mobile Silicon Ltd
+SiberCore Technologies
+Sibyte Incorporated
+Sicon Semiconductor AB
+Siemens AG
+Sienna Cichlid
+Sierra Forest
+Sierra Wireless
+Siglead Inc
+Sigma Designs
+SigmaTel
+SignalLoading
+Signalchip
+Signia Technologies
+Siklu Communication Ltd
+Silego Technology Inc
+Silergy
+Silicon
+Silicon Access Networks
+Silicon Integrated Systems
+Silicon Integrated Systems Corporation
+Silicon Intergrated Systems Corporation
+Silicon Laboratories Inc (Cygnal)
+Silicon Mobility
+Silicon Motion Inc
+Silicon Mountain Memory
+Silicon Optix
+Silicon Packets
+Silicon Power Computer & Communications
+Silicon Space Technology
+Silicon Spice
+Silicon Storage Technology
+Silicon Systems Inc
+Silicon Wave
+Silicon-Based Technology
+SiliconBlue Technologies
+Siliconwaves Technologies Co Ltd
+Silverback Systems
+Silvermont
+Silverthorne/Lincroft
+Simmtec
+SimpleMachines Inc
+SimpleTech
+Simtek
+Sinett Corporation
+Single
+Single Load Stack
+Sinh Micro Co Ltd
+Sinker
+Sitrus Technology
+Six-Core Processor
+Size
+Sky Lake
+Sky Lake-S/H
+Sky Lake-SP/W/X/E
+Sky Lake-U/Y
+Skymedi Corporation
+Skyup Technology
+Skyworks Solutions
+SleepConditionVariableCS
+Slot 1
+Slot 2
+Slot A
+Slot M
+Slots
+Slots (%d)
+Smallint
+Smart Attribute
+Smart Energy Instruments
+Smart Modular
+Smart Shine(QingDao) Microelectronics
+Smart Storage Systems
+Smbus
+Snow Ridge BTS
+SoC Set
+SoFIA
+Socionext Inc
+Socket
+Socket 370-pin
+Socket 423
+Socket 478
+Socket 754
+Socket 939
+Socket 940
+Socket AA (Socket 462)
+Socket AM2
+Socket AM3
+Socket AM3+ (AM3r2)
+Socket AM4
+Socket AM5
+Socket BGA 1023
+Socket BGA 1090
+Socket BGA 1168
+Socket BGA 1170
+Socket BGA 1190
+Socket BGA 1211
+Socket BGA 1224
+Socket BGA 1234
+Socket BGA 1283
+Socket BGA 1288
+Socket BGA 1296
+Socket BGA 1338
+Socket BGA 1356
+Socket BGA 1364
+Socket BGA 1392
+Socket BGA 1440
+Socket BGA 1449
+Socket BGA 1510
+Socket BGA 1515
+Socket BGA 1516
+Socket BGA 1526
+Socket BGA 1528
+Socket BGA 1744
+Socket BGA 1781
+Socket BGA 1787
+Socket BGA 1792
+Socket BGA 1964
+Socket BGA 2049
+Socket BGA 2114
+Socket BGA 2197
+Socket BGA 2422
+Socket BGA 2551
+Socket BGA 2833
+Socket BGA 4129
+Socket BGA 5773
+Socket BGA 883
+Socket BL5
+Socket C32
+Socket F (12077)
+Socket FL1
+Socket FM1
+Socket FM2
+Socket FM2+ (FM2r2)
+Socket FP11
+Socket FP3 (BGA906)
+Socket FP4 (BGA-968)
+Socket FP5
+Socket FP6
+Socket FP7
+Socket FP7r2
+Socket FP8
+Socket FS1
+Socket FS2
+Socket FT6
+Socket G34
+Socket LGA 1150
+Socket LGA 1151
+Socket LGA 1155
+Socket LGA 1156
+Socket LGA 1200
+Socket LGA 1211
+Socket LGA 13556-3
+Socket LGA 1356
+Socket LGA 1366
+Socket LGA 1567
+Socket LGA 1700
+Socket LGA 1851
+Socket LGA 1954
+Socket LGA 2011
+Socket LGA 20111-3
+Socket LGA 2066
+Socket LGA 2422
+Socket LGA 36447-1
+Socket LGA 3647
+Socket LGA 4189
+Socket LGA 4677
+Socket LGA 4710
+Socket LGA 5773
+Socket LGA 7529
+Socket LGA 771
+Socket LGA 775
+Socket LGA 9324
+Socket PGA 988A
+Socket S1
+Socket SP3
+Socket SP3+ (SP3r2)
+Socket SP5
+Socket SP6
+Socket mPGA 604
+Socket rPGA 988B
+Socket sTR5
+Socket sWRX8 (SP3r4)
+SocketDesignation
+SocketType
+Soft ECC Correction
+Soft Read Error Rate
+Software\%s\%s
+Software\%s\%s\%s
+Software\Borland\Delphi\Locales
+Software\Borland\Locales
+Software\CodeGear\Locales
+Software\Embarcadero\Locales
+Solarflare Communications
+Solbourne Computer
+Solectron
+Solid State System Co Ltd
+SolidGear Corporation
+Solidigm
+Solomon Systech Limited
+SolusTek
+Sonics Inc
+Sony
+Southland Microsystems
+SpaSE
+Space Exploration Technologies Corp
+Space Micro Inc
+Spans Logic
+Spansion
+Spansion Inc
+SpecTek Incorporated
+SpecificationInfo
+Spectek
+Specular Networks
+Speed
+Speed (Frequency)
+Spin Buzz
+Spin High Current
+Spin Retry Count
+Spin-Up Time
+Spreadtrum Communications
+Ssstc
+Stack Devices Corporation
+Stack overflow
+Standard
+Star Memory
+StarCore
+StarRam International Co Ltd
+Stargen Inc
+Starsway
+Starsway Technology Limited
+Starsystems Inc
+Start
+Start index out of bounds (%d)
+Start/Stop Count
+StartIndex
+State
+Steamroller (Bald Eagle)
+Steamroller (Godavari)
+Steamroller (Kaveri)
+Stepping
+Stoney
+Storage
+Storage devices by DM (%d)
+StormPeak
+StrLength
+Stream Processors Inc
+Stream read error
+Stream write error
+Stretch Inc
+String
+StringFileInfo
+Strings
+Strix Point2
+StrixHalo
+StrixPoint
+Strontium
+SubClass
+SubDID
+SubVID
+SubmitSequence
+Successful match required
+SummitRidge
+SunPlus
+Sunday
+Sunplus
+Sunplus Technology Co Ltd
+Super PC Memory
+Super Talent
+SuperIO Chip
+SuperIO Vendor
+Supermicro
+Supports
+Supreme Top Technology Ltd
+Supreme Wise Limited
+Suwa Electronics
+Suzhou Comay Information Co Ltd
+Suzhou EP Semicon Co Ltd
+Suzhou Mainshine Electronic Co Ltd.
+Suzhou SF Micro Electronics Co Ltd
+Suzhou Smartek Electronics
+Suzhou Yishuo Electronics Co Ltd
+Swissbit
+SwitchOffControl
+SwitchOn Networks
+SwitchOn/Off
+SwitchOnControl
+Switchable
+Switchcore
+Sychw Technology (Shenzhen) Co Ltd
+Symagery Microsystems
+Symmetrical
+SyncInterval
+Syndiant Inc.
+Synertek
+Synopsys
+Syntacore Ltd
+Sys Fan
+SysWOW64\
+Sysnative
+System
+System (ISMBSystem)
+System Enclosure Kind
+System Error.  Code: %d.
+System Error. Code: %0:d. Msg: %1:s. UMsg: %2:s.
+System Error. Msg: %0:s.
+System32\
+SystemEnclosure (ISMBSystemEnclosure)
+Syzexion
+T Square
+T-FORCE
+T-FORCE 
+T-HEAD Semiconductor Co Ltd
+T-RAM Incorporated
+T124
+T3 Robotics Inc.
+T500
+T700
+TCGTCGTCGTCG
+TCSI
+TDC Limit
+TDC_ACTUAL
+TDC_FREQUENCY
+TDC_LIMIT_GFX
+TDC_LIMIT_SOC
+TDC_LIMIT_VDD
+TDC_VALUE_GFX
+TDC_VALUE_SOC
+TDC_VALUE_VDD
+TDC_VALUE_VDD_1
+TDC_WC
+TEAM 
+TECMAR
+TECOTON
+THERMAL_SENSOR, 
+THM_ACTUAL
+THM_FREQUENCY
+THM_LIMIT_CORE
+THM_LIMIT_GFX
+THM_LIMIT_SOC
+THM_VALUE_CORE
+THM_VALUE_GFX
+THM_VALUE_SOC
+THM_WC
+THNSNC
+THNSNJ
+THNSNK
+TJMax
+TL100
+TLSI Inc
+TMADEXCEPT
+TMECONTACTFORM
+TMEDETAILSFORM
+TMESCRSHOTFORM
+TMT Memory
+TMUs
+TOPRAM Technology
+TOS1900
+TOS6200
+TOS6207
+TOS6208
+TOSHIBA
+TR150
+TR200
+TRANSCEND 
+TRIM, 
+TRINAMIC Motion Control GmbH & Co
+TSP Global Co Ltd
+TTL/5 V tolerant
+TU000
+TU100
+TU102
+TU104
+TU106
+TU116
+TU117
+TUF GAMING B450-PLUS II
+TUF GAMING B550M-PLUS (WI-FI)
+TUF GAMING X570-PLUS (WI-FI)
+TUF GAMING Z690-PLUS WIFI
+TUF X470-PLUS GAMING
+Tabula Inc
+Tachys Technologies
+Tahiti
+Taiwan Semiconductor Mfg
+Tammuz Co Ltd
+Tanbassh
+Tandem
+Tangem AG
+Tanisys Technology
+Tarari Inc
+Tctl
+Tdie
+Team Group Inc
+Tec-Hill
+Techcomp International (Fastable)
+Technology process
+Teclast
+Tecmiyo
+Tecon MT
+Tego
+Teikon
+Tekism Co Ltd
+Tekmos
+Teknovus
+Tektronix
+Telecis Wireless Inc
+Telecom and Microelectronics Industries
+Telegent Systems USA Inc
+Tellabs
+Telocity
+Temperature
+Temperature Limit
+Temperature Sensor 1
+Temperature Sensor 2
+Temperature Sensor 3
+Temperature Sensor 4
+Temperature Sensor 5
+Temperature Sensor 6
+Temperature Sensor 7
+Temperature Sensor 8
+TemperatureLimit
+Tenafe
+Tenafe TC2200/TC2201
+Tensilica
+Tenx Technologies
+TeraChip
+TeraLogic
+Terabyte Co Ltd
+Teradiant Networks
+Teradici
+Teradyne Inc
+Terago Communications
+Teranetics
+Terawave Communications
+Teredo
+TerminateCharge
+TerminateDischarge
+Terra Semiconductor Inc
+Tesla Corporation
+Test
+TestMode
+Tested
+Testing mode
+Texas Instruments
+Tezzaron Semiconductor
+The Boeing Company
+The maximum number of events in the filter has been exceeded.
+The specified SPD address (%d) exceeds the allowed size (%d)
+The specified path is too long The specified path was not found The path format is not supported The specified file was not found
+The value is too high. Units is probably incorrectly defined. Scaled.Val: %f
+There is no information about the type.
+Thermal
+Thermal Asperity Rate
+Thermal Throttling
+ThermalThrottling
+Thermaltake Technology Co Ltd
+ThermistorCold
+ThermistorHot
+ThermistorOverRange
+ThermistorUnderRange
+Thesys
+ThinkTech Information Technology Co
+Thinking Machine
+Thomson CSF
+Thomson SC
+Thread Error: %s (%d)-Cannot terminate an externally created thread,Cannot wait for an externally created thread2Cannot call Start on a running or suspended thread'Parameter %s cannot be a negative value
+Thread Exiting: %d
+Thread Pool Monitor Thread - %s ThreadPool - %p
+Thread creation error: %s
+ThreadCount
+ThreadId
+Threadripper 19
+Threadripper 29
+ThreadsCount
+Throughput Performance
+Thursday
+Tier 1 Multichip Solutions
+Tiger Lake
+Tiger Lake-H
+Tiger Lake-U
+Tilera Corporation
+Time
+TimeCreated[@SystemTime&gt;'
+TimeCreated[@SystemTime&gt;='
+TimeCreated[@SystemTime&lt;'
+TimeCreated[@SystemTime&lt;='
+Timespan too long
+Timetec International Inc
+Timings
+Tioga Technologies
+To be filled by
+To be filled by O.E.M.
+ToggleControl
+Token
+Token Ring (802.5)
+TokenData
+Tonga
+Too many open files
+Tools
+Tools General
+Tools\
+Topaz
+Topology
+Topower Computer Ind Co Ltd
+Toppan Printing Co Ltd
+Torque Amplification Count
+Toshiba
+Toshiba Corporation
+Total
+Total LBAs Read
+Total LBAs Read Expanded
+Total LBAs Written
+Total LBAs Written Expanded
+TotalCapacityPerDie
+TotalRAM
+Toumaz Group
+Tower Semiconductor
+TracksPerCylinder
+Transcend
+Transcend Information
+Transcend Technology Co Ltd
+Transfer Error Rate
+Transitions
+Translation
+Transmeta
+Transwitch
+Trebia Networks
+Trek Technology (S) PTE Ltd
+Tremont
+Tri-Tech International
+TriCor Technologies
+TriMedia Technologies
+Triad Semiconductor Inc
+Trident Microsystems
+Trilinear Technologies Inc
+Triple-Core Processor
+Tripp Lite
+Triscend
+Tristar
+True
+Truevision
+Tuesday
+Tundra Semiconductor
+Tunnel
+TunnelType
+Turbo transition
+Turin
+Turin Dense
+Turion/Athlon
+TwinMOS
+Txrui
+Tyco Electronics
+Type
+Tzero
+U-Chip Technology Corp
+UAS, 
+UCLK_FREQ
+UCLK_FREQ_EFF
+UD INFO Corporation
+UDIMM
+UDStore Solution Limited
+UInt64
+ULi Electronics Inc
+UMAX Technology
+UMIS
+UMIS 
+UNIC Memory Technology Co Ltd
+UNICORE Electronic (Suzhou) Co Ltd
+UNIM Innovation Technology (Wu XI)
+UNLIMITED_CONNECTION, 
+UPMEM
+UPS\
+US Modular
+USB, 
+USB.DeviceName
+USB.Vendor
+UTMC
+Ubicom Inc
+Ubilite Inc
+Uhnder Inc
+Ultra 3D/Blue SN570
+Ultra 3D/PC SN530/Blue SN550
+Ultra wide band
+UltraDMA CRC Error Count
+UltraMemory Inc
+Ultron AG
+Unable to create directory
+Unable to write to %s
+Uncore
+Uncore Max
+Uncore Min
+Uncorrectable Sector Count
+Undefined
+Undemotion
+Unexpected Power Loss Count
+Unexpected variant error
+UnicodeString
+Unifosa Corporation
+Unigen Corporation
+Unimemory Technology(s) Pte Ltd
+Union Memory
+UnionChip Semiconductor Co Ltd
+UniqId
+Uniquify Inc
+Unisoc
+Unistar
+Unisys
+Unisys 
+Unisys s-Par
+UnisysSpar64
+United Memory Technology (Jiangsu)
+United Microelectronics Corp
+Univ. of NC
+Unknown
+Unknown (
+Unknown (%d)
+Unknown EppProfileType.
+Unknown_h_
+Unsafe Shutdown Count
+Unsafe Shutdowns
+Unspecified
+Unused Reserved Block Count Total
+UpdateInterval
+Upload
+Uroad Technology Co Ltd
+Usage
+UsagePage
+Used
+Used Reserved Block Count
+Used Reserved Block Count Total
+Used: %d, Total: %d, Offset: %d
+Usenext
+User Profile #
+User1
+User2
+Utron Technology
+V-Color Technology Inc
+V-GEN
+V2 Technologies
+V3 Semiconductor
+V=%0.3d, WorstV=%0.3d, ThresholdV=%0.3d, SensV=%s, RawV=(%d,%d,%d,%d,%d,%d)
+VAXG
+VBAT
+VBIAS
+VBOXVER
+VBox
+VBox 
+VBoxVBoxVBox
+VCCGT
+VCCIO
+VCCP
+VCCSA
+VCORE
+VCurrent
+VDD (SWA)
+VDD MISC
+VDD18_POWER
+VDD: 
+VDD: %s
+VDDCR_CPU_POWER
+VDDCR_SOC_POWER
+VDDG CCD
+VDDIO_MEM_POWER
+VDDP
+VDDQ
+VDDQ (SWB)
+VDDQ: 
+VEN_%0.4X
+VEN_8086
+VIA VT6410
+VID_ACTUAL
+VID_EFFECTIVE
+VID_LIMIT
+VID_VALUE
+VID_WC
+VIN (MGMT)
+VIN (MGMT, Over Voltage)
+VIN (Over Voltage)
+VIN (Under Voltage)
+VLSI
+VLSI Solution
+VM21
+VMTS
+VMW 
+VMware
+VMware Inc
+VMware, Inc
+VMwareVMware
+VN21
+VOLTAGE_FREQUENCY
+VOYAGER GTX
+VPC 
+VPC2004
+VPP (SWC)
+VPP: 
+VPPM
+VR TDC
+VR Therm
+VR Therm alert
+VR thermal
+VREF
+VRM Core
+VRM MISC
+VRM Memory
+VRM SA
+VRM SOC
+VRM SoC
+VRM_CPU_TEMP
+VRM_MISC_TEMP
+VRM_SOC_TEMP
+VRaw
+VSOC
+VS_VERSION_INFO
+VSens
+VTRIP
+VThreshold
+VWCP, 
+VWorst
+V_VDDG
+V_VDDG_CCD
+V_VDDG_IOD
+V_VDDM
+V_VDDP
+V_VDD_MISC
+Valence Semiconductor
+Valens Semiconductor Ltd
+Validity Sensors
+Value
+Value cannot be NaN3Negating the minimum value of a Timespan is invalid
+ValueKind
+ValueUnit
+ValueUnitId
+Van Gogh
+VanGogh
+Vanguard
+Vantis
+VarFileInfo
+Variant
+Variant or safe array is locked
+Variant overflow
+Vasekey
+Vativ Technologies
+Vayyar Imaging Ltd
+Vega 10
+Vega 12
+Vega 20
+Vega M
+Velogix
+Vendor
+VendorId
+VendorId: 0x%0.4x, DeviceId: 0x%0.4x, Rev: 0x%0.2x, Dev: %.2d, Func: %d, PciAddr: 0x%0.4x, BaseClass: %s, SubClass: %s
+VendorName
+Ventana Micro Systems
+Ventura Technology Group
+Verbatim
+Verde
+VeriSilicon Microelectronics
+Vermeer
+Version
+Version: %d.%d
+Viasystems Group
+Vibration During Write
+Vickter Electronics Co. Ltd.
+VidPnSourceId
+Video Engine
+VideoLogic
+Vihana Inc
+Viking Components
+Virata Corporation
+Virident Systems
+Virtium Technology Inc
+Virtu Financial
+Virtual Apple
+Virtual Machine
+Virtual PC
+VirtualApple
+VirtualBox
+VirtualDigm
+Visenta (Xiamen) Technology Co Ltd
+Visic
+Visiontek Products LLC
+Visipro.
+Vitesse
+Vitesse Enterprise Co
+Vivace Semiconductor
+Vixel
+Voltage
+Voltage (VDD)
+Voltage (VDDQ)
+Voltage (VPP)
+Voltage: %3.2f V
+VoltageNotRegulated
+VoltageOutOfRange
+W.L. Gore
+W5 Networks
+W83627DHG
+W83627DHG-P
+W83627EHF
+W83627HF
+W83627THF
+W83667HG
+W83667HG-B
+W83687THF
+WD/SanDisk
+WDC 
+WIS Technologies
+WMAB
+WMBB
+WMBC
+WMBD
+WMI-ACPI (%d)
+WMI0
+WMI1
+WMI2
+WMIClass
+WMIClass: %s, WMIInstCnt: %d, UId: %s, Method: %s
+WMIInstCnt
+WTRL
+WTRS
+WWANPP
+WWANPP2
+Wafer Scale Integration
+WakeAllConditionVariable
+WakeConditionVariable
+Walton Chaintech
+Warning Composite Temperature Time
+WarningCapacityLimit
+Warrior Technology
+Watts
+Wave Computing
+Waymo LLC
+WeForce Co Ltd
+Wear Leveling Count
+Wear Range Delta
+Wednesday
+Week
+Week %.2d / %.4d
+Weighted
+Weisshorn
+Welink Solution Inc
+Weltronics Co LTD
+West Bay Semiconductor
+Western Digital Technologies Inc
+Westmere
+Westmere-EP/Gulftown
+Westmere-EX
+Whampoa Core Technology Co Ltd
+Whiskey Lake
+Whiskey Lake-U
+White Electronic Designs
+White Rock Networks Inc
+Whitehaven
+WiMax
+Wide area
+Width
+Wildcat Lake
+Wiliot
+Wilk Elektronik S.A.
+Wilocity
+Win Technologies
+Win32_IDEController
+Win32_IDEControllerDevice
+Win32_SCSIController
+Win32_SCSIControllerDevice
+Win32_USBController
+Win32_USBControllerDevice
+Winbond
+Winbond Electronic
+Winconway
+Windows
+Windows 10
+Windows 2000
+Windows 7
+Windows 8.1
+Windows 8WThe given "%s" local time is invalid (situated within the missing period prior to DST).2Source and Destination arrays must not be the same
+Windows Server 2003
+Windows Server 2003 R2
+Windows Server 2008
+Windows Server 2008 R2
+Windows Server 2012
+Windows Server 2012 R2
+Windows Server 2016
+Windows Vista
+Windows XP
+Wine
+Wine 
+Wink Semiconductor (Shenzhen) Co Ltd
+Wintec Industries
+Wintegra Ltd
+Wired WAN
+Wireless
+Wireless WAN
+Wireless network
+WirelessLan
+Wisair Ltd
+Word
+WorkX AG (Wichman)
+Worker Thread - %s #%d ThreadPool - %p
+World Wide Packets
+Write
+Write Error Rate
+Write activity
+Write speed
+Write, 
+WriteSpeed
+WuHan SenNaiBo E-Commerce Co Ltd
+Wuhan Jing Tian Interconnected Tech Co
+Wuhan Naonongmai Technology Co Ltd
+Wuhan P&S Semiconductor Co Ltd
+Wuhan Xun Zhan Electronic Technology
+Wuhan YuXin Semiconductor Co Ltd
+Wuxi Petabyte Technologies Co Ltd
+Wxilicon Technology Co Ltd
+X110
+X300
+X38-DS5
+X399 AORUS Gaming 7
+X399 Phantom Gaming 6
+X400
+X470 AORUS GAMING 7 WIFI-CF
+X570 AORUS MASTER
+X570 AORUS PRO
+X570 AORUS ULTRA
+X570 GAMING X
+X570 Phantom Gaming 4
+X570 Phantom Gaming-ITX/TB3
+X570 Pro4
+X570 Taichi
+X58 SLI Classified
+X58A-UD3R
+X600
+X670 AORUS ELITE AX
+X670E AORUS XTREME
+X670E VALKYRIE
+X79-UD3
+X870 AORUS ELITE WIFI7
+X870 AORUS ELITE WIFI7 ICE
+X870 GAMING PLUS WIFI (MS-7E47)
+X870E AORUS PRO
+X870E AORUS PRO ICE
+X870E AORUS XTREME AI TOP
+X870E Taichi
+X870E Taichi Lite
+XFX 
+XIOtech Corporation
+XMOS Semiconductor Ltd
+XMP, 
+XPG 
+XRONET Corporation
+XTX Technology Limited
+XZN Storage Technology
+XaQti
+Xambala Inc
+XeL Technology Inc
+Xelerated
+Xen 
+XenVMMXenVMM
+Xerox
+Xi''an Morebeck Semiconductor Tech Co
+Xi''an UniIC Semiconductors Co Ltd
+Xiamen Kingblaze Technology Co Ltd
+Xiamen Pengpai Microelectronics Co Ltd
+Xiamen Semiconductor Investment Group
+Xiaohua Semiconductor Co. Ltd.
+Xicor
+Xiede
+Xilinx
+XinKai/Silicon Kaiser
+Xingtera
+Xinnova Technology Inc
+Xinshirui (Shenzhen) Electronics Co
+Xsight Labs Ltd
+Xsigo Systems Inc
+Xstream Logic
+Xyratex
+YEESTOR
+YIREN
+YMTC
+Yamaha Corporation
+Yangtze Memory Technologies Co Ltd
+Year
+Yeestor
+Yellow Carp
+Yentek
+Yes. VendorId: %s, InterfaceId: %s
+Yield Microelectronics
+YingChu
+Yingpark
+Ymtc
+Yonah
+YooTin
+Yottac Technology (XI''AN) Cooperation
+You can`t change number of threads while state is connected.
+Yourlyon
+Z170-A
+Z170N-WIFI-CF
+Z270 PC MATE
+Z270 PC MATE (MS-7A72)
+Z390 AORUS PRO-CF
+Z390 AORUS ULTRA
+Z390 AORUS ULTRA-CF
+Z390 M GAMING-CF
+Z390 UD
+Z400
+Z400S 2.5
+Z590M
+Z590MB
+Z68A-D3H-B3
+Z68A-GD80
+Z68A-GD80 (MS-7672)
+Z68AP-D3
+Z68X-UD3H-B3
+Z68X-UD7-B3
+Z68XP-UD3R
+Z690 AORUS MASTER
+Z690 AORUS PRO
+Z690 AORUS PRO DDR4
+Z690 AORUS ULTRA
+Z690 Extreme
+Z690 Extreme WiFi 6E
+Z690 GAMING X DDR4
+Z690 Steel Legend
+Z690 Steel Legend WiFi 6E
+Z77 MPower
+Z77 MPower (MS-7751)
+Z77 Pro4-M
+Z77A-GD55
+Z77A-GD55 (MS-7751)
+Z77A-GD65
+Z77A-GD65 (MS-7751)
+Z77A-GD65 GAMING
+Z77A-GD65 GAMING (MS-7751)
+Z790 AORUS PRO X
+Z790 AORUS PRO X WIFI7
+Z790 GAMING X
+Z790 GAMING X AX
+Z790 Nova WiFi
+Z790 Pro RS
+Z790 Pro RS WiFi
+Z790 Taichi
+Z790 Taichi Carrara
+Z790 UD
+Z790 UD AC
+Z97X-Gaming G1
+ZADAK
+ZHITAI
+ZIF Socket
+ZMOS Technology
+ZSP Corp
+Zarlink (Mitel)
+Zarlink (Plessey)
+Zbit Semiconductor Inc
+Zempro
+Zensys A/S
+Zentel Electronics Corporation
+Zentrum/ZMD
+Zenverge Inc
+ZeroG Wireless Inc
+Zettacom
+Zhejiang Dahua Memory Technology
+Zhixin Semicoducotor Co Ltd
+Zhiying Software
+ZhongsihangTechnology Co Ltd
+Zhuhai Chuangfeixin Technology Co Ltd
+Zhuhai Douke Commerce Co Ltd
+Zhuhai Sanxia Semiconductor Co Ltd
+Zhuzhou Hongda Electronics Corp Ltd
+Zilog
+Zord
+Zotac
+Zotac Technology Ltd
+Zucotto Wireless
+Zyzyx
+[%d]-[%d_%d]
+[%s]%s
+[%s]. Idx: %d
+[0-9]+:[0-9]+:([0-9]+):[0-9]+:[0-9]+
+[\]^_`
+[\s]MTFD[A-Z]{3}
+\??\
+\AMD\
+\Device\Scsi\SI%d1
+\HARDWARE\ACPI\
+\Intel\
+\NVIDIA Corporation\NVSMI
+\NVIDIA\
+\OutCom%s
+\Registry\Machine\
+\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+\StringFileInfo\%.4x%.4x\%s
+\SystemRoot\
+\VarFileInfo\Translation
+\\.\%s
+\\.\%s:
+\\.\PhysicalDrive%0:d
+\\.\SCSI%0:d:
+\\.\VBoxMiniRdrDN
+\\?\
+\\?\GLOBALROOT
+\\?\UNC\
+\_S%d
+\_SB.*.FUNC
+\_SB.*.INIT
+\_SB.*.SBCT
+\_SB.*.SINF
+\_SB.*.SN00
+\_SB.*.WMAB
+\_SB.*.WMBB
+\_SB.*._CFG
+\_SB.*._HID
+\_SB.AMW1.WMAX
+\_SB.AMW1._HID
+\_SB.AMW3.WMAX
+\_SB.AMW3._HID
+\_SB.AMWW.WMAX
+\_SB.AMWW._HID
+\_SB.ECWR
+\_SB.PCI0.LPC0.EC0.BTSM
+\_SB.WMI2.WMAX
+\_SB.WMI2._HID
+\_TZ.%s._TMP
+\bSM[28][0-9]{3}
+\iIntel\
+]fgfqfMfUfEf
+^2262B[01C]RO
+^HF[SM][0-9]{3}
+^HU[HS][0-9]{5}
+^NE-([0-9]{2,})$
+^PSENN([0-9]{2,})[G|T]
+^PX-([0-9]{3,4})([M|G|T]{1})([0-9]{1,})[A-Z]{1,}
+^SH[GP][PS][0-9]{2}
+^SN([0-9]{3,})[\s]SDB([A-Z]+)-
+^TS([0-9]{2,})[G|T]
+^Vi([0-9]{3,})[\s]
+^WDS[0-9N]
+^_`a
+_CFG
+_ExtendedFamily
+_ExtendedModel
+_FAMILY_
+_Family
+_HID
+_HWH64
+_HWH64_EVT_HH
+_HWH64_EVT_T
+_HWH64_MTX
+_HWH64_MTX_CL
+_HWH64_MTX_HH
+_InnovationIT
+_MODEL_
+_Model
+_UID
+_WDG
+___ NVMM ___
+aaaa
+abit.com.tw
+atiadlxx.dll
+atiadlxy.dll
+auto-demotion
+bPresent
+bRedirectedPresent
+band(Keywords,
+bhyve bhyve 
+bindId
+bit%d
+bits
+bool
+boolean
+c''t Magazine
+c2 Microsystems Inc
+cadmium
+cjjjjj
+class 
+concat(
+const 
+constructor 
+content
+controller
+ctlCheckDriverVersion
+ctlClose
+ctlEngineGetActivity
+ctlEngineGetProperties
+ctlEnumEngineGroups
+ctlEnumFans
+ctlEnumFrequencyDomains
+ctlEnumMemoryModules
+ctlEnumPowerDomains
+ctlEnumTemperatureSensors
+ctlEnumerateDevices
+ctlEnumerateFirmwareComponents
+ctlEnumerateI2CPinPairs
+ctlFanGetConfig
+ctlFanGetProperties
+ctlFanGetState
+ctlFrequencyGetAvailableClocks
+ctlFrequencyGetProperties
+ctlFrequencyGetRange
+ctlFrequencyGetState
+ctlFrequencyGetThrottleTime
+ctlGetDeviceProperties
+ctlGetFirmwareComponentProperties
+ctlGetFirmwareProperties
+ctlGetZeDevice
+ctlInit
+ctlMemoryGetBandwidth
+ctlMemoryGetProperties
+ctlMemoryGetState
+ctlOverclockGetProperties
+ctlOverclockGpuFrequencyOffsetGet
+ctlOverclockGpuFrequencyOffsetGetV2
+ctlOverclockGpuLockGet
+ctlOverclockGpuMaxVoltageOffsetGetV2
+ctlOverclockGpuVoltageOffsetGet
+ctlOverclockPowerLimitGet
+ctlOverclockPowerLimitGetV2
+ctlOverclockTemperatureLimitGet
+ctlOverclockTemperatureLimitGetV2
+ctlOverclockVramFrequencyOffsetGet
+ctlOverclockVramMemSpeedLimitGetV2
+ctlOverclockVramVoltageOffsetGet
+ctlPciGetProperties
+ctlPciGetState
+ctlPowerGetEnergyCounter
+ctlPowerGetLimits
+ctlPowerGetProperties
+ctlPowerTelemetryGet
+ctlTemperatureGetProperties
+ctlTemperatureGetState
+ctrl
+data unreliable
+dd.mm.yyyy hh:mm:ss.zzz 
+dddd
+dddd, dd MMMMM yyyy HH:mm:ss
+debug
+derived
+destructor 
+device
+e-peas
+eASIC
+eMemory Technology
+eRide Inc
+eSilicon
+eWave System
+eeee
+empowerTel Networks
+eveRAM Technology Inc
+explorer
+false
+file://
+forced idle
+function 
+fuse
+g2 Microsystems
+hContext
+hWindow
+hwnd
+iDeviceChemistry
+iDevicename
+iDowell
+iFound
+iKoa Corporation
+iManufacturer
+iManufacturerName
+iName
+iOEMInformation
+iProduct
+iSerialNumber
+iStor Networks
+iVivity Inc
+ident
+in2H2 inc
+innotek GmbH
+j!!!!!!!!
+jjjj
+jjjjj
+jjjjjj
+jjjjjjj
+jjjjjjjj
+jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjsssssjjjjsssss!!!!!!!!!!!!!
+jjjjrrrr!zrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+jklm
+kernel32.dll
+kkkkk
+kkkkkkkkk
+kkkkkkkkkkkk
+localhost
+locked
+lowRISC
+luidSurface
+m/d/yy
+mSATA
+mbit
+metal hydride
+mmmm
+mmmm d, yyyy
+mmmmmmm
+mmmmmmmm
+mmmmmmmmmmm
+mmmmmmmmmmmmm
+mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm
+mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmnmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmopopkqoprrsttt
+mmmmmmmmmmmmrrrrrrrrrrrrrrr
+mrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+nCUBE
+nVidia nForce2 MCP
+ncoder AG
+neoOne Technology Inc
+nominal
+nvapi.dll
+nvapi_QueryInterface
+nvml.dll
+nvmlDeviceGetCount
+nvmlDeviceGetCount_v2
+nvmlDeviceGetEncoderStats
+nvmlDeviceGetEncoderUtilization
+nvmlDeviceGetEnforcedPowerLimit
+nvmlDeviceGetFBCStats
+nvmlDeviceGetFanSpeed
+nvmlDeviceGetFanSpeedRPM
+nvmlDeviceGetFanSpeed_v2
+nvmlDeviceGetHandleByIndex
+nvmlDeviceGetHandleByIndex_v2
+nvmlDeviceGetHandleByPciBusId
+nvmlDeviceGetHandleByPciBusId_v2
+nvmlDeviceGetIndex
+nvmlDeviceGetMaxClockInfo
+nvmlDeviceGetMinMaxClockOfPState
+nvmlDeviceGetMinMaxFanSpeed
+nvmlDeviceGetNumFans
+nvmlDeviceGetPciInfo
+nvmlDeviceGetPciInfo_v2
+nvmlDeviceGetPciInfo_v3
+nvmlDeviceGetPcieThroughput
+nvmlDeviceGetPowerManagementLimit
+nvmlDeviceGetPowerUsage
+nvmlDeviceGetTemperature
+nvmlDeviceGetTemperatureThreshold
+nvmlInit
+nvmlInit_v2
+nvmlShutdown
+ole32.dll
+oleaut32.dll
+operator 
+opopopopop
+out 
+pIDXGISwapChain
+pSwapchain
+package limit: 
+power
+probing
+procedure 
+prop.ACPresent
+prop.BatteryVoltage
+prop.Boost
+prop.Buck
+prop.CapacityMode
+prop.Charging
+prop.Chemistry
+prop.Discharging
+prop.EffectiveOutputPower
+prop.FirmwareVersion
+prop.FullChargeCapacity
+prop.FullOutputPower
+prop.FullyCharged
+prop.HealthStatus
+prop.InputCurrent
+prop.InputFrequency
+prop.InputVoltage
+prop.Load
+prop.Manufacturer
+prop.ManufacturerDate
+prop.Name
+prop.OutputCurrent
+prop.OutputFrequency
+prop.OutputVoltage
+prop.Overload
+prop.Power
+prop.RemainingCapacity
+prop.RemainingTime
+prop.SerialNumber
+prop.Temperature
+property 
+qqqrrz
+qqqz
+r!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+reserved
+rjjjjjjjjjjjjjrrr
+rmmrrrrrr!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!zzzzz
+root\cimv2
+root\wmi
+rqqq
+rrmm
+rrmmmmmmmmmmmmmm
+rrmmmmmmmmmmmmmmmm
+rrrr
+rrrrr
+rrrrrr
+rrrrrrmmmmmmmmmmmmmmrr
+rrrrrrr
+rrrrrrrr
+rrrrrrrrmmm
+rrrrrrrrr
+rrrrrrrrrr
+rrrrrrrrrrr
+rrrrrrrrrrrr
+rrrrrrrrrrrrr
+rrrrrrrrrrrrrr
+rrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrm
+rrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrmmmmmmmmmmmmm
+rrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr!!!!!!!rrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+select * from Win32_Battery where BatteryStatus <> 0
+select Name, DeviceID from Win32_IDEController
+select Name, DeviceID from Win32_SCSIController
+select Name, DeviceID from Win32_USBController
+sensor|%s
+swordbill
+t-sensor
+tAAmin
+tACmaxX05
+tACmaxX1
+tACmaxX2
+tCAS
+tCCD_Lmin
+tCKAVGmax
+tCKAVGmin
+tCKminX05
+tCKminX1
+tCKminX2
+tCWL
+tFAW
+tFAWmin
+tRAS
+tRASmin
+tRCD
+tRCDmin
+tRCmin
+tREFI
+tREFImax
+tRFC
+tRFC1min
+tRFC2min
+tRFC4min
+tRFCmin
+tRFCsb_min
+tRPmin
+tRRD_Lmin
+tRRD_Smin
+tRRDmin
+tRTPmin
+tRTPr
+tWRmin
+tWTPr
+tWTR_Lmin
+tWTR_Smin
+tWTRmin
+takeMS - Ultron AG
+tempBusSil%d
+true
+u-blox AG
+uFound
+uNav Microelectronics
+ulFlipChain
+ulSerialNumber
+undemotion
+unknown
+unlimited
+urrrrq
+v1.0
+v2.0
+v3.0
+var 
+w/ Radeon Vega Mobile Gfx
+with Radeon Vega Graphics
+with Radeon Vega Mobile Gfx
+wwwrxryyz{|{{}{{~
+yyyy
+yyyy'-'mm'-'dd'T'hh':'nn':'ss'.000Z'
+zinc
+zrzz
+zzrrzz
+{%.8x-%.4x-%.4x-%.2x%.2x-%.2x%.2x%.2x%.2x%.2x%.2x}
