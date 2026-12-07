@@ -99,7 +99,7 @@ internal sealed class MonitoringService : IDisposable
             // Some systems only expose a stale-looking ACPI thermal zone. It is
             // still the only CPU temperature available, so show it rather than
             // hiding the reading completely.
-            reading = Smooth(reading);
+            reading = Smooth(reading, source);
             snapshot.CpuTemp = reading;
             snapshot.CpuTemperatureSource = reading is null ? "unavailable" : source;
             (float wmiCurrent, float wmiMaximum) = ReadWmiClock();
@@ -159,6 +159,10 @@ internal sealed class MonitoringService : IDisposable
         bool isCpu = hardware.HardwareType == HardwareType.Cpu;
         bool isGpu = hardware.HardwareType is HardwareType.GpuNvidia
             or HardwareType.GpuAmd or HardwareType.GpuIntel;
+        // SuperIO/EC chips sit under the motherboard; their "CPU ..." sensors
+        // are a valid fallback when the CPU itself exposes no temperature.
+        bool isBoardSensor = hardware.HardwareType is HardwareType.Motherboard
+            or HardwareType.SuperIO;
 
         if (isCpu && snapshot.CpuName == "Unknown CPU")
             snapshot.CpuName = hardware.Name;
@@ -194,15 +198,24 @@ internal sealed class MonitoringService : IDisposable
                 else if (sensor.SensorType == SensorType.Power)
                     snapshot.GpuPower = Max(snapshot.GpuPower, value);
             }
+            else if (isBoardSensor &&
+                     sensor.SensorType == SensorType.Temperature &&
+                     value > 0 && value < 120 &&
+                     sensor.Name.Contains("CPU", StringComparison.OrdinalIgnoreCase))
+            {
+                snapshot.CpuTemperatureCandidates.Add((sensor.Name, value));
+            }
 
             if (sensor.SensorType == SensorType.Temperature && value > 0 && value < 120)
             {
                 // CPU sensors get an explicit "CPU" prefix: names like
                 // "Core (Tctl/Tdie)" contain no "CPU", which would otherwise
                 // make them show up as a device row and pollute the
-                // GPU/SSD cross-check in SelectCpuTemperature.
+                // GPU/SSD cross-check in CpuTemperature.Select.
                 string label = isCpu
-                    ? $"CPU {sensor.Name}"
+                    ? sensor.Name.StartsWith("CPU", StringComparison.OrdinalIgnoreCase)
+                        ? sensor.Name
+                        : $"CPU {sensor.Name}"
                     : sensor.Name.Contains('(') ? sensor.Name : $"{hardware.Name} {sensor.Name}";
                 snapshot.Temperatures.Add((label, value));
             }
@@ -212,17 +225,30 @@ internal sealed class MonitoringService : IDisposable
         }
     }
 
-    private float? Smooth(float? value)
+    private string lastTemperatureSource = string.Empty;
+
+    private float? Smooth(float? value, string source)
     {
         if (value is null)
         {
             cpuHistory.Clear();
+            lastTemperatureSource = string.Empty;
             return null;
+        }
+        // Never blend samples from different sources (e.g. SMU then ACPI).
+        if (!string.Equals(source, lastTemperatureSource, StringComparison.Ordinal))
+        {
+            cpuHistory.Clear();
+            lastTemperatureSource = source;
         }
         cpuHistory.Enqueue(value.Value);
         while (cpuHistory.Count > 5)
             cpuHistory.Dequeue();
-        return cpuHistory.OrderBy(v => v).ElementAt(cpuHistory.Count / 2);
+        float[] sorted = cpuHistory.OrderBy(v => v).ToArray();
+        int middle = sorted.Length / 2;
+        return sorted.Length % 2 == 0
+            ? (sorted[middle - 1] + sorted[middle]) / 2f
+            : sorted[middle];
     }
 
     private static float? ReadRyzenAdjTemperature()
@@ -262,7 +288,7 @@ internal sealed class MonitoringService : IDisposable
             }
             string output = outputTask.GetAwaiter().GetResult();
             _ = errorTask.GetAwaiter().GetResult();
-            Match match = Regex.Match(output, @"THM\s+VALUE\s+CORE\s*\|\s*([\d.]+)",
+            Match match = Regex.Match(output, @"THM\s+VALUE\s+CORE\s*\|\s*(-?[\d.]+)",
                 RegexOptions.IgnoreCase);
             if (match.Success && float.TryParse(match.Groups[1].Value,
                     System.Globalization.NumberStyles.Float,
@@ -280,23 +306,30 @@ internal sealed class MonitoringService : IDisposable
     {
         try
         {
-            double sum = 0;
-            int count = 0;
+            var zones = new List<(string Name, double Celsius)>();
             using var searcher = new ManagementObjectSearcher(
-                @"root\wmi", "SELECT CurrentTemperature FROM MSAcpi_ThermalZoneTemperature");
+                @"root\wmi", "SELECT CurrentTemperature, InstanceName FROM MSAcpi_ThermalZoneTemperature");
             foreach (ManagementObject obj in searcher.Get())
             {
                 double kelvinTenths = Convert.ToDouble(obj["CurrentTemperature"]);
                 double celsius = kelvinTenths / 10.0 - 273.15;
                 if (celsius > 0 && celsius < 120)
-                {
-                    sum += celsius;
-                    count++;
-                }
+                    zones.Add((obj["InstanceName"] as string ?? string.Empty, celsius));
             }
-            return count > 0 ? (float)(sum / count) : null;
+            if (zones.Count == 0)
+                return null;
+
+            // Prefer zones that name the CPU; ACPI zones are shared with other
+            // components, so averaging everything can mix in a GPU zone.
+            List<(string Name, double Celsius)> cpuZones = zones
+                .Where(z => z.Name.Contains("CPU", StringComparison.OrdinalIgnoreCase))
+                .ToList();
+            var chosen = cpuZones.Count > 0 ? cpuZones : zones;
+            return (float)chosen.Average(z => z.Celsius);
         }
-        catch (Exception ex) when (ex is ManagementException or UnauthorizedAccessException)
+        catch (Exception ex) when (ex is ManagementException or UnauthorizedAccessException
+                                      or System.Runtime.InteropServices.COMException
+                                      or InvalidCastException or FormatException)
         {
             return null;
         }

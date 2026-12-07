@@ -41,6 +41,7 @@ internal static class SensorSelection
             "Critical Temperature", "Warning Temperature", "Maximum Temperature",
             "Max Temperature", "Minimum Temperature", "Min Temperature",
             "Temperature Limit", "Thermal Limit", "TjMax", "Tjmax",
+            "Distance to TjMax",
         };
         return markers.Any(marker => name.Contains(marker, StringComparison.OrdinalIgnoreCase));
     }

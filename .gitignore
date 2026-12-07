@@ -17,6 +17,9 @@ camomile-analysis/interesting-strings.txt
 
 # IDE and OS noise
 .vs/
+.idea/
+TestResults/
 *.user
+*.log
 Thumbs.db
 .DS_Store
