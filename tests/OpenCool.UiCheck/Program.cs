@@ -12,8 +12,14 @@ internal static class Program
     private static void Main()
     {
         ApplicationConfiguration.Initialize();
-        string root = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory,
-            "..", "..", "..", ".."));
+        static string FindRoot()
+        {
+            for (var dir = new DirectoryInfo(AppContext.BaseDirectory); dir is not null; dir = dir.Parent)
+                if (Directory.Exists(Path.Combine(dir.FullName, "camomile-analysis")))
+                    return dir.FullName;
+            return AppContext.BaseDirectory;
+        }
+        string root = FindRoot();
         string logPath = Path.Combine(root, "camomile-analysis", "uilive-log.txt");
         var logWriter = new StreamWriter(logPath, false);
         Console.SetOut(logWriter);

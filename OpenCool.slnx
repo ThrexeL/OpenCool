@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OpenCool.Installer/OpenCool.Installer.csproj" />
+    <Project Path="src/OpenCool/OpenCool.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OpenCool.Tests/OpenCool.Tests.csproj" />
+    <Project Path="tests/OpenCool.UiCheck/OpenCool.UiCheck.csproj" />
+  </Folder>
+</Solution>

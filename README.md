@@ -4,11 +4,12 @@ An open-source, local-only Windows tool that reproduces and improves on the tray
 
 ## Repository layout
 
-- `OpenCool/` — the WinForms tray application.
-- `OpenCool.Tests/` — power-plan rollback and sensor-selection checks.
-- `OpenCool.UiCheck/` — live UI harness (page screenshots, cooling toggle).
-- `OpenCool.Installer/` — self-contained setup executable.
+- `src/OpenCool/` — the WinForms tray application.
+- `src/OpenCool.Installer/` — setup executable (embeds the published app).
+- `tests/OpenCool.Tests/` — power-plan rollback, sensor selection and CPU temperature checks.
+- `tests/OpenCool.UiCheck/` — live UI harness (page screenshots, cooling toggle).
 - `camomile-analysis/` — reverse-engineering notes and scripts used to reproduce Camomile's behaviour.
+- `OpenCool.slnx` — solution for all four projects; `Directory.Build.props` holds shared settings.
 
 ## Single-window tray UI
 
@@ -23,9 +24,11 @@ The tray popup is the only main window. Clicking `Autopilot`, `Overlay`, `Settin
 
 ## Why the readings are accurate
 
-- CPU temperature candidates are scored by sensor name: package / Tctl / Tdie / socket first, then CCD / core, then generic CPU; ambient/board sensors are penalised. A 5-sample median suppresses spikes.
-- Every candidate is cross-checked against other device sensors: a reading more than 12 °C below the GPU/SSD median is discarded (this is what caused the old misleading `16.9°C` from ACPI firmware). WMI/ACPI is only a last resort and is labelled `ACPI firmware (low confidence)` in System → Source.
-- On AMD systems the real die temperature is read from the SMU through the bundled open-source **RyzenAdj** tool (`THM VALUE CORE`). Verified live on this Ryzen 5 5500: `54–57°C`, not the stale `16.9°C` ACPI value. While anti-cheat software is running the SMU reader is suspended and the fallback chain above supplies the value.
+- CPU temperature selection lives in `CpuTemperature` and is covered by the test suite. Sensors are ranked by name, with die-level sensors first: `Tdie` → `CPU Package` → `Tctl` → `PECI` → `CCD`, then `Core Max` / `Core Average` / individual cores, then generic CPU and finally board/socket sensors.
+- Firmware thresholds (`TjMax`, `Critical Temperature`, `Temperature Limit`, …) are never treated as readings, and values outside 0–120 °C are ignored. When several cores are exposed, the hottest one is used.
+- The "far below other devices" cross-check only applies to low-confidence sensors (generic/board), so a genuinely idle CPU is never discarded; Intel Package/PECI, AMD Tdie/Tctl and core readings are always kept. WMI/ACPI is a last resort labelled `ACPI firmware (low confidence)` in System → Source.
+- On AMD systems the die temperature comes from the SMU through the bundled open-source **RyzenAdj** tool (`THM VALUE CORE`) only when LibreHardwareMonitor has no die-level reading, so the external process is spawned as rarely as possible. Verified live on this Ryzen 5 5500: `54–57°C`, not the stale `16.9°C` ACPI value. While anti-cheat software is running the SMU reader is suspended and the fallback chain above supplies the value.
+- A 5-sample median suppresses spikes.
 - RyzenAdj is bundled locally in `RyzenAdj/` (LGPL-3.0; license text included). No network access.
 - If RyzenAdj is unavailable, LibreHardwareMonitor CPU sensors are used, and ACPI firmware is a last resort labelled `ACPI firmware (low confidence)` under System → Source.
 - Friendly device names are used in the Hardware card (WD Blue SN5000, HS-SSD-C100 240G, Radeon RX 6600).
@@ -49,12 +52,12 @@ restored=True
 ## Desktop shortcut and installer
 
 - A Desktop shortcut and a Start Menu shortcut were created for the development build.
-- A shareable installer is provided: `OpenCool.Installer/publish/OpenCoolSetup.exe`.
-  - It is a **self-contained single-file** executable, so it runs on a PC without .NET installed.
-  - It embeds a **self-contained single-file** OpenCool executable (no .NET runtime needed on the friend's PC).
-  - Installs to `%LOCALAPPDATA%\Programs\OpenCool`, creates Desktop/Start Menu shortcuts and an Uninstall registry entry.
-  - Supports silent install/uninstall: `OpenCoolSetup.exe --install` / `--uninstall`.
-  - The GUI has Install / Uninstall / Close buttons.
+- A shareable installer is provided: `src/OpenCool.Installer/publish/OpenCoolSetup.exe`.
+  - It is a **self-contained single-file** executable (compressed), so it runs on a PC without .NET installed.
+  - It embeds a **self-contained single-file** OpenCool executable.
+  - Installs to `%LOCALAPPDATA%\Programs\OpenCool`, creates Start Menu (and optional Desktop) shortcuts and an Uninstall registry entry.
+  - Supports silent install/uninstall: `OpenCoolSetup.exe --install` / `--uninstall` (exit code 0 on success, 1 on failure; failures are logged to `%TEMP%\OpenCoolSetup.log`).
+  - Uninstalling goes through `OpenCool.exe --uninstall`, which removes shortcuts, the registry entry and the install folder, so it works no matter where the setup file was downloaded.
 
 Verified live:
 
@@ -68,26 +71,30 @@ registry uninstall entry: True
 To refresh the embedded app after code changes (run from the repository root):
 
 ```powershell
-dotnet publish OpenCool/OpenCool.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o OpenCool/publish
-dotnet publish OpenCool.Installer/OpenCool.Installer.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:EnableCompressionInSingleFile=true -o OpenCool.Installer/publish
+dotnet publish src/OpenCool/OpenCool.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o src/OpenCool/publish
+dotnet publish src/OpenCool.Installer/OpenCool.Installer.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:EnableCompressionInSingleFile=true -o src/OpenCool.Installer/publish
 ```
 
 ## Build and run
 
 ```powershell
-dotnet build OpenCool/OpenCool.csproj -c Release
+dotnet build OpenCool.slnx -c Release
 ```
 
-Run `OpenCool\bin\Release\net10.0-windows\OpenCool.exe` (UAC prompt appears because power-plan writes need elevation).
+Run `src\OpenCool\bin\Release\net10.0-windows\OpenCool.exe` (UAC prompt appears because power-plan writes need elevation).
 
 ## Tests
 
 ```powershell
-dotnet run --project OpenCool.Tests/OpenCool.Tests.csproj -c Release
-dotnet run --project OpenCool.UiCheck/OpenCool.UiCheck.csproj -c Release
+# Power-plan rollback, sensor selection, anti-cheat guard and CPU temperature cases
+dotnet run --project tests/OpenCool.Tests/OpenCool.Tests.csproj -c Release
+# Same checks without touching power plans (no elevation needed)
+dotnet run --project tests/OpenCool.Tests/OpenCool.Tests.csproj -c Release -- --sensors-only
+# Live UI: launches the popup, switches pages, captures screenshots, toggles cooling
+dotnet run --project tests/OpenCool.UiCheck/OpenCool.UiCheck.csproj -c Release
 ```
 
-`OpenCool.Tests` verifies power-plan rollback and live-temperature sensor selection. `OpenCool.UiCheck` launches the real popup, switches all six pages, captures screenshots, toggles cooling live, and clicks the real close button.
+`OpenCool.Tests` verifies power-plan rollback and the pure sensor logic. `OpenCool.UiCheck` launches the real popup, switches all six pages, captures screenshots, toggles cooling live, and clicks the real close button.
 
 ## Privacy and security
 
