@@ -8,6 +8,13 @@ camomile-analysis/runtime/
 camomile-analysis/pages/
 camomile-analysis/uilive-log.txt
 
+# Maintainer-only anti-cheat notes (not published)
+OpenCool/ANTICHEAT.md
+
+# Camomile reverse-engineering string dumps (derived from proprietary binaries)
+camomile-analysis/data/
+camomile-analysis/interesting-strings.txt
+
 # IDE and OS noise
 .vs/
 *.user
