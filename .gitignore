@@ -1,0 +1,15 @@
+# Build output
+bin/
+obj/
+publish/
+
+# Generated logs, screenshots and runtime data
+camomile-analysis/runtime/
+camomile-analysis/pages/
+camomile-analysis/uilive-log.txt
+
+# IDE and OS noise
+.vs/
+*.user
+Thumbs.db
+.DS_Store

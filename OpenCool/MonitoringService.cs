@@ -1,0 +1,450 @@
+using System.Diagnostics;
+using System.Management;
+using System.Text.RegularExpressions;
+using LibreHardwareMonitor.Hardware;
+using Microsoft.VisualBasic.Devices;
+
+namespace OpenCool;
+
+internal sealed class SensorSnapshot
+{
+    public float? CpuTemp { get; set; }
+    public float? CpuLoad { get; set; }
+    public float? CpuPower { get; set; }
+    public float? CpuClock { get; set; }
+    public float? CpuMaxClock { get; set; }
+    public float? GpuTemp { get; set; }
+    public float? GpuLoad { get; set; }
+    public float? GpuPower { get; set; }
+    public float? FanRpm { get; set; }
+    public double MemoryUsedGb { get; set; }
+    public double MemoryTotalGb { get; set; }
+    public string CpuName { get; set; } = "Unknown CPU";
+    public string GpuName { get; set; } = "Unknown GPU";
+    public string OsName { get; set; } = Environment.OSVersion.ToString();
+    public List<(string Name, float Value)> Temperatures { get; set; } = new();
+    public List<(string Name, float Value)> CpuTemperatureCandidates { get; set; } = new();
+    public List<(string Name, float Value)> DeviceTemperatures { get; set; } = new();
+    public string CpuTemperatureSource { get; set; } = "unavailable";
+    public DateTime Time { get; set; } = DateTime.Now;
+}
+
+/// <summary>Local-only hardware monitoring via LibreHardwareMonitorLib (MPL-2.0).</summary>
+internal sealed class MonitoringService : IDisposable
+{
+    private readonly AppSettings settings;
+    private readonly LibreHardwareMonitor.Hardware.Computer computer;
+    private readonly System.Windows.Forms.Timer timer;
+    private readonly Queue<float> cpuHistory = new();
+    private float peakCpuClock;
+    private DateTime lastAlert = DateTime.MinValue;
+    private DateTime lastDiagnostic = DateTime.MinValue;
+
+    public event EventHandler<SensorSnapshot>? Updated;
+    public event EventHandler<float>? HighTemperature;
+
+    public MonitoringService(AppSettings settings)
+    {
+        this.settings = settings;
+        computer = new LibreHardwareMonitor.Hardware.Computer
+        {
+            IsCpuEnabled = true,
+            IsGpuEnabled = true,
+            IsMemoryEnabled = true,
+            IsMotherboardEnabled = true,
+            IsStorageEnabled = true,
+            IsNetworkEnabled = true,
+            IsBatteryEnabled = true,
+        };
+        timer = new System.Windows.Forms.Timer { Interval = Math.Max(500, settings.RefreshIntervalMs) };
+        timer.Tick += (_, _) => Refresh();
+    }
+
+    public void Start()
+    {
+        try { computer.Open(); }
+        catch { /* Hardware access may be limited; other sensors still work. */ }
+        timer.Interval = Math.Max(500, settings.RefreshIntervalMs);
+        timer.Start();
+        Refresh();
+    }
+
+    public void SetInterval(int milliseconds) => timer.Interval = Math.Max(500, milliseconds);
+
+    public void Refresh()
+    {
+        var snapshot = new SensorSnapshot();
+        try
+        {
+            foreach (IHardware hardware in computer.Hardware)
+                Walk(hardware, snapshot);
+
+            (float? reading, string source) = (null, string.Empty);
+            if (snapshot.CpuName.Contains("AMD", StringComparison.OrdinalIgnoreCase))
+            {
+                float? smu = ReadRyzenAdjTemperature();
+                if (smu is > 0 and < 120)
+                    (reading, source) = (smu, "AMD SMU (RyzenAdj)");
+            }
+            if (reading is null)
+                (reading, source) = SelectCpuTemperature(snapshot);
+            if (reading is null)
+                (reading, source) = (ReadWmiCpuTemperature(), "ACPI firmware (low confidence)");
+            // Some systems only expose a stale-looking ACPI thermal zone. It is
+            // still the only CPU temperature available, so show it rather than
+            // hiding the reading completely.
+            reading = Smooth(reading);
+            snapshot.CpuTemp = reading;
+            snapshot.CpuTemperatureSource = reading is null ? "unavailable" : source;
+            (float wmiCurrent, float wmiMaximum) = ReadWmiClock();
+            if (snapshot.CpuClock is not float hardwareClock || hardwareClock <= 0)
+            {
+                float liveClock = ReadPerformanceClock();
+                snapshot.CpuClock = liveClock > 0f ? liveClock : wmiCurrent;
+            }
+
+            if (snapshot.CpuClock is float currentClock && currentClock > 0f)
+                peakCpuClock = Math.Max(peakCpuClock, currentClock);
+            float maximumClock = Math.Max(Math.Max(wmiMaximum, snapshot.CpuMaxClock ?? 0f), peakCpuClock);
+            snapshot.CpuMaxClock = maximumClock > 0f ? MathF.Ceiling(maximumClock / 50f) * 50f : 0f;
+
+            var info = new ComputerInfo();
+            snapshot.MemoryTotalGb = info.TotalPhysicalMemory / (1024.0 * 1024 * 1024);
+            snapshot.MemoryUsedGb = snapshot.MemoryTotalGb -
+                                    (info.AvailablePhysicalMemory / (1024.0 * 1024 * 1024));
+        }
+        catch (Exception ex) when (ex is InvalidOperationException or UnauthorizedAccessException
+                                      or System.ComponentModel.Win32Exception)
+        {
+            // Partial snapshots are still useful.
+        }
+
+        snapshot.Temperatures = snapshot.Temperatures
+            .GroupBy(t => t.Name)
+            .Select(g => g.First())
+            .OrderBy(t => t.Name, StringComparer.OrdinalIgnoreCase)
+            .ToList();
+
+        snapshot.DeviceTemperatures = SensorSelection.SelectDeviceTemperatures(snapshot.Temperatures);
+        snapshot.GpuTemp = SensorSelection.SelectGpuTemperature(snapshot.Temperatures) ?? snapshot.GpuTemp;
+
+        if ((DateTime.Now - lastDiagnostic).TotalSeconds > 5)
+        {
+            lastDiagnostic = DateTime.Now;
+            WriteDiagnostics(snapshot);
+        }
+
+        Updated?.Invoke(this, snapshot);
+
+        if (settings.HighTempAlertEnabled && snapshot.CpuTemp is float temp &&
+            temp >= settings.HighTempThresholdC && (DateTime.Now - lastAlert).TotalMinutes > 2)
+        {
+            lastAlert = DateTime.Now;
+            HighTemperature?.Invoke(this, temp);
+        }
+    }
+
+    private static void Walk(IHardware hardware, SensorSnapshot snapshot)
+    {
+        hardware.Update();
+        foreach (IHardware sub in hardware.SubHardware)
+            Walk(sub, snapshot);
+
+        bool isCpu = hardware.HardwareType == HardwareType.Cpu;
+        bool isGpu = hardware.HardwareType is HardwareType.GpuNvidia
+            or HardwareType.GpuAmd or HardwareType.GpuIntel;
+
+        if (isCpu && snapshot.CpuName == "Unknown CPU")
+            snapshot.CpuName = hardware.Name;
+        if (isGpu && snapshot.GpuName == "Unknown GPU")
+            snapshot.GpuName = hardware.Name;
+
+        foreach (ISensor sensor in hardware.Sensors)
+        {
+            if (sensor.Value is not float value)
+                continue;
+
+            if (isCpu)
+            {
+                if (sensor.SensorType == SensorType.Temperature && value > 0 && value < 120)
+                    snapshot.CpuTemperatureCandidates.Add((sensor.Name, value));
+                else if (sensor.SensorType == SensorType.Load)
+                    snapshot.CpuLoad = Max(snapshot.CpuLoad, value);
+                else if (sensor.SensorType == SensorType.Power &&
+                         sensor.Name.Contains("Package", StringComparison.OrdinalIgnoreCase))
+                    snapshot.CpuPower = Max(snapshot.CpuPower, value);
+                else if (sensor.SensorType == SensorType.Clock && value > 0)
+                {
+                    snapshot.CpuClock = Max(snapshot.CpuClock, value);
+                    snapshot.CpuMaxClock = Max(snapshot.CpuMaxClock, value);
+                }
+            }
+            else if (isGpu)
+            {
+                if (sensor.SensorType == SensorType.Temperature)
+                    snapshot.GpuTemp = Max(snapshot.GpuTemp, value);
+                else if (sensor.SensorType == SensorType.Load)
+                    snapshot.GpuLoad = Max(snapshot.GpuLoad, value);
+                else if (sensor.SensorType == SensorType.Power)
+                    snapshot.GpuPower = Max(snapshot.GpuPower, value);
+            }
+
+            if (sensor.SensorType == SensorType.Temperature && value > 0 && value < 120)
+            {
+                // CPU sensors get an explicit "CPU" prefix: names like
+                // "Core (Tctl/Tdie)" contain no "CPU", which would otherwise
+                // make them show up as a device row and pollute the
+                // GPU/SSD cross-check in SelectCpuTemperature.
+                string label = isCpu
+                    ? $"CPU {sensor.Name}"
+                    : sensor.Name.Contains('(') ? sensor.Name : $"{hardware.Name} {sensor.Name}";
+                snapshot.Temperatures.Add((label, value));
+            }
+
+            if (sensor.SensorType == SensorType.Fan)
+                snapshot.FanRpm = Max(snapshot.FanRpm, value);
+        }
+    }
+
+    private static (float? Value, string Source) SelectCpuTemperature(SensorSnapshot snapshot)
+    {
+        var valid = snapshot.CpuTemperatureCandidates
+            .Where(c => c.Value > 0 && c.Value < 120)
+            .ToList();
+        if (valid.Count == 0)
+            return (null, string.Empty);
+
+        static int Score(string name)
+        {
+            string n = name.ToLowerInvariant();
+            if (n.Contains("package") || n.Contains("tctl") || n.Contains("tdie") || n.Contains("socket"))
+                return 5;
+            if (n.Contains("ccd") || n.Contains("core"))
+                return 4;
+            if (n.Contains("cpu"))
+                return 3;
+            if (n.Contains("ambient") || n.Contains("system") || n.Contains("board"))
+                return -3;
+            return 1;
+        }
+
+        var best = valid.OrderByDescending(c => Score(c.Name))
+                        .ThenByDescending(c => c.Value)
+                        .First();
+
+        // Cross-check against other device sensors: a CPU reading far below
+        // every GPU/SSD sensor is almost certainly an ambient/ACPI value.
+        var others = snapshot.Temperatures
+            .Where(t => !t.Name.Contains("CPU", StringComparison.OrdinalIgnoreCase))
+            .Select(t => t.Value)
+            .OrderBy(v => v)
+            .ToList();
+        if (others.Count > 0)
+        {
+            float otherMedian = others[others.Count / 2];
+            if (best.Value < otherMedian - 12)
+            {
+                var alternative = valid.Where(c => Score(c.Name) > 0)
+                                       .OrderByDescending(c => c.Value)
+                                       .FirstOrDefault();
+                if (alternative.Name is not null && alternative.Value > otherMedian - 12)
+                    best = alternative;
+                else
+                    return (null, string.Empty);
+            }
+        }
+        return (best.Value, best.Name);
+    }
+
+    private float? Smooth(float? value)
+    {
+        if (value is null)
+        {
+            cpuHistory.Clear();
+            return null;
+        }
+        cpuHistory.Enqueue(value.Value);
+        while (cpuHistory.Count > 5)
+            cpuHistory.Dequeue();
+        return cpuHistory.OrderBy(v => v).ElementAt(cpuHistory.Count / 2);
+    }
+
+    private static float? ReadRyzenAdjTemperature()
+    {
+        // Easy Anti-Cheat, BattlEye and Vanguard block ryzenadj.exe and close
+        // protected games mid-match when it appears. Never spawn it while any
+        // of them is running; the fallback chain below still supplies a value.
+        // See ANTICHEAT.md before changing this.
+        if (AntiCheatGuard.IsRunning())
+            return null;
+        try
+        {
+            string directory = Path.Combine(AppContext.BaseDirectory, "RyzenAdj");
+            string executable = Path.Combine(directory, "ryzenadj.exe");
+            if (!File.Exists(executable))
+                return null;
+            var start = new ProcessStartInfo(executable, "-i")
+            {
+                WorkingDirectory = directory,
+                UseShellExecute = false,
+                CreateNoWindow = true,
+                RedirectStandardOutput = true,
+                RedirectStandardError = true,
+            };
+            using Process? process = Process.Start(start);
+            if (process is null)
+                return null;
+            // Drain both pipes while waiting: reading stdout to the end can
+            // block forever if stderr fills its buffer, and a hung ryzenadj
+            // must not stall the monitoring timer.
+            Task<string> outputTask = process.StandardOutput.ReadToEndAsync();
+            Task<string> errorTask = process.StandardError.ReadToEndAsync();
+            if (!process.WaitForExit(5000))
+            {
+                try { process.Kill(entireProcessTree: true); } catch { /* already exited */ }
+                return null;
+            }
+            string output = outputTask.GetAwaiter().GetResult();
+            _ = errorTask.GetAwaiter().GetResult();
+            Match match = Regex.Match(output, @"THM\s+VALUE\s+CORE\s*\|\s*([\d.]+)",
+                RegexOptions.IgnoreCase);
+            if (match.Success && float.TryParse(match.Groups[1].Value,
+                    System.Globalization.NumberStyles.Float,
+                    System.Globalization.CultureInfo.InvariantCulture, out float value))
+                return value;
+        }
+        catch
+        {
+            // RyzenAdj is optional; other sources remain available.
+        }
+        return null;
+    }
+
+    private static float? ReadWmiCpuTemperature()
+    {
+        try
+        {
+            double sum = 0;
+            int count = 0;
+            using var searcher = new ManagementObjectSearcher(
+                @"root\wmi", "SELECT CurrentTemperature FROM MSAcpi_ThermalZoneTemperature");
+            foreach (ManagementObject obj in searcher.Get())
+            {
+                double kelvinTenths = Convert.ToDouble(obj["CurrentTemperature"]);
+                double celsius = kelvinTenths / 10.0 - 273.15;
+                if (celsius > 0 && celsius < 120)
+                {
+                    sum += celsius;
+                    count++;
+                }
+            }
+            return count > 0 ? (float)(sum / count) : null;
+        }
+        catch (Exception ex) when (ex is ManagementException or UnauthorizedAccessException)
+        {
+            return null;
+        }
+    }
+
+    private static float ReadPerformanceClock()
+    {
+        try
+        {
+            using var searcher = new ManagementObjectSearcher(
+                "SELECT ProcessorFrequency, PercentProcessorPerformance " +
+                "FROM Win32_PerfFormattedData_Counters_ProcessorInformation WHERE Name='_Total'");
+            foreach (ManagementObject obj in searcher.Get())
+            {
+                float nominal = Convert.ToSingle(obj["ProcessorFrequency"]);
+                float performance = Convert.ToSingle(obj["PercentProcessorPerformance"]);
+                float estimated = nominal * performance / 100f;
+                if (estimated is > 500f and < 8000f)
+                    return estimated;
+            }
+        }
+        catch (Exception ex) when (ex is ManagementException or UnauthorizedAccessException)
+        {
+            // WMI clock remains the fallback.
+        }
+        return 0f;
+    }
+
+    private static (float Current, float Maximum) ReadWmiClock()
+    {
+        try
+        {
+            using var searcher = new ManagementObjectSearcher(
+                "SELECT CurrentClockSpeed, MaxClockSpeed FROM Win32_Processor");
+            foreach (ManagementObject obj in searcher.Get())
+            {
+                float current = Convert.ToSingle(obj["CurrentClockSpeed"]);
+                float maximum = Convert.ToSingle(obj["MaxClockSpeed"]);
+                if (current > 0)
+                    return (current, maximum);
+            }
+        }
+        catch (Exception ex) when (ex is ManagementException or UnauthorizedAccessException)
+        {
+            // fall through
+        }
+        return (0, 0);
+    }
+
+    private static float? Max(float? current, float value) =>
+        current is null || value > current.Value ? value : current;
+
+    private void WriteDiagnostics(SensorSnapshot snapshot)
+    {
+        try
+        {
+            string path = Path.Combine(
+                Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+                "OpenCool", "diagnostics.txt");
+            Directory.CreateDirectory(Path.GetDirectoryName(path)!);
+            var lines = new List<string>
+            {
+                $"=== {DateTime.Now:F} ===",
+                $"CPU name: {snapshot.CpuName}",
+                $"CPU selected: {snapshot.CpuTemp:0.0} from {snapshot.CpuTemperatureSource}",
+                $"CPU clock: {snapshot.CpuClock:0} / {snapshot.CpuMaxClock:0} MHz (max includes observed boost)",
+                "CPU candidates:",
+            };
+            lines.AddRange(snapshot.CpuTemperatureCandidates.Select(c => $"  {c.Name} = {c.Value:0.0}"));
+            lines.Add("All temperature sensors:");
+            lines.AddRange(snapshot.Temperatures.Select(t => $"  {t.Name} = {t.Value:0.0}"));
+            lines.Add("Selected live device temperatures:");
+            lines.AddRange(snapshot.DeviceTemperatures.Select(t => $"  {t.Name} = {t.Value:0.0}"));
+            lines.Add("ACPI thermal zones:");
+            try
+            {
+                using var searcher = new ManagementObjectSearcher(
+                    @"root\wmi", "SELECT * FROM MSAcpi_ThermalZoneTemperature");
+                foreach (ManagementObject obj in searcher.Get())
+                {
+                    lines.Add($"  {obj["InstanceName"]} = {obj["CurrentTemperature"]} " +
+                              $"({Convert.ToDouble(obj["CurrentTemperature"]) / 10.0 - 273.15:0.0} C)");
+                }
+            }
+            catch (Exception ex) { lines.Add($"  error: {ex.Message}"); }
+            lines.Add("Raw CPU hardware sensors:");
+            foreach (IHardware hw in computer.Hardware)
+            {
+                if (hw.HardwareType != HardwareType.Cpu)
+                    continue;
+            hw.Update();
+                foreach (ISensor sensor in hw.Sensors)
+                    lines.Add($"  {sensor.SensorType} | {sensor.Name} = {sensor.Value?.ToString() ?? "null"}");
+            }
+            File.WriteAllLines(path, lines);
+        }
+        catch { /* diagnostics are best-effort */ }
+    }
+
+    public void Dispose()
+    {
+        timer.Stop();
+        timer.Dispose();
+        try { computer.Close(); }
+        catch { /* ignore */ }
+    }
+}
