@@ -20,6 +20,17 @@ internal static class PowerScheme
     private const uint AccessScheme = 16; // POWER_DATA_ACCESSOR: ACCESS_SCHEME
     public const string CoolingSchemeName = "OpenCool Cooling";
 
+    /// <summary>True when the current process has administrator rights.</summary>
+    public static bool IsElevated
+    {
+        get
+        {
+            using var identity = System.Security.Principal.WindowsIdentity.GetCurrent();
+            var principal = new System.Security.Principal.WindowsPrincipal(identity);
+            return principal.IsInRole(System.Security.Principal.WindowsBuiltInRole.Administrator);
+        }
+    }
+
     [DllImport("PowrProf.dll")]
     private static extern uint PowerGetActiveScheme(IntPtr rootPowerKey, out IntPtr activeGuid);
 

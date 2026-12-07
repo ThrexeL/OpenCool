@@ -15,6 +15,27 @@ internal static class Theme
     public static readonly Color Text = Color.FromArgb(209, 224, 235);
     public static readonly Color Muted = Color.FromArgb(149, 164, 177);
 
+    private static readonly string UiFontFamily = ResolveUiFont();
+
+    /// <summary>Segoe UI Variable when available (Windows 11), else Segoe UI.</summary>
+    private static string ResolveUiFont()
+    {
+        foreach (string family in new[] { "Segoe UI Variable Text", "Segoe UI" })
+        {
+            try
+            {
+                using var font = new Font(family, 9f);
+                if (string.Equals(font.FontFamily.Name, family, StringComparison.OrdinalIgnoreCase))
+                    return family;
+            }
+            catch { /* not installed */ }
+        }
+        return "Segoe UI";
+    }
+
+    public static Font Font(float size, bool bold = false) =>
+        new(UiFontFamily, size, bold ? FontStyle.Bold : FontStyle.Regular);
+
     public static void StyleButton(Button button, bool primary = false)
     {
         button.FlatStyle = FlatStyle.Flat;

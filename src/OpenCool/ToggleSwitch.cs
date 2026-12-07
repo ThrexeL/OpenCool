@@ -8,6 +8,8 @@ namespace OpenCool;
 internal sealed class ToggleSwitch : Control
 {
     private bool hovered;
+    private float knobPosition;
+    private System.Windows.Forms.Timer? animationTimer;
 
     public ToggleSwitch()
     {
@@ -27,12 +29,37 @@ internal sealed class ToggleSwitch : Control
         {
             if (isChecked == value) return;
             isChecked = value;
+            StartAnimation();
             Invalidate();
         }
     }
     private bool isChecked;
 
     public event EventHandler? CheckedChanged;
+
+    private void StartAnimation()
+    {
+        animationTimer ??= new System.Windows.Forms.Timer { Interval = 15 };
+        animationTimer.Tick -= Animate;
+        animationTimer.Tick += Animate;
+        animationTimer.Start();
+    }
+
+    private void Animate(object? sender, EventArgs e)
+    {
+        float target = isChecked ? 1f : 0f;
+        float delta = target - knobPosition;
+        if (Math.Abs(delta) < 0.05f)
+        {
+            knobPosition = target;
+            animationTimer!.Stop();
+        }
+        else
+        {
+            knobPosition += delta * 0.35f;
+        }
+        Invalidate();
+    }
 
     protected override void OnClick(EventArgs e)
     {
@@ -89,7 +116,7 @@ internal sealed class ToggleSwitch : Control
             Checked ? Color.FromArgb(9, 105, 98) : Color.FromArgb(34, 44, 60), 90f);
         g.FillPath(brush, path);
 
-        int knobX = Checked ? Width - Height : 0;
+        int knobX = (int)((Width - Height) * knobPosition);
         Rectangle knobRect = new(knobX + 4, 4, Height - 8, Height - 8);
         using var knob = new SolidBrush(Checked ? Color.White :
             hovered ? Color.FromArgb(122, 136, 153) : Color.FromArgb(100, 114, 133));
@@ -109,5 +136,15 @@ internal sealed class ToggleSwitch : Control
         path.AddArc(rect.X, rect.Bottom - r, r, r, 90, 90);
         path.CloseFigure();
         return path;
+    }
+
+    protected override void Dispose(bool disposing)
+    {
+        if (disposing)
+        {
+            animationTimer?.Stop();
+            animationTimer?.Dispose();
+        }
+        base.Dispose(disposing);
     }
 }

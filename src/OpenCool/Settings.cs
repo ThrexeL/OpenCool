@@ -26,6 +26,7 @@ internal sealed class AppSettings
     // General
     public bool StartWithWindows { get; set; }
     public bool StartMinimized { get; set; }
+    public bool PinPopup { get; set; } = true;
     public bool CloseToTray { get; set; } = true;
     public bool UseFahrenheit { get; set; }
     public int RefreshIntervalMs { get; set; } = 2000;

@@ -15,7 +15,7 @@ internal sealed class NavButton : Button
         FlatStyle = FlatStyle.Flat;
         BackColor = Theme.Background;
         ForeColor = Theme.Muted;
-        Font = new Font("Segoe UI", 8.5f);
+        Font = Theme.Font(8.5f);
         Cursor = Cursors.Hand;
         TabStop = false;
         SetStyle(ControlStyles.AllPaintingInWmPaint | ControlStyles.UserPaint |

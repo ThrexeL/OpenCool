@@ -305,7 +305,8 @@ internal sealed class SetupForm : Form
         ClientSize = new Size(560, 336);
         FormBorderStyle = FormBorderStyle.FixedDialog;
         MaximizeBox = false;
-        MinimizeBox = false;
+        MinimizeBox = true;
+        ShowIcon = false;
         StartPosition = FormStartPosition.CenterScreen;
         BackColor = Background;
         ForeColor = TextColor;

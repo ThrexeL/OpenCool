@@ -32,6 +32,7 @@ internal sealed class PopupForm : Form
     private readonly Dictionary<string, NavButton> navButtons = new();
     private readonly Panel contentHost = new();
     private bool hotkeyRegistered;
+    private System.Windows.Forms.Timer? animationTimer;
 
     // Dashboard controls
     private Label cpuName = null!;
@@ -67,6 +68,7 @@ internal sealed class PopupForm : Form
     private CheckBox startWithWindows = null!;
     private CheckBox startMinimized = null!;
     private CheckBox closeToTray = null!;
+    private CheckBox pinPopup = null!;
     private CheckBox alertEnabled = null!;
     private readonly NumericUpDown alertThreshold = new();
     private readonly Label systemBody = new();
@@ -87,7 +89,7 @@ internal sealed class PopupForm : Form
         ShowInTaskbar = true;
         Text = "OpenCool";
         Icon = SystemIcons.Application;
-        TopMost = true;
+        TopMost = settings.PinPopup;
         StartPosition = FormStartPosition.Manual;
         SetStyle(ControlStyles.AllPaintingInWmPaint | ControlStyles.UserPaint |
                  ControlStyles.DoubleBuffer | ControlStyles.ResizeRedraw |
@@ -121,11 +123,16 @@ internal sealed class PopupForm : Form
         AddLabel(header, "OpenCool", 56, 10, 180, 24, 14f, true, Theme.Text);
         AddLabel(header, "System monitor", 56, 34, 200, 18, 9f, false, Theme.Muted);
 
-        var gear = MakeIconButton("settings", Width - 80, 16, 30);
+        var gear = MakeIconButton("settings", Width - 116, 16, 30);
         gear.Name = "SettingsButton";
         gear.AccessibleName = "Settings";
         gear.Click += (_, _) => ShowPage("settings");
         header.Controls.Add(gear);
+        var minimize = MakeIconButton("minimize", Width - 80, 16, 30);
+        minimize.Name = "MinimizeButton";
+        minimize.AccessibleName = "Minimize to tray";
+        minimize.Click += (_, _) => HideAnimated();
+        header.Controls.Add(minimize);
         var close = MakeIconButton("close", Width - 44, 16, 30, true);
         close.Name = "CloseButton";
         close.AccessibleName = "Close";
@@ -433,6 +440,9 @@ internal sealed class PopupForm : Form
         alertEnabled = Check(page, "High temperature alerts", 16, 274);
         alertEnabled.Checked = settings.HighTempAlertEnabled;
         alertEnabled.CheckedChanged += (_, _) => { if (reloading) return; settings.HighTempAlertEnabled = alertEnabled.Checked; Commit(); };
+        pinPopup = Check(page, "Pin popup above other windows", 16, 308);
+        pinPopup.Checked = settings.PinPopup;
+        pinPopup.CheckedChanged += (_, _) => { if (reloading) return; settings.PinPopup = pinPopup.Checked; Commit(); };
 
         page.Controls.Add(AddLabel(page, "Alert threshold (°C)", 240, 274, 180, 20, 9f, false, Theme.Muted));
         Numeric(page, alertThreshold, 240, 298, 140, 110);
@@ -493,7 +503,8 @@ internal sealed class PopupForm : Form
             "• No kernel driver is installed persistently.\n" +
             "• RyzenAdj loads WinRing0 only while reading the CPU temperature,\n" +
             "   and is paused while anti-cheat software runs.\n" +
-            "• Admin rights are used only to change power plans.\n" +
+            "• Administrator rights are used for hardware sensors and\n" +
+            "   power-plan changes; uninstall runs unelevated.\n" +
             "• Power changes are reversible.\n\n" +
             "Third-party: LibreHardwareMonitorLib (MPL-2.0).\n" +
             "OpenCool is MIT licensed.";
@@ -540,7 +551,7 @@ internal sealed class PopupForm : Form
         var label = new Label
         {
             Text = text,
-            Font = new Font("Segoe UI", size, bold ? FontStyle.Bold : FontStyle.Regular),
+            Font = Theme.Font(size, bold),
             ForeColor = color,
             BackColor = Color.Transparent,
             AutoSize = false,
@@ -612,7 +623,7 @@ internal sealed class PopupForm : Form
             FlatStyle = FlatStyle.Flat,
             BackColor = primary ? Theme.Accent : Color.FromArgb(38, 54, 72),
             ForeColor = Color.White,
-            Font = new Font("Segoe UI", size, FontStyle.Bold),
+            Font = Theme.Font(size, true),
             Cursor = Cursors.Hand,
         };
         button.FlatAppearance.BorderSize = 0;
@@ -944,6 +955,7 @@ internal sealed class PopupForm : Form
             startWithWindows.Checked = settings.StartWithWindows || StartupHelper.IsEnabled();
             startMinimized.Checked = settings.StartMinimized;
             closeToTray.Checked = settings.CloseToTray;
+            pinPopup.Checked = settings.PinPopup;
             alertEnabled.Checked = settings.HighTempAlertEnabled;
             alertThreshold.Value = Math.Clamp((decimal)settings.HighTempThresholdC,
                 alertThreshold.Minimum, alertThreshold.Maximum);
@@ -986,6 +998,65 @@ internal sealed class PopupForm : Form
     {
         using GraphicsPath path = RoundedPath(new Rectangle(0, 0, Width, Height), 18);
         Region = new Region(path);
+    }
+
+    /// <summary>Fades and slides the popup in from below.</summary>
+    public void ShowAnimated()
+    {
+        if (Visible)
+            return;
+        StopAnimation();
+        int targetY = Location.Y;
+        Opacity = 0;
+        Location = new Point(Location.X, targetY + 14);
+        Show();
+        int step = 0;
+        animationTimer = new System.Windows.Forms.Timer { Interval = 15 };
+        animationTimer.Tick += (_, _) =>
+        {
+            step++;
+            Opacity = Math.Min(1.0, step / 8.0);
+            Location = new Point(Location.X, targetY + Math.Max(0, 14 - step * 2));
+            if (step < 8)
+                return;
+            StopAnimation();
+            Opacity = 1;
+            Location = new Point(Location.X, targetY);
+        };
+        animationTimer.Start();
+    }
+
+    /// <summary>Fades the popup out and hides it.</summary>
+    public void HideAnimated()
+    {
+        if (!Visible)
+        {
+            Hide();
+            return;
+        }
+        StopAnimation();
+        int startY = Location.Y;
+        int step = 8;
+        animationTimer = new System.Windows.Forms.Timer { Interval = 15 };
+        animationTimer.Tick += (_, _) =>
+        {
+            step--;
+            Opacity = Math.Max(0.0, step / 8.0);
+            if (step > 0)
+                return;
+            StopAnimation();
+            Hide();
+            Opacity = 1;
+            Location = new Point(Location.X, startY);
+        };
+        animationTimer.Start();
+    }
+
+    private void StopAnimation()
+    {
+        animationTimer?.Stop();
+        animationTimer?.Dispose();
+        animationTimer = null;
     }
 
     protected override void OnFormClosed(FormClosedEventArgs e)

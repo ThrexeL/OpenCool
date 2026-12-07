@@ -4,8 +4,10 @@
   <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
     <security>
       <requestedPrivileges>
-        <!-- Writing power-plan settings requires administrator rights. -->
-        <requestedExecutionLevel level="requireAdministrator" uiAccess="false" />
+        <!-- Hardware sensor access needs administrator rights, but the app
+             elevates itself on demand so uninstall and updates can run
+             unelevated. Startup at logon uses an elevated scheduled task. -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
       </requestedPrivileges>
     </security>
   </trustInfo>

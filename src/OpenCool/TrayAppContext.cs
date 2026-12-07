@@ -80,6 +80,19 @@ internal sealed class TrayAppContext : ApplicationContext
         autopilot.Start();
         ApplyOverlay();
         UpdateTray();
+
+        // Come straight up unless the user asked to start minimized.
+        if (!settings.StartMinimized)
+            ShowPopup();
+    }
+
+    private void ShowPopup()
+    {
+        var area = Screen.PrimaryScreen!.WorkingArea;
+        popup.Location = new Point(area.Right - popup.Width - 14, area.Bottom - popup.Height - 12);
+        popup.TopMost = settings.PinPopup;
+        popup.ShowAnimated();
+        popup.Activate();
     }
 
     private void SafeToggleCooling()
@@ -103,22 +116,23 @@ internal sealed class TrayAppContext : ApplicationContext
     {
         if (popup.Visible)
         {
-            popup.Hide();
+            popup.HideAnimated();
             return;
         }
-        var area = Screen.PrimaryScreen!.WorkingArea;
-        popup.Location = new Point(area.Right - popup.Width - 14, area.Bottom - popup.Height - 12);
-        popup.Show();
-        popup.Activate();
+        ShowPopup();
     }
 
     private void ClosePopup()
     {
-        popup.Hide();
+        if (settings.CloseToTray)
+            popup.HideAnimated();
+        else
+            ExitApp();
     }
 
     private void ApplySettingsChanged()
     {
+        popup.TopMost = settings.PinPopup;
         ApplyOverlay();
         UpdateTray();
     }

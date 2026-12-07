@@ -36,6 +36,10 @@ internal sealed class MonitoringService : IDisposable
     private readonly LibreHardwareMonitor.Hardware.Computer computer;
     private readonly System.Windows.Forms.Timer timer;
     private readonly Queue<float> cpuHistory = new();
+    private readonly object smuLock = new();
+    private float? smuTemperature;
+    private DateTime smuTimestamp = DateTime.MinValue;
+    private bool smuReading;
     private float peakCpuClock;
     private DateTime lastAlert = DateTime.MinValue;
     private DateTime lastDiagnostic = DateTime.MinValue;
@@ -90,7 +94,7 @@ internal sealed class MonitoringService : IDisposable
             if (snapshot.CpuName.Contains("AMD", StringComparison.OrdinalIgnoreCase) &&
                 cpu.Confidence != TemperatureConfidence.High)
             {
-                float? smu = ReadRyzenAdjTemperature();
+                float? smu = ReadRyzenAdjTemperatureCached();
                 if (smu is > 0 and < 120)
                     (reading, source) = (smu, "AMD SMU (RyzenAdj)");
             }
@@ -249,6 +253,40 @@ internal sealed class MonitoringService : IDisposable
         return sorted.Length % 2 == 0
             ? (sorted[middle - 1] + sorted[middle]) / 2f
             : sorted[middle];
+    }
+
+    /// <summary>
+    /// Returns the last SMU reading and refreshes it on a background thread.
+    /// Spawning ryzenadj takes tens to hundreds of milliseconds (up to the
+    /// timeout), which must never block the UI thread.
+    /// </summary>
+    private float? ReadRyzenAdjTemperatureCached()
+    {
+        lock (smuLock)
+        {
+            double age = (DateTime.Now - smuTimestamp).TotalSeconds;
+            if (!smuReading && age > 2)
+            {
+                smuReading = true;
+                _ = Task.Run(ReadSmuInBackground);
+            }
+            return age <= 10 ? smuTemperature : null;
+        }
+    }
+
+    private void ReadSmuInBackground()
+    {
+        float? value = null;
+        try { value = ReadRyzenAdjTemperature(); }
+        finally
+        {
+            lock (smuLock)
+            {
+                smuTemperature = value;
+                smuTimestamp = DateTime.Now;
+                smuReading = false;
+            }
+        }
     }
 
     private static float? ReadRyzenAdjTemperature()

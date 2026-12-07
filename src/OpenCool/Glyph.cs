@@ -141,6 +141,9 @@ internal static class Glyph
                 g.DrawLine(pen, size * 0.28f, size * 0.28f, size * 0.72f, size * 0.72f);
                 g.DrawLine(pen, size * 0.72f, size * 0.28f, size * 0.28f, size * 0.72f);
                 break;
+            case "minimize":
+                g.DrawLine(pen, size * 0.3f, size * 0.55f, size * 0.7f, size * 0.55f);
+                break;
         }
         return bitmap;
     }
