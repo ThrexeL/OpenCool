@@ -16,6 +16,9 @@ An open-source, local-only Windows tool that reproduces and improves on the tray
 The tray popup is the only main window. Clicking `Autopilot`, `Overlay`, `Settings`, `System` or `Privacy` switches pages **inside the same window** — no secondary windows open. (The optional overlay is a separate always-on-top strip.)
 
 - **Left-click** the tray icon to open the popup; **right-click** for the context menu.
+- The popup opens at launch unless **Settings → Start minimized to tray** is enabled.
+- The header has settings, minimize-to-tray and close buttons. **Settings → Pin popup above other windows** controls whether the popup stays on top.
+- The popup fades and slides in, and the Cooling Mode switch animates, for a smoother, more modern feel.
 - The popup has a compact layered-glass header, prominent live CPU temperature, smoothed teal graph with axis labels, Cooling Mode switch, icon-led hardware rows, and a six-button navigation bar with locally drawn icons.
 - Every page is designed for the compact 704×648 popup: Home, Autopilot, Overlay, Settings, System, Privacy.
 - Refined glassmorphism uses subtle navy/teal gradients, soft card shadows, restrained glow, consistent radii and borders. A clear close (`✕`) button sits in the top-right corner, and the OpenCool icon appears in the taskbar while the popup is visible.
@@ -101,7 +104,7 @@ dotnet run --project tests/OpenCool.UiCheck/OpenCool.UiCheck.csproj -c Release
 - No network requests, telemetry, analytics, accounts or license servers.
 - No kernel driver is installed persistently; the bundled RyzenAdj binary loads WinRing0x64.sys at runtime to reach the SMU. Anti-cheat software blocks that, so the SMU reader is suspended while a known anti-cheat is running.
 - Local storage only: `%LOCALAPPDATA%\OpenCool\settings.json`.
-- Admin rights are requested only to change power plans.
+- Administrator rights are used for hardware sensor access and power-plan changes: the app elevates itself at launch, while uninstall runs unelevated. "Start with Windows" creates an elevated logon scheduled task instead of a Run entry, so logging in never shows a UAC prompt.
 
 ## Anti-cheat compatibility
 

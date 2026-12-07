@@ -76,7 +76,7 @@ internal sealed class OverlayForm : Form
             Size = new Size(156, 24),
             ForeColor = Theme.Text,
             BackColor = Color.Transparent,
-            Font = new Font("Segoe UI", 10f, FontStyle.Bold),
+            Font = Theme.Font(10f, true),
             Text = "--",
         };
         Controls.Add(label);

@@ -1,26 +1,118 @@
-using Microsoft.Win32;
+using System.Diagnostics;
+using System.Security.Principal;
+using System.Text;
 using System.Windows.Forms;
 
 namespace OpenCool;
 
+/// <summary>
+/// "Start with Windows" is an elevated logon scheduled task rather than a Run
+/// registry value: a Run entry for an administrator app shows a UAC prompt at
+/// every logon, while a task with RunLevel Highest starts silently.
+/// </summary>
 internal static class StartupHelper
 {
-    private const string KeyPath = @"Software\Microsoft\Windows\CurrentVersion\Run";
-    private const string ValueName = "OpenCool";
+    internal const string TaskName = "OpenCool";
 
     public static bool IsEnabled()
     {
-        using RegistryKey? key = Registry.CurrentUser.OpenSubKey(KeyPath);
-        return key?.GetValue(ValueName) is not null;
+        var (exitCode, _) = Run("schtasks.exe", "/Query", "/TN", TaskName);
+        return exitCode == 0;
     }
 
     public static void Set(bool enabled)
     {
-        using RegistryKey key = Registry.CurrentUser.OpenSubKey(KeyPath, true)
-            ?? throw new InvalidOperationException("Cannot open the Run registry key.");
-        if (enabled)
-            key.SetValue(ValueName, $"\"{Application.ExecutablePath}\"");
-        else
-            key.DeleteValue(ValueName, false);
+        if (!enabled)
+        {
+            // Deleting a task that does not exist is not an error worth showing.
+            Run("schtasks.exe", "/Delete", "/TN", TaskName, "/F");
+            return;
+        }
+
+        string file = Path.Combine(Path.GetTempPath(), $"opencool-task-{Guid.NewGuid():N}.xml");
+        try
+        {
+            File.WriteAllText(file, BuildTaskXml(), Encoding.Unicode);
+            var (exitCode, output) = Run("schtasks.exe",
+                "/Create", "/TN", TaskName, "/XML", file, "/F");
+            if (exitCode != 0)
+                throw new InvalidOperationException(
+                    $"Could not create the startup task: {output.Trim()}");
+        }
+        finally
+        {
+            try { File.Delete(file); }
+            catch { /* best effort */ }
+        }
+    }
+
+    private static string BuildTaskXml()
+    {
+        using WindowsIdentity identity = WindowsIdentity.GetCurrent();
+        string sid = identity.User?.Value
+            ?? throw new InvalidOperationException("Cannot determine the current user.");
+        string executable = System.Security.SecurityElement.Escape(Application.ExecutablePath)!;
+        return $"""
+<Task version="1.3" xmlns="http://schemas.microsoft.com/windows/2004/02/mit/task">
+  <RegistrationInfo>
+    <Description>Starts OpenCool at logon with the rights its hardware sensors need.</Description>
+  </RegistrationInfo>
+  <Triggers>
+    <LogonTrigger>
+      <Enabled>true</Enabled>
+      <UserId>{sid}</UserId>
+    </LogonTrigger>
+  </Triggers>
+  <Principals>
+    <Principal id="Author">
+      <UserId>{sid}</UserId>
+      <LogonType>InteractiveToken</LogonType>
+      <RunLevel>HighestAvailable</RunLevel>
+    </Principal>
+  </Principals>
+  <Settings>
+    <MultipleInstancesPolicy>IgnoreNew</MultipleInstancesPolicy>
+    <DisallowStartIfOnBatteries>false</DisallowStartIfOnBatteries>
+    <StopIfGoingOnBatteries>false</StopIfGoingOnBatteries>
+    <AllowHardTerminate>true</AllowHardTerminate>
+    <StartWhenAvailable>false</StartWhenAvailable>
+    <RunOnlyIfNetworkAvailable>false</RunOnlyIfNetworkAvailable>
+    <IdleSettings>
+      <StopOnIdleEnd>false</StopOnIdleEnd>
+      <RestartOnIdle>false</RestartOnIdle>
+    </IdleSettings>
+    <AllowStartOnDemand>true</AllowStartOnDemand>
+    <Enabled>true</Enabled>
+    <Hidden>false</Hidden>
+    <RunOnlyIfIdle>false</RunOnlyIfIdle>
+    <WakeToRun>false</WakeToRun>
+    <ExecutionTimeLimit>PT0S</ExecutionTimeLimit>
+    <Priority>7</Priority>
+  </Settings>
+  <Actions Context="Author">
+    <Exec>
+      <Command>{executable}</Command>
+    </Exec>
+  </Actions>
+</Task>
+""";
+    }
+
+    private static (int ExitCode, string Output) Run(string file, params string[] arguments)
+    {
+        var start = new ProcessStartInfo(file)
+        {
+            UseShellExecute = false,
+            CreateNoWindow = true,
+            RedirectStandardOutput = true,
+            RedirectStandardError = true,
+        };
+        foreach (string argument in arguments)
+            start.ArgumentList.Add(argument);
+        using Process process = Process.Start(start)
+            ?? throw new InvalidOperationException($"Could not start {file}.");
+        string output = process.StandardOutput.ReadToEnd() + process.StandardError.ReadToEnd();
+        process.WaitForExit(15000);
+        return (process.ExitCode, output);
     }
 }

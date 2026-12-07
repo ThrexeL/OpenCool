@@ -70,23 +70,30 @@ internal static class Program
             Console.WriteLine($"page {page,-10} -> {path}");
         }
 
-        // Live cooling toggle: ON then OFF, verify rollback.
-        FieldInfo toggleField = typeof(PopupForm).GetField("coolingToggle",
-            BindingFlags.NonPublic | BindingFlags.Instance)!;
-        var toggle = (ToggleSwitch)toggleField.GetValue(popup)!;
-        Guid before = PowerScheme.GetActiveScheme();
-        cooling.Toggle();
-        Application.DoEvents();
-        Guid on = PowerScheme.GetActiveScheme();
-        string buttonOn = toggle.Checked ? "ON" : "OFF";
-        cooling.Toggle();
-        Application.DoEvents();
-        Guid off = PowerScheme.GetActiveScheme();
-        string buttonOff = toggle.Checked ? "ON" : "OFF";
-        Console.WriteLine($"cooling live: before={PowerScheme.GetFriendlyName(before)}, " +
-                          $"on={PowerScheme.GetFriendlyName(on)} (button {buttonOn}), " +
-                          $"off={PowerScheme.GetFriendlyName(off)} (button {buttonOff}), " +
-                          $"restored={off == before || cooling.OriginalScheme == off}");
+        // Live cooling toggle: ON then OFF, verify rollback. Needs admin.
+        if (!PowerScheme.IsElevated)
+        {
+            Console.WriteLine("cooling live toggle skipped: not elevated");
+        }
+        else
+        {
+            FieldInfo toggleField = typeof(PopupForm).GetField("coolingToggle",
+                BindingFlags.NonPublic | BindingFlags.Instance)!;
+            var toggle = (ToggleSwitch)toggleField.GetValue(popup)!;
+            Guid before = PowerScheme.GetActiveScheme();
+            cooling.Toggle();
+            Application.DoEvents();
+            Guid on = PowerScheme.GetActiveScheme();
+            string buttonOn = toggle.Checked ? "ON" : "OFF";
+            cooling.Toggle();
+            Application.DoEvents();
+            Guid off = PowerScheme.GetActiveScheme();
+            string buttonOff = toggle.Checked ? "ON" : "OFF";
+            Console.WriteLine($"cooling live: before={PowerScheme.GetFriendlyName(before)}, " +
+                              $"on={PowerScheme.GetFriendlyName(on)} (button {buttonOn}), " +
+                              $"off={PowerScheme.GetFriendlyName(off)} (button {buttonOff}), " +
+                              $"restored={off == before || cooling.OriginalScheme == off}");
+        }
 
         var closeButton = popup.Controls.Find("CloseButton", true).OfType<Button>().FirstOrDefault();
         closeButton?.PerformClick();
