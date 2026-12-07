@@ -743,14 +743,10 @@ internal sealed class PopupForm : Form
             if (cpuName.Text != s.CpuName)
                 cpuName.Text = s.CpuName;
 
+            // CpuTemp already went through the full selection chain
+            // (die sensor, RyzenAdj, ACPI); do not substitute an arbitrary
+            // "CPU ..." sensor such as "Distance to TjMax" here.
             float? displayTemp = s.CpuTemp;
-            if (displayTemp is null || displayTemp <= 0)
-            {
-                var candidate = s.Temperatures.FirstOrDefault(t =>
-                    t.Name.Contains("CPU", StringComparison.OrdinalIgnoreCase));
-                if (candidate.Name is not null && candidate.Value > 0)
-                    displayTemp = candidate.Value;
-            }
             string number = displayTemp is null ? "--" :
                 (settings.UseFahrenheit
                     ? (displayTemp.Value * 9 / 5 + 32).ToString("0.0")

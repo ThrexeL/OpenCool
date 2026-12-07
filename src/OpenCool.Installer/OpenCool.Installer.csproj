@@ -6,14 +6,17 @@
     <AssemblyName>OpenCoolSetup</AssemblyName>
     <RootNamespace>OpenCoolInstaller</RootNamespace>
     <ApplicationIcon />
+    <!-- The published single-file app that gets embedded in the setup exe. -->
+    <EmbeddedAppPath>$(MSBuildThisFileDirectory)..\OpenCool\publish\OpenCool.exe</EmbeddedAppPath>
   </PropertyGroup>
   <ItemGroup>
-    <!-- Shared cleanup logic: one implementation for app and setup. -->
+    <!-- Shared logic: one implementation for app and setup. -->
     <Compile Include="..\OpenCool\Uninstaller.cs" Link="Uninstaller.cs" />
+    <Compile Include="..\OpenCool\StartupHelper.cs" Link="StartupHelper.cs" />
   </ItemGroup>
   <ItemGroup>
-    <!-- Run the publish command in README first to refresh the embedded app. -->
-    <EmbeddedResource Include="..\OpenCool\publish\OpenCool.exe" LogicalName="OpenCool.exe" />
+    <EmbeddedResource Include="$(EmbeddedAppPath)" LogicalName="OpenCool.exe"
+                      Condition="Exists('$(EmbeddedAppPath)')" />
     <EmbeddedResource Include="..\OpenCool\RyzenAdj\ryzenadj.exe" LogicalName="ryzenadj.exe" />
     <EmbeddedResource Include="..\OpenCool\RyzenAdj\libryzenadj.dll" LogicalName="libryzenadj.dll" />
     <EmbeddedResource Include="..\OpenCool\RyzenAdj\inpoutx64.dll" LogicalName="inpoutx64.dll" />
@@ -22,4 +25,11 @@
     <EmbeddedResource Include="..\OpenCool\licenses\RyzenAdj-LGPL-3.0.txt" LogicalName="RyzenAdj-LGPL-3.0.txt" />
     <EmbeddedResource Include="..\OpenCool\licenses\LibreHardwareMonitor-MPL-2.0.txt" LogicalName="LibreHardwareMonitor-MPL-2.0.txt" />
   </ItemGroup>
+
+  <!-- Fail early with an actionable message instead of shipping a setup exe
+       without the app inside it. -->
+  <Target Name="ValidateEmbeddedApp" BeforeTargets="PrepareForBuild">
+    <Error Condition="!Exists('$(EmbeddedAppPath)')"
+           Text="The embedded app is missing: $(EmbeddedAppPath). Publish it first from the repository root: dotnet publish src/OpenCool/OpenCool.csproj -c $(Configuration) -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o src/OpenCool/publish (or run build.ps1)." />
+  </Target>
 </Project>

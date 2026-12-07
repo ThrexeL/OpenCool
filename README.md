@@ -1,4 +1,4 @@
-# OpenCool 0.9.2
+# OpenCool
 
 An open-source, local-only Windows tool that reproduces and improves on the tray UX of Outbyte Camomile — no PRO, subscriptions, licensing servers, telemetry or network access.
 
@@ -57,18 +57,18 @@ restored=True
   - It embeds a **self-contained single-file** OpenCool executable.
   - Installs to `%LOCALAPPDATA%\Programs\OpenCool`, creates Start Menu (and optional Desktop) shortcuts and an Uninstall registry entry.
   - Supports silent install/uninstall: `OpenCoolSetup.exe --install` / `--uninstall` (exit code 0 on success, 1 on failure; failures are logged to `%TEMP%\OpenCoolSetup.log`).
-  - Uninstalling goes through `OpenCool.exe --uninstall`, which removes shortcuts, the registry entry and the install folder, so it works no matter where the setup file was downloaded.
+  - Uninstalling goes through `OpenCool.exe --uninstall`: it restores the original power plan, removes the cooling plan, shortcuts, startup entry, registry entry and saved settings, then deletes the install folder.
 
 Verified live:
 
 ```
-installed MB: 115.4
+installed MB: 115.7
 desktop shortcut: True
 start menu shortcut: True
 registry uninstall entry: True
 ```
 
-To refresh the embedded app after code changes (run from the repository root):
+To refresh the embedded app after code changes (run from the repository root), either run `build.ps1` or:
 
 ```powershell
 dotnet publish src/OpenCool/OpenCool.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o src/OpenCool/publish

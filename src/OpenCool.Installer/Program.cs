@@ -52,9 +52,16 @@ internal static class Installer
 {
     public const string ProductName = "OpenCool";
 
-    private static readonly string[] RyzenAdjFiles =
+    private static readonly (string Resource, string RelativePath)[] Payload =
     {
-        "ryzenadj.exe", "libryzenadj.dll", "inpoutx64.dll", "WinRing0x64.dll", "WinRing0x64.sys",
+        ("OpenCool.exe", "OpenCool.exe"),
+        ("ryzenadj.exe", @"RyzenAdj\ryzenadj.exe"),
+        ("libryzenadj.dll", @"RyzenAdj\libryzenadj.dll"),
+        ("inpoutx64.dll", @"RyzenAdj\inpoutx64.dll"),
+        ("WinRing0x64.dll", @"RyzenAdj\WinRing0x64.dll"),
+        ("WinRing0x64.sys", @"RyzenAdj\WinRing0x64.sys"),
+        ("RyzenAdj-LGPL-3.0.txt", "RyzenAdj-LGPL-3.0.txt"),
+        ("LibreHardwareMonitor-MPL-2.0.txt", "LibreHardwareMonitor-MPL-2.0.txt"),
     };
 
     public static string DefaultDirectory => Path.Combine(
@@ -79,16 +86,9 @@ internal static class Installer
         StopRunningApp();
 
         Directory.CreateDirectory(directory);
+        InstallFiles(directory);
+
         string target = Path.Combine(directory, "OpenCool.exe");
-        ExtractResource("OpenCool.exe", target);
-
-        string ryzenDirectory = Path.Combine(directory, "RyzenAdj");
-        Directory.CreateDirectory(ryzenDirectory);
-        foreach (string name in RyzenAdjFiles)
-            ExtractResource(name, Path.Combine(ryzenDirectory, name));
-        ExtractResource("RyzenAdj-LGPL-3.0.txt", Path.Combine(directory, "RyzenAdj-LGPL-3.0.txt"));
-        ExtractResource("LibreHardwareMonitor-MPL-2.0.txt", Path.Combine(directory, "LibreHardwareMonitor-MPL-2.0.txt"));
-
         CreateShortcut(StartMenuShortcut, target, directory);
         if (desktopShortcut)
             CreateShortcut(DesktopShortcut, target, directory);
@@ -100,7 +100,72 @@ internal static class Installer
     {
         string directory = ReadInstallLocation() ?? DefaultDirectory;
         StopRunningApp();
-        Uninstaller.Cleanup(directory, delayFolderDeletion: false);
+        if (!Uninstaller.Cleanup(directory, delayFolderDeletion: false))
+            throw new IOException(
+                $"Some files in '{directory}' could not be removed. Close anything using them and try again.");
+    }
+
+    /// <summary>
+    /// Extracts every payload file into a staging folder first and only then
+    /// swaps it into place, so a failed extraction never leaves a half-written
+    /// installation behind.
+    /// </summary>
+    private static void InstallFiles(string directory)
+    {
+        string staging = Path.Combine(directory, ".staging");
+        try
+        {
+            if (Directory.Exists(staging))
+                Directory.Delete(staging, true);
+            Directory.CreateDirectory(staging);
+            foreach (var (resource, relativePath) in Payload)
+                ExtractResource(resource, Path.Combine(staging, relativePath));
+
+            VerifyEmbeddedAppVersion(Path.Combine(staging, "OpenCool.exe"));
+
+            foreach (var (_, relativePath) in Payload)
+            {
+                string target = Path.Combine(directory, relativePath);
+                Directory.CreateDirectory(Path.GetDirectoryName(target)!);
+                File.Move(Path.Combine(staging, relativePath), target, overwrite: true);
+            }
+        }
+        finally
+        {
+            try
+            {
+                if (Directory.Exists(staging))
+                    Directory.Delete(staging, true);
+            }
+            catch { /* cleanup is best effort */ }
+        }
+    }
+
+    /// <summary>
+    /// Refuses to install an embedded app that does not match the installer's
+    /// version: that means the published exe was not refreshed after a change.
+    /// </summary>
+    private static void VerifyEmbeddedAppVersion(string path)
+    {
+        Version? embedded = null;
+        try
+        {
+            string? text = FileVersionInfo.GetVersionInfo(path).FileVersion;
+            if (!string.IsNullOrWhiteSpace(text))
+                embedded = new Version(text);
+        }
+        catch { /* unreadable version is checked by the build instead */ }
+
+        Version expected = typeof(Installer).Assembly.GetName().Version ?? new Version(1, 0);
+        if (embedded is not null &&
+            (embedded.Major != expected.Major || embedded.Minor != expected.Minor ||
+             embedded.Build != expected.Build))
+        {
+            throw new InvalidOperationException(
+                $"The embedded OpenCool app is {embedded} but this installer is " +
+                $"{expected.Major}.{expected.Minor}.{expected.Build}. " +
+                "Re-publish the app before rebuilding the installer.");
+        }
     }
 
     private static string StartMenuShortcut => Path.Combine(
@@ -141,6 +206,21 @@ internal static class Installer
                 catch { /* already exited or access denied */ }
             }
         }
+
+        Process[] remaining = Process.GetProcessesByName("OpenCool");
+        try
+        {
+            if (remaining.Length > 0)
+                throw new InvalidOperationException(
+                    "OpenCool is still running and could not be closed. It runs as " +
+                    "administrator: close it from its tray menu (or End task in Task Manager) " +
+                    "and try again, or run the setup as administrator.");
+        }
+        finally
+        {
+            foreach (Process process in remaining)
+                process.Dispose();
+        }
     }
 
     private static void ExtractResource(string name, string path)
@@ -148,6 +228,7 @@ internal static class Installer
         using Stream stream = Assembly.GetExecutingAssembly().GetManifestResourceStream(name)
             ?? throw new InvalidOperationException(
                 $"Embedded resource '{name}' is missing from the installer build.");
+        Directory.CreateDirectory(Path.GetDirectoryName(path)!);
         using FileStream file = File.Create(path);
         stream.CopyTo(file);
     }
