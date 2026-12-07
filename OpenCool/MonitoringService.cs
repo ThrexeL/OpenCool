@@ -274,7 +274,7 @@ internal sealed class MonitoringService : IDisposable
         // Easy Anti-Cheat, BattlEye and Vanguard block ryzenadj.exe and close
         // protected games mid-match when it appears. Never spawn it while any
         // of them is running; the fallback chain below still supplies a value.
-        // See ANTICHEAT.md before changing this.
+        // Keep this guard before any ryzenadj.exe process start.
         if (AntiCheatGuard.IsRunning())
             return null;
         try
