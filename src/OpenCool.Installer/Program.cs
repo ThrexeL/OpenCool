@@ -83,7 +83,11 @@ internal static class Installer
             throw new ArgumentException("Choose an install folder.");
         directory = Path.GetFullPath(directory.Trim());
 
-        StopRunningApp();
+        if (!Uninstaller.StopRunningApp())
+            throw new InvalidOperationException(
+                "OpenCool is still running and could not be closed. It runs as " +
+                "administrator: close it from its tray menu (or End task in Task Manager) " +
+                "and try again, or run the setup as administrator.");
 
         Directory.CreateDirectory(directory);
         InstallFiles(directory);
@@ -99,25 +103,28 @@ internal static class Installer
     public static void Uninstall()
     {
         string directory = ReadInstallLocation() ?? DefaultDirectory;
-        StopRunningApp();
         if (!Uninstaller.Cleanup(directory, delayFolderDeletion: false))
             throw new IOException(
                 $"Some files in '{directory}' could not be removed. Close anything using them and try again.");
     }
 
     /// <summary>
-    /// Extracts every payload file into a staging folder first and only then
-    /// swaps it into place, so a failed extraction never leaves a half-written
-    /// installation behind.
+    /// Extracts every payload file into a staging folder, then swaps it into
+    /// place while keeping the previous files as a backup. Any failure rolls
+    /// the installation back to the previous version.
     /// </summary>
     private static void InstallFiles(string directory)
     {
         string staging = Path.Combine(directory, ".staging");
+        string backup = Path.Combine(directory, ".backup");
+        var swapped = new List<(string Target, string Backup)>();
         try
         {
-            if (Directory.Exists(staging))
-                Directory.Delete(staging, true);
+            foreach (string leftover in new[] { staging, backup })
+                if (Directory.Exists(leftover))
+                    Directory.Delete(leftover, true);
             Directory.CreateDirectory(staging);
+            Directory.CreateDirectory(backup);
             foreach (var (resource, relativePath) in Payload)
                 ExtractResource(resource, Path.Combine(staging, relativePath));
 
@@ -126,18 +133,41 @@ internal static class Installer
             foreach (var (_, relativePath) in Payload)
             {
                 string target = Path.Combine(directory, relativePath);
+                string backupPath = Path.Combine(backup, relativePath);
                 Directory.CreateDirectory(Path.GetDirectoryName(target)!);
-                File.Move(Path.Combine(staging, relativePath), target, overwrite: true);
+                Directory.CreateDirectory(Path.GetDirectoryName(backupPath)!);
+                if (File.Exists(target))
+                    File.Move(target, backupPath);
+                File.Move(Path.Combine(staging, relativePath), target);
+                swapped.Add((target, backupPath));
             }
+        }
+        catch
+        {
+            foreach (var (target, backupPath) in Enumerable.Reverse(swapped))
+            {
+                try
+                {
+                    if (!File.Exists(backupPath))
+                        continue;
+                    File.Delete(target);
+                    File.Move(backupPath, target);
+                }
+                catch { /* restore is best effort */ }
+            }
+            throw;
         }
         finally
         {
-            try
+            foreach (string leftover in new[] { staging, backup })
             {
-                if (Directory.Exists(staging))
-                    Directory.Delete(staging, true);
+                try
+                {
+                    if (Directory.Exists(leftover))
+                        Directory.Delete(leftover, true);
+                }
+                catch { /* cleanup is best effort */ }
             }
-            catch { /* cleanup is best effort */ }
         }
     }
 
@@ -154,12 +184,15 @@ internal static class Installer
             if (!string.IsNullOrWhiteSpace(text))
                 embedded = new Version(text);
         }
-        catch { /* unreadable version is checked by the build instead */ }
+        catch { /* handled below */ }
 
         Version expected = typeof(Installer).Assembly.GetName().Version ?? new Version(1, 0);
-        if (embedded is not null &&
-            (embedded.Major != expected.Major || embedded.Minor != expected.Minor ||
-             embedded.Build != expected.Build))
+        if (embedded is null)
+            throw new InvalidOperationException(
+                "Could not read the embedded OpenCool app version. " +
+                "Re-publish the app before rebuilding the installer.");
+        if (embedded.Major != expected.Major || embedded.Minor != expected.Minor ||
+            embedded.Build != expected.Build)
         {
             throw new InvalidOperationException(
                 $"The embedded OpenCool app is {embedded} but this installer is " +
@@ -184,42 +217,6 @@ internal static class Installer
         catch
         {
             return null;
-        }
-    }
-
-    /// <summary>Stops a running OpenCool so its files can be replaced or deleted.</summary>
-    private static void StopRunningApp()
-    {
-        foreach (Process process in Process.GetProcessesByName("OpenCool"))
-        {
-            using (process)
-            {
-                try
-                {
-                    process.CloseMainWindow();
-                    if (!process.WaitForExit(2000))
-                    {
-                        process.Kill(entireProcessTree: true);
-                        process.WaitForExit(5000);
-                    }
-                }
-                catch { /* already exited or access denied */ }
-            }
-        }
-
-        Process[] remaining = Process.GetProcessesByName("OpenCool");
-        try
-        {
-            if (remaining.Length > 0)
-                throw new InvalidOperationException(
-                    "OpenCool is still running and could not be closed. It runs as " +
-                    "administrator: close it from its tray menu (or End task in Task Manager) " +
-                    "and try again, or run the setup as administrator.");
-        }
-        finally
-        {
-            foreach (Process process in remaining)
-                process.Dispose();
         }
     }
 
@@ -298,6 +295,7 @@ internal sealed class SetupForm : Form
     private readonly Button installButton;
     private readonly Button uninstallButton;
     private readonly Button closeButton;
+    private bool busy;
 
     public SetupForm()
     {
@@ -311,7 +309,15 @@ internal sealed class SetupForm : Form
         BackColor = Background;
         ForeColor = TextColor;
         Font = new Font("Segoe UI", 10f);
+        AutoScaleDimensions = new SizeF(96f, 96f);
         AutoScaleMode = AutoScaleMode.Dpi;
+
+        // Never close the window in the middle of an install or uninstall.
+        FormClosing += (_, e) =>
+        {
+            if (busy)
+                e.Cancel = true;
+        };
 
         Controls.Add(MakeLabel($"OpenCool {Installer.Version}", 24, 20, 420, 34, 18f, true, AccentColor));
         Controls.Add(MakeLabel("Local-only CPU cooling and hardware monitoring for Windows",
@@ -425,15 +431,16 @@ internal sealed class SetupForm : Form
         }
     }
 
-    private void SetBusy(bool busy, string message)
+    private void SetBusy(bool isBusy, string message)
     {
+        busy = isBusy;
         status.Text = message;
-        installButton.Enabled = !busy;
-        uninstallButton.Enabled = !busy;
-        closeButton.Enabled = !busy;
-        folder.Enabled = !busy;
-        desktopShortcut.Enabled = !busy;
-        UseWaitCursor = busy;
+        installButton.Enabled = !isBusy;
+        uninstallButton.Enabled = !isBusy;
+        closeButton.Enabled = !isBusy;
+        folder.Enabled = !isBusy;
+        desktopShortcut.Enabled = !isBusy;
+        UseWaitCursor = isBusy;
     }
 
     private static Label MakeLabel(string text, int x, int y, int w, int h, float size,

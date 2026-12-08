@@ -6,48 +6,97 @@ namespace OpenCool;
 
 internal static class Program
 {
+    private const string InstanceMutexName = @"Local\OpenCool.SingleInstance";
+
     [STAThread]
     private static void Main(string[] args)
     {
-        // Uninstall must never need administrator rights: the manifest is
-        // asInvoker, so this path runs unelevated.
         if (args.Contains("--uninstall", StringComparer.OrdinalIgnoreCase))
         {
-            Uninstaller.Cleanup(AppContext.BaseDirectory.TrimEnd(Path.DirectorySeparatorChar),
-                delayFolderDeletion: true);
+            Uninstall();
             return;
         }
 
-        // Hardware sensors and power plans need administrator rights. Elevate
-        // once at startup; a scheduled task at logon starts us already elevated
-        // so no prompt appears there.
-        if (!PowerScheme.IsElevated && !args.Contains("--elevated", StringComparer.OrdinalIgnoreCase))
+        bool requestedElevated = args.Contains("--elevated", StringComparer.OrdinalIgnoreCase);
+        if (!PowerScheme.IsElevated && !requestedElevated)
         {
-            try
+            // Already running? Exit without prompting for UAC again.
+            if (Mutex.TryOpenExisting(InstanceMutexName, out Mutex? running))
             {
-                Process.Start(new ProcessStartInfo(Application.ExecutablePath, "--elevated")
-                {
-                    UseShellExecute = true,
-                    Verb = "runas",
-                });
+                running.Dispose();
+                return;
             }
-            catch (Win32Exception)
-            {
-                MessageBox.Show(
-                    "OpenCool needs administrator permission to read hardware sensors and change power plans.",
-                    "OpenCool", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-            }
+            RelaunchElevated();
             return;
         }
 
         ApplicationConfiguration.Initialize();
 
-        // One tray instance per session. The elevated relaunch above does not
-        // hold this mutex, so it cannot race the elevated child.
-        using var mutex = new Mutex(true, @"Local\OpenCool.SingleInstance", out bool createdNew);
+        // One tray instance per session. The unelevated launcher above does
+        // not hold this mutex, so it cannot race the elevated child.
+        using var mutex = new Mutex(true, InstanceMutexName, out bool createdNew);
         if (!createdNew)
             return;
 
         Application.Run(new TrayAppContext());
+    }
+
+    private static void RelaunchElevated()
+    {
+        try
+        {
+            Process.Start(new ProcessStartInfo(Application.ExecutablePath, "--elevated")
+            {
+                UseShellExecute = true,
+                Verb = "runas",
+            });
+        }
+        catch (Win32Exception)
+        {
+            MessageBox.Show(
+                "OpenCool needs administrator permission to read hardware sensors and change power plans.",
+                "OpenCool", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+        }
+    }
+
+    private static void Uninstall()
+    {
+        // Uninstall itself needs no admin rights, but a running elevated tray
+        // app can only be stopped from an elevated process.
+        if (!PowerScheme.IsElevated && AnotherInstanceRunning())
+        {
+            try
+            {
+                Process.Start(new ProcessStartInfo(Application.ExecutablePath, "--uninstall")
+                {
+                    UseShellExecute = true,
+                    Verb = "runas",
+                });
+                return;
+            }
+            catch (Win32Exception) { /* declined: fall back to best effort */ }
+        }
+
+        bool removed = Uninstaller.Cleanup(
+            AppContext.BaseDirectory.TrimEnd(Path.DirectorySeparatorChar),
+            delayFolderDeletion: true);
+        if (!removed)
+            MessageBox.Show(
+                "Some OpenCool files could not be removed. Close OpenCool and run the uninstaller again.",
+                "OpenCool", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+    }
+
+    private static bool AnotherInstanceRunning()
+    {
+        int self = Environment.ProcessId;
+        foreach (Process process in Process.GetProcessesByName("OpenCool"))
+        {
+            using (process)
+            {
+                if (process.Id != self)
+                    return true;
+            }
+        }
+        return false;
     }
 }

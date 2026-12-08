@@ -22,6 +22,25 @@ internal static class StartupHelper
     {
         if (Run("schtasks.exe", "/Query", "/TN", TaskName).ExitCode == 0)
             return true;
+        return LegacyRunEntryExists();
+    }
+
+    /// <summary>
+    /// Moves a Run entry from an older version to the logon task, preserving the
+    /// user's "start with Windows" setting. Call while elevated (at startup).
+    /// </summary>
+    public static void MigrateLegacyEntry()
+    {
+        if (!LegacyRunEntryExists())
+            return;
+        if (Run("schtasks.exe", "/Query", "/TN", TaskName).ExitCode == 0)
+            DeleteLegacyRunEntry();
+        else
+            Set(true);
+    }
+
+    private static bool LegacyRunEntryExists()
+    {
         try
         {
             using RegistryKey? key = Registry.CurrentUser.OpenSubKey(RunKeyPath);
@@ -137,8 +156,13 @@ internal static class StartupHelper
             start.ArgumentList.Add(argument);
         using Process process = Process.Start(start)
             ?? throw new InvalidOperationException($"Could not start {file}.");
-        string output = process.StandardOutput.ReadToEnd() + process.StandardError.ReadToEnd();
-        process.WaitForExit(15000);
-        return (process.ExitCode, output);
+        Task<string> output = process.StandardOutput.ReadToEndAsync();
+        Task<string> error = process.StandardError.ReadToEndAsync();
+        if (!process.WaitForExit(15000))
+        {
+            try { process.Kill(entireProcessTree: true); } catch { /* already exited */ }
+            return (-1, $"{file} timed out.");
+        }
+        return (process.ExitCode, output.GetAwaiter().GetResult() + error.GetAwaiter().GetResult());
     }
 }
