@@ -38,8 +38,9 @@ internal sealed class MonitoringService : IDisposable
     private readonly Queue<float> cpuHistory = new();
     private readonly object smuLock = new();
     private float? smuTemperature;
-    private long smuTimestamp = long.MinValue;
+    private long smuTimestamp;
     private bool smuReading;
+    private bool smuAttempted;
     private int smuFailures;
     private float peakCpuClock;
     private DateTime lastAlert = DateTime.MinValue;
@@ -92,14 +93,19 @@ internal sealed class MonitoringService : IDisposable
             // Prefer the AMD SMU die temperature only when LibreHardwareMonitor
             // has no die-level reading, so ryzenadj.exe is spawned as rarely as
             // possible (it conflicts with anti-cheat software).
+            bool pendingSm = false;
             if (snapshot.CpuName.Contains("AMD", StringComparison.OrdinalIgnoreCase) &&
                 cpu.Confidence != TemperatureConfidence.High)
             {
-                float? smu = ReadRyzenAdjTemperatureCached();
+                (float? smu, bool smuPending) = ReadRyzenAdjTemperatureCached();
                 if (smu is > 0 and < 120)
                     (reading, source) = (smu, "AMD SMU (RyzenAdj)");
+                else if (smuPending)
+                    pendingSm = true;
             }
-            if (reading is null)
+            // While the first SMU read is still in flight, show "--" rather
+            // than flashing the stale ACPI value.
+            if (reading is null && !pendingSm)
                 (reading, source) = (ReadWmiCpuTemperature(), "ACPI firmware (low confidence)");
             // Some systems only expose a stale-looking ACPI thermal zone. It is
             // still the only CPU temperature available, so show it rather than
@@ -265,11 +271,13 @@ internal sealed class MonitoringService : IDisposable
     /// Spawning ryzenadj takes tens to hundreds of milliseconds (up to the
     /// timeout), which must never block the UI thread.
     /// </summary>
-    private float? ReadRyzenAdjTemperatureCached()
+    private (float? Value, bool Pending) ReadRyzenAdjTemperatureCached()
     {
         lock (smuLock)
         {
-            double age = (Environment.TickCount64 - smuTimestamp) / 1000.0;
+            double age = smuTimestamp == 0
+                ? double.PositiveInfinity
+                : (Environment.TickCount64 - smuTimestamp) / 1000.0;
             // Back off after failures so an unavailable SMU is not retried
             // (and all processes enumerated) every two seconds forever.
             double retryAfter = smuFailures == 0
@@ -280,7 +288,8 @@ internal sealed class MonitoringService : IDisposable
                 smuReading = true;
                 _ = Task.Run(ReadSmuInBackground);
             }
-            return age <= Math.Max(10, retryAfter + 10) ? smuTemperature : null;
+            float? value = age <= Math.Max(10, retryAfter + 10) ? smuTemperature : null;
+            return (value, !smuAttempted && value is null);
         }
     }
 
@@ -303,6 +312,7 @@ internal sealed class MonitoringService : IDisposable
                     smuFailures = Math.Min(smuFailures + 1, 6);
                 }
                 smuTimestamp = Environment.TickCount64;
+                smuAttempted = true;
                 smuReading = false;
             }
         }

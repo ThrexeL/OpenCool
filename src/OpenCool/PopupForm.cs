@@ -33,6 +33,7 @@ internal sealed class PopupForm : Form
     private readonly Panel contentHost = new();
     private bool hotkeyRegistered;
     private System.Windows.Forms.Timer? animationTimer;
+    private readonly List<(Control Control, int Radius)> roundedControls = new();
 
     // Dashboard controls
     private Label cpuName = null!;
@@ -97,9 +98,11 @@ internal sealed class PopupForm : Form
                  ControlStyles.SupportsTransparentBackColor, true);
         BackColor = Theme.Background;
         Opacity = 1.0;
+        AutoScaleDimensions = new SizeF(96f, 96f);
+        AutoScaleMode = AutoScaleMode.Dpi;
         Size = new Size(704, 648);
         UpdateRegion();
-        var area = Screen.PrimaryScreen!.WorkingArea;
+        var area = Screen.FromPoint(Cursor.Position).WorkingArea;
         Location = new Point(area.Right - Width - 14, area.Bottom - Height - 12);
 
         // ---------------- Header ----------------
@@ -119,22 +122,22 @@ internal sealed class PopupForm : Form
             Location = new Point(16, 17),
             Size = new Size(30, 30),
         };
-        brandIcon.Region = RoundedRegion(new Rectangle(0, 0, 30, 30), 10);
+        TrackRounded(brandIcon, 10);
         header.Controls.Add(brandIcon);
         AddLabel(header, "OpenCool", 56, 10, 180, 24, 14f, true, Theme.Text);
         AddLabel(header, "System monitor", 56, 34, 200, 18, 9f, false, Theme.Muted);
 
-        var gear = MakeIconButton("settings", Width - 116, 16, 30);
+        var gear = MakeIconButton("settings", Width - 128, 16, 32);
         gear.Name = "SettingsButton";
         gear.AccessibleName = "Settings";
         gear.Click += (_, _) => ShowPage("settings");
         header.Controls.Add(gear);
-        var minimize = MakeIconButton("minimize", Width - 80, 16, 30);
+        var minimize = MakeIconButton("minimize", Width - 88, 16, 32);
         minimize.Name = "MinimizeButton";
         minimize.AccessibleName = "Minimize to tray";
         minimize.Click += (_, _) => HideAnimated();
         header.Controls.Add(minimize);
-        var close = MakeIconButton("close", Width - 44, 16, 30, true);
+        var close = MakeIconButton("close", Width - 48, 16, 32, true);
         close.Name = "CloseButton";
         close.AccessibleName = "Close";
         close.Click += (_, _) => closePopup();
@@ -205,22 +208,22 @@ internal sealed class PopupForm : Form
 
         // Temperature card with graph
         graphCard = MakeCard(page, 0, 0, 656, 166);
-        graphCard.Controls.Add(AddIconTile(graphCard, "thermometer", 18, 13, 30));
-        graphCard.Controls.Add(AddLabel(graphCard, "CPU TEMPERATURE", 58, 11, 240, 18,
+        graphCard.Controls.Add(AddIconTile(graphCard, "thermometer", 20, 16, 32));
+        graphCard.Controls.Add(AddLabel(graphCard, "CPU TEMPERATURE", 62, 16, 240, 18,
             8f, true, Theme.Muted));
-        cpuName = AddLabel(graphCard, "Detecting CPU…", 58, 38, 330, 22, 10f, false, Theme.Text);
-        cpuLive = AddLabel(graphCard, "● Live", 570, 12, 66, 20, 7.5f, true, Theme.Accent);
+        cpuName = AddLabel(graphCard, "Detecting CPU…", 62, 42, 340, 22, 10f, false, Theme.Text);
+        cpuLive = AddLabel(graphCard, "● Live", 572, 16, 64, 22, 7.5f, true, Theme.Accent);
         cpuLive.TextAlign = ContentAlignment.MiddleCenter;
         cpuLive.BackColor = Color.FromArgb(17, 57, 56);
-        cpuLive.Region = RoundedRegion(new Rectangle(0, 0, 66, 20), 9);
-        cpuTempValue = AddLabel(graphCard, "--", 470, 29, 132, 48, 34f, true, Theme.Text);
+        TrackRounded(cpuLive, 11);
+        cpuTempValue = AddLabel(graphCard, "--", 428, 22, 172, 60, 34f, true, Theme.Text);
         cpuTempValue.TextAlign = ContentAlignment.MiddleRight;
-        cpuTempUnit = AddLabel(graphCard, "°C", 606, 46, 34, 24, 12f, true, Theme.Accent);
+        cpuTempUnit = AddLabel(graphCard, "°C", 606, 40, 30, 26, 12f, true, Theme.Accent);
         cpuTempUnit.TextAlign = ContentAlignment.MiddleLeft;
         graph = new GraphControl
         {
-            Location = new Point(18, 82),
-            Size = new Size(620, 74),
+            Location = new Point(20, 92),
+            Size = new Size(616, 66),
             Minimum = 30,
             Maximum = 90,
             LineColor = Theme.Accent,
@@ -228,17 +231,17 @@ internal sealed class PopupForm : Form
         graphCard.Controls.Add(graph);
 
         // Cooling Mode card with switch
-        coolingCard = MakeCard(page, 0, 178, 656, 88);
-        coolingCard.Controls.Add(AddIconTile(coolingCard, "snowflake", 18, 20, 36));
-        coolingCard.Controls.Add(AddLabel(coolingCard, "Cooling Mode", 66, 10, 260, 24,
+        coolingCard = MakeCard(page, 0, 174, 656, 86);
+        coolingCard.Controls.Add(AddIconTile(coolingCard, "snowflake", 20, 26, 36));
+        coolingCard.Controls.Add(AddLabel(coolingCard, "Cooling Mode", 68, 12, 260, 24,
             12f, true, Theme.Text));
-        coolingPlan = AddLabel(coolingCard, "", 66, 35, 360, 20, 9.5f, false, Theme.Muted);
-        coolingInfo = AddIcon(coolingCard, "info", 235, 38, 14);
-        coolingState = AddLabel(coolingCard, "", 66, 57, 42, 18, 8f, true, Theme.Muted);
+        coolingPlan = AddLabel(coolingCard, "", 68, 38, 360, 20, 9.5f, false, Theme.Muted);
+        coolingInfo = AddIcon(coolingCard, "info", 235, 41, 14);
+        coolingState = AddLabel(coolingCard, "", 68, 60, 44, 18, 8f, true, Theme.Muted);
         coolingState.TextAlign = ContentAlignment.MiddleCenter;
         coolingState.BackColor = Color.FromArgb(42, 54, 72);
-        coolingState.Region = RoundedRegion(new Rectangle(0, 0, 42, 18), 8);
-        coolingToggle = new ToggleSwitch { Location = new Point(582, 21), Size = new Size(62, 32) };
+        TrackRounded(coolingState, 9);
+        coolingToggle = new ToggleSwitch { Location = new Point(574, 28), Size = new Size(62, 32) };
         coolingToggle.AccessibleName = "Cooling Mode";
         coolingToggle.CheckedChanged += (_, _) =>
         {
@@ -249,15 +252,15 @@ internal sealed class PopupForm : Form
         coolingCard.Controls.Add(coolingToggle);
 
         // Hardware card
-        sensorPanel = MakeCard(page, 0, 278, 656, 250);
-        sensorPanel.Controls.Add(AddIcon(sensorPanel, "cpu", 18, 10, 16));
-        sensorPanel.Controls.Add(AddLabel(sensorPanel, "HARDWARE", 42, 10, 160, 18,
+        sensorPanel = MakeCard(page, 0, 272, 656, 250);
+        sensorPanel.Controls.Add(AddIcon(sensorPanel, "cpu", 20, 14, 16));
+        sensorPanel.Controls.Add(AddLabel(sensorPanel, "HARDWARE", 44, 16, 160, 18,
             8f, true, Theme.Muted));
-        var live = AddLabel(sensorPanel, "● Live", 582, 10, 56, 18, 8f, true, Theme.Accent);
+        var live = AddLabel(sensorPanel, "● Live", 576, 14, 60, 20, 8f, true, Theme.Accent);
         live.TextAlign = ContentAlignment.MiddleRight;
         string[] keys = { "CPU", "TEMP1", "TEMP2", "TEMP3", "TEMP4", "MEMORY", "FAN" };
         for (int i = 0; i < keys.Length; i++)
-            sensorRows[keys[i]] = AddRow(sensorPanel, keys[i], "—", "—", 36 + i * 35);
+            sensorRows[keys[i]] = AddRow(sensorPanel, keys[i], "—", "—", 46 + i * 34);
     }
 
     private void BuildAutopilot()
@@ -583,7 +586,7 @@ internal sealed class PopupForm : Form
         return icon;
     }
 
-    private static Label AddIconTile(Panel parent, string glyph, int x, int y, int size)
+    private Label AddIconTile(Panel parent, string glyph, int x, int y, int size)
     {
         var icon = new Label
         {
@@ -593,7 +596,7 @@ internal sealed class PopupForm : Form
             Location = new Point(x, y),
             Size = new Size(size, size),
         };
-        icon.Region = RoundedRegion(new Rectangle(0, 0, size, size), Math.Min(11, size / 3));
+        TrackRounded(icon, Math.Min(11, size / 3));
         parent.Controls.Add(icon);
         return icon;
     }
@@ -618,7 +621,7 @@ internal sealed class PopupForm : Form
         parent.Controls.Add(box);
     }
 
-    private static Button MakeButton(Panel parent, string text, int x, int y, int w, int h,
+    private Button MakeButton(Panel parent, string text, int x, int y, int w, int h,
         float size, bool primary)
     {
         var button = new Button
@@ -635,12 +638,12 @@ internal sealed class PopupForm : Form
         button.FlatAppearance.BorderSize = 0;
         button.FlatAppearance.MouseOverBackColor = primary
             ? Color.FromArgb(0, 200, 148) : Color.FromArgb(56, 84, 114);
-        button.Region = RoundedRegion(new Rectangle(0, 0, w, h), Math.Min(12, h / 2));
+        TrackRounded(button, Math.Min(12, h / 2));
         parent.Controls.Add(button);
         return button;
     }
 
-    private static Button MakeIconButton(string glyph, int x, int y, int size, bool closeButton = false)
+    private Button MakeIconButton(string glyph, int x, int y, int size, bool closeButton = false)
     {
         var button = new Button
         {
@@ -656,7 +659,7 @@ internal sealed class PopupForm : Form
         button.FlatAppearance.BorderSize = 0;
         button.FlatAppearance.MouseOverBackColor = closeButton
             ? Color.FromArgb(94, 43, 56) : Color.FromArgb(28, 39, 55);
-        button.Region = RoundedRegion(new Rectangle(0, 0, size, size), 9);
+        TrackRounded(button, 9);
         return button;
     }
 
@@ -683,23 +686,23 @@ internal sealed class PopupForm : Form
             "TEMP3" => "gpu",
             _ => "drive",
         };
-        var icon = AddIcon(parent, glyph, 18, y + 2, 18);
-        var l = AddLabel(parent, label, 46, y + 2, 320, 22, 9.5f, false, Theme.Text);
+        var icon = AddIcon(parent, glyph, 20, y + 2, 18);
+        var l = AddLabel(parent, label, 48, y + 2, 300, 22, 9.5f, false, Theme.Text);
         var box = new Label
         {
             Text = value,
-            Location = new Point(380, y),
-            Size = new Size(258, 22),
+            Location = new Point(360, y),
+            Size = new Size(276, 22),
             BackColor = Color.Transparent,
             ForeColor = Theme.Text,
-            Font = new Font("Segoe UI", 9.5f, FontStyle.Regular),
+            Font = Theme.Font(9.5f),
             TextAlign = ContentAlignment.MiddleRight,
         };
         parent.Controls.Add(box);
         var divider = new Panel
         {
-            Location = new Point(46, y + 27),
-            Size = new Size(592, 1),
+            Location = new Point(48, y + 28),
+            Size = new Size(588, 1),
             BackColor = Color.FromArgb(39, 52, 70),
         };
         parent.Controls.Add(divider);
@@ -749,7 +752,7 @@ internal sealed class PopupForm : Form
         coolingState.BackColor = cooling.IsActive ? Color.FromArgb(17, 57, 56) : Color.FromArgb(42, 54, 72);
         coolingCard.AccentActive = cooling.IsActive;
         int planWidth = TextRenderer.MeasureText(coolingPlan.Text, coolingPlan.Font).Width;
-        coolingInfo.Location = new Point(Math.Min(546, 66 + planWidth + 7), 38);
+        coolingInfo.Location = new Point(Math.Min(540, 68 + planWidth + 8), 41);
     }
 
     private void UpdateDashboard(SensorSnapshot s)
@@ -828,16 +831,16 @@ internal sealed class PopupForm : Form
 
     private void LayoutRows()
     {
-        int y = 36;
+        int y = 46;
         string[] order = { "CPU", "TEMP1", "TEMP2", "TEMP3", "TEMP4", "MEMORY", "FAN" };
         foreach (string key in order)
         {
             if (!sensorRows.TryGetValue(key, out var row) || !row.Label.Visible) continue;
-            row.Icon.Location = new Point(18, y + 2);
-            row.Label.Location = new Point(46, y + 2);
-            row.Value.Location = new Point(380, y);
-            row.Divider.Location = new Point(46, y + 27);
-            y += 35;
+            row.Icon.Location = new Point(20, y + 2);
+            row.Label.Location = new Point(48, y + 2);
+            row.Value.Location = new Point(360, y);
+            row.Divider.Location = new Point(48, y + 28);
+            y += 34;
         }
     }
 
@@ -1045,7 +1048,10 @@ internal sealed class PopupForm : Form
     {
         base.OnResize(e);
         if (Width > 0 && Height > 0)
+        {
             UpdateRegion();
+            RefreshRoundedRegions();
+        }
     }
 
     /// <summary>Fades and slides the popup in from below.</summary>
@@ -1176,8 +1182,8 @@ internal sealed class PopupForm : Form
         }
 
         DrawSoftShadow(g, new Rectangle(24, 72, 656, 166), 15);
-        DrawSoftShadow(g, new Rectangle(24, 250, 656, 88), 15);
-        DrawSoftShadow(g, new Rectangle(24, 350, 656, 250), 15);
+        DrawSoftShadow(g, new Rectangle(24, 246, 656, 86), 15);
+        DrawSoftShadow(g, new Rectangle(24, 344, 656, 250), 15);
         DrawSoftShadow(g, new Rectangle(12, 592, Width - 24, 56), 16);
 
         using (var separator = new Pen(Color.FromArgb(30, 43, 60), 1f))
@@ -1214,6 +1220,26 @@ internal sealed class PopupForm : Form
         path.AddArc(rect.X, rect.Bottom - r, r, r, 90, 90);
         path.CloseFigure();
         return path;
+    }
+
+    private void TrackRounded(Control control, int radius)
+    {
+        roundedControls.Add((control, radius));
+        ApplyRoundedRegion(control, radius);
+    }
+
+    private static void ApplyRoundedRegion(Control control, int radius)
+    {
+        Region? previous = control.Region;
+        if (control.Width > 0 && control.Height > 0)
+            control.Region = RoundedRegion(new Rectangle(0, 0, control.Width, control.Height), radius);
+        previous?.Dispose();
+    }
+
+    private void RefreshRoundedRegions()
+    {
+        foreach (var (control, radius) in roundedControls)
+            ApplyRoundedRegion(control, radius);
     }
 
     private static Region RoundedRegion(Rectangle rect, int radius)
