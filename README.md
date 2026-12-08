@@ -108,7 +108,7 @@ dotnet run --project tests/OpenCool.UiCheck/OpenCool.UiCheck.csproj -c Release
 
 ## Anti-cheat compatibility
 
-OpenCool's RyzenAdj temperature reader conflicts with Easy Anti-Cheat: a protected game is closed mid-match with `Game Security Violation Detected (0x0000000D) [ryzenadj.exe]`. The SMU reader is suspended while anti-cheat is detected (`AntiCheatGuard`); during that time the last real SMU temperature stays on screen labelled "paused by anti-cheat" (or "--" if none was read yet) instead of falling back to the stale ACPI value, and the normal sensor fallback supplies the CPU temperature otherwise. Do not rename or disguise `ryzenadj.exe` to avoid detection.
+OpenCool's RyzenAdj temperature reader conflicts with Easy Anti-Cheat: a protected game is closed mid-match with `Game Security Violation Detected (0x0000000D) [ryzenadj.exe]`. Temperatures are now read through the bundled libryzenadj library in-process (read-only; no `ryzenadj.exe` process is spawned), keeping readings live during games. The legacy spawn path remains as a fallback and is suspended while anti-cheat is detected (`AntiCheatGuard`), showing the last reading labelled "paused by anti-cheat" in that case. Do not rename or disguise `ryzenadj.exe` to avoid detection.
 
 ## Licenses
 
