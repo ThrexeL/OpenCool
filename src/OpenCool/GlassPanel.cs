@@ -43,14 +43,11 @@ internal sealed class GlassPanel : BufferedPanel
         using var brush = new LinearGradientBrush(rect, top, bottom, 90f);
         g.FillPath(brush, path);
 
-        using (var border = new Pen(AccentActive ? Color.FromArgb(120, 45, 212, 191) :
-                   Color.FromArgb(72, 83, 104), 1f))
+        using (var border = new Pen(AccentActive ? Color.FromArgb(95, 45, 212, 191) :
+                   Color.FromArgb(54, 66, 86), 1f))
             g.DrawPath(border, path);
-        using (var highlight = new Pen(Color.FromArgb(32, 255, 255, 255), 1f))
+        using (var highlight = new Pen(Color.FromArgb(16, 255, 255, 255), 1f))
             g.DrawLine(highlight, 15, 1, rect.Width - 15, 1);
-        using (var inner = new Pen(AccentActive ? Color.FromArgb(24, 45, 212, 191) :
-                   Color.FromArgb(14, 120, 160, 200), 3f))
-            g.DrawPath(inner, path);
     }
 
     private static GraphicsPath Rounded(Rectangle rect, int radius)
