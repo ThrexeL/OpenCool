@@ -7,8 +7,13 @@ namespace OpenCool;
 
 internal sealed class GraphControl : Control
 {
+    private const int AxisGutter = 46;
+    private const int PadTop = 6;
+    private const int PadBottom = 6;
+    private const int PadLeft = 2;
+
     private readonly List<float> values = new();
-    private readonly Font axisFont = new("Segoe UI", 7.5f);
+    private readonly Font axisFont = Theme.Font(7.5f);
 
     [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
     internal int Capacity { get; set; } = 60;
@@ -45,6 +50,13 @@ internal sealed class GraphControl : Control
 
     public void Add(float value)
     {
+        // Widen the axis (never shrink it) so readings outside the initial
+        // range stay visible instead of pinning to an edge.
+        if (value < Minimum)
+            Minimum = MathF.Floor((value - 5f) / 10f) * 10f;
+        if (value > Maximum)
+            Maximum = MathF.Ceiling((value + 5f) / 10f) * 10f;
+
         values.Add(value);
         while (values.Count > Capacity)
             values.RemoveAt(0);
@@ -56,7 +68,10 @@ internal sealed class GraphControl : Control
         base.OnPaint(e);
         Graphics g = e.Graphics;
         g.SmoothingMode = SmoothingMode.AntiAlias;
-        Rectangle plot = new(3, 4, Math.Max(10, Width - 42), Math.Max(10, Height - 8));
+
+        int plotWidth = Math.Max(10, Width - AxisGutter - PadLeft);
+        int plotHeight = Math.Max(10, Height - PadTop - PadBottom);
+        Rectangle plot = new(PadLeft, PadTop, plotWidth, plotHeight);
 
         using (var grid = new Pen(Color.FromArgb(67, 91, 110)) { DashStyle = DashStyle.Dash })
         {
@@ -68,24 +83,27 @@ internal sealed class GraphControl : Control
             }
         }
 
-        DrawAxisLabel(g, Maximum, new Rectangle(plot.Right + 5, plot.Top - 7, 34, 15));
-        DrawAxisLabel(g, (Minimum + Maximum) / 2f, new Rectangle(plot.Right + 5,
-            plot.Top + plot.Height / 2 - 7, 34, 15));
-        DrawAxisLabel(g, Minimum, new Rectangle(plot.Right + 5,
-            plot.Bottom - 8, 34, 15));
+        // Axis labels live in the right gutter, vertically centered on their
+        // grid line and clamped so they never leave the control.
+        var labelArea = new Rectangle(plot.Right + 6, 0, Width - plot.Right - 8, Height);
+        DrawAxisLabel(g, Maximum, CenteredOn(labelArea, plot.Top));
+        DrawAxisLabel(g, (Minimum + Maximum) / 2f, CenteredOn(labelArea, plot.Top + plot.Height / 2f));
+        DrawAxisLabel(g, Minimum, CenteredOn(labelArea, plot.Bottom));
 
         if (values.Count == 0)
             return;
 
+        const int strokeInset = 3;
         int pointCount = Math.Max(2, values.Count);
         var points = new PointF[pointCount];
         float span = Math.Max(1, Maximum - Minimum);
+        float innerHeight = Math.Max(1, plot.Height - strokeInset * 2);
         for (int i = 0; i < pointCount; i++)
         {
             float value = values[values.Count == 1 ? 0 : i];
             float clamped = Math.Min(Maximum, Math.Max(Minimum, value));
             float x = plot.Left + (float)i / (pointCount - 1) * plot.Width;
-            float y = plot.Bottom - (clamped - Minimum) / span * plot.Height;
+            float y = plot.Bottom - strokeInset - (clamped - Minimum) / span * innerHeight;
             points[i] = new PointF(x, y);
         }
 
@@ -103,6 +121,14 @@ internal sealed class GraphControl : Control
             g.DrawPath(glow, curve);
         using var line = new Pen(LineColor, 2.2f) { LineJoin = LineJoin.Round };
         g.DrawPath(line, curve);
+    }
+
+    private Rectangle CenteredOn(Rectangle area, float centerY)
+    {
+        const int labelHeight = 14;
+        int y = (int)Math.Round(centerY - labelHeight / 2f);
+        y = Math.Clamp(y, 0, Math.Max(0, area.Bottom - labelHeight));
+        return new Rectangle(area.X, y, area.Width, labelHeight);
     }
 
     private void DrawAxisLabel(Graphics g, float celsius, Rectangle bounds)

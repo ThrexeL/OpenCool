@@ -58,7 +58,7 @@ internal sealed class NavButton : Button
         g.SmoothingMode = SmoothingMode.AntiAlias;
         g.Clear(Theme.Background);
 
-        Rectangle pill = new(7, 2, Width - 14, Height - 4);
+        Rectangle pill = new(6, 3, Width - 12, Height - 6);
         if (Active || hovered)
         {
             if (Active)
@@ -72,7 +72,7 @@ internal sealed class NavButton : Button
                 }
             }
 
-            using var path = Rounded(pill, 12);
+            using var path = Rounded(pill, 22);
             if (Active)
             {
                 using var gradient = new LinearGradientBrush(pill,
