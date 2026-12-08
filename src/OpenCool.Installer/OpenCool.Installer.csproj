@@ -5,7 +5,7 @@
     <UseWindowsForms>true</UseWindowsForms>
     <AssemblyName>OpenCoolSetup</AssemblyName>
     <RootNamespace>OpenCoolInstaller</RootNamespace>
-    <ApplicationIcon />
+    <ApplicationIcon>..\..\assets\opencool.ico</ApplicationIcon>
     <!-- The published single-file app that gets embedded in the setup exe. -->
     <EmbeddedAppPath>$(MSBuildThisFileDirectory)..\OpenCool\publish\OpenCool.exe</EmbeddedAppPath>
   </PropertyGroup>

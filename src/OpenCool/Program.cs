@@ -41,6 +41,13 @@ internal static class Program
         }
 
         ApplicationConfiguration.Initialize();
+
+        // One tray instance per session. The elevated relaunch above does not
+        // hold this mutex, so it cannot race the elevated child.
+        using var mutex = new Mutex(true, @"Local\OpenCool.SingleInstance", out bool createdNew);
+        if (!createdNew)
+            return;
+
         Application.Run(new TrayAppContext());
     }
 }

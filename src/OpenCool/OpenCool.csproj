@@ -7,6 +7,7 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <AssemblyName>OpenCool</AssemblyName>
     <RootNamespace>OpenCool</RootNamespace>
+    <ApplicationIcon>..\..\assets\opencool.ico</ApplicationIcon>
     <Description>Open-source, local-only CPU cooling and hardware monitoring tool.</Description>
   </PropertyGroup>
 
