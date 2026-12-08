@@ -36,7 +36,9 @@ internal static class AntiCheatGuard
     public static bool IsBlockedProcessName(string processName) =>
         BlockedProcessNames.Contains(processName, StringComparer.OrdinalIgnoreCase) ||
         processName.Contains("anticheat", StringComparison.OrdinalIgnoreCase) ||
-        processName.Contains("anti-cheat", StringComparison.OrdinalIgnoreCase);
+        processName.Contains("anti-cheat", StringComparison.OrdinalIgnoreCase) ||
+        processName.Contains("easyanticheat", StringComparison.OrdinalIgnoreCase) ||
+        processName.Contains("battleye", StringComparison.OrdinalIgnoreCase);
 
     /// <summary>True while any known anti-cheat process is running.</summary>
     public static bool IsRunning()

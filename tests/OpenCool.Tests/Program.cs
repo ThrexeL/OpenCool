@@ -69,6 +69,8 @@ bool antiCheatNamesBlocked =
     AntiCheatGuard.IsBlockedProcessName("BEService") &&
     AntiCheatGuard.IsBlockedProcessName("vgc") &&
     AntiCheatGuard.IsBlockedProcessName("SomeAntiCheatHelper") &&
+    AntiCheatGuard.IsBlockedProcessName("BattlEyeLauncher") &&
+    AntiCheatGuard.IsBlockedProcessName("EasyAntiCheat_EOS_x64") &&
     !AntiCheatGuard.IsBlockedProcessName("explorer") &&
     !AntiCheatGuard.IsBlockedProcessName("OpenCool");
 Console.WriteLine($"known anti-cheat names blocked, normal apps allowed: {antiCheatNamesBlocked}");
