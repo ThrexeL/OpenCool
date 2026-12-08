@@ -389,6 +389,7 @@ internal sealed class PopupForm : Form
 
         page.Controls.Add(AddLabel(page, "Refresh interval (ms)", 16, 92, 200, 20, 9f, false, Theme.Muted));
         Numeric(page, refresh, 16, 116, 200, 10000);
+        refresh.Minimum = 500;
         refresh.Value = settings.RefreshIntervalMs;
         refresh.ValueChanged += (_, _) =>
         {
@@ -951,7 +952,7 @@ internal sealed class PopupForm : Form
         try
         {
             units.SelectedIndex = settings.UseFahrenheit ? 1 : 0;
-            refresh.Value = Math.Clamp(settings.RefreshIntervalMs, 0, (int)refresh.Maximum);
+            refresh.Value = Math.Clamp(settings.RefreshIntervalMs, (int)refresh.Minimum, (int)refresh.Maximum);
             startWithWindows.Checked = settings.StartWithWindows || StartupHelper.IsEnabled();
             startMinimized.Checked = settings.StartMinimized;
             closeToTray.Checked = settings.CloseToTray;
