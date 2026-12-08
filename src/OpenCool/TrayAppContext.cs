@@ -187,9 +187,17 @@ internal sealed class TrayAppContext : ApplicationContext
         g.Clear(Color.Transparent);
         using var brush = new SolidBrush(cooling ? Theme.Accent : Color.FromArgb(118, 128, 138));
         g.FillEllipse(brush, 3, 3, 26, 26);
-        using var pen = new Pen(Color.White, 2.5f);
-        g.DrawArc(pen, 8, 8, 16, 16, 35, 290);
-        g.DrawLine(pen, 16, 16, 23, 9);
+        using var pen = new Pen(Color.White, 2.2f)
+        {
+            StartCap = System.Drawing.Drawing2D.LineCap.Round,
+            EndCap = System.Drawing.Drawing2D.LineCap.Round,
+            LineJoin = System.Drawing.Drawing2D.LineJoin.Round,
+        };
+        // Same gauge geometry as the brand glyph: 240-degree arc, needle up-right.
+        g.DrawArc(pen, 9, 9, 14, 14, 150, 240);
+        g.DrawLine(pen, 16, 16, 20.5f, 10.6f);
+        using var hub = new SolidBrush(Color.White);
+        g.FillEllipse(hub, 14.4f, 14.4f, 3.2f, 3.2f);
         return Icon.FromHandle(bitmap.GetHicon());
     }
 }
