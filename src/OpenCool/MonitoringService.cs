@@ -97,8 +97,18 @@ internal sealed class MonitoringService : IDisposable
             if (snapshot.CpuName.Contains("AMD", StringComparison.OrdinalIgnoreCase) &&
                 cpu.Confidence != TemperatureConfidence.High)
             {
-                (float? smu, bool smuPending) = ReadRyzenAdjTemperatureCached();
-                if (smu is > 0 and < 120)
+                (float? smu, bool smuPending, float? lastGood) = ReadRyzenAdjTemperatureCached();
+                if (AntiCheatGuard.IsRunning())
+                {
+                    // Never spawn ryzenadj.exe while anti-cheat is running.
+                    // Keep showing the last real SMU temperature (labelled as
+                    // paused) instead of dropping to the stale ACPI zone.
+                    if (lastGood is > 0 and < 120)
+                        (reading, source) = (lastGood, "AMD SMU (paused by anti-cheat)");
+                    else
+                        pendingSm = true;
+                }
+                else if (smu is > 0 and < 120)
                     (reading, source) = (smu, "AMD SMU (RyzenAdj)");
                 else if (smuPending)
                     pendingSm = true;
@@ -271,7 +281,7 @@ internal sealed class MonitoringService : IDisposable
     /// Spawning ryzenadj takes tens to hundreds of milliseconds (up to the
     /// timeout), which must never block the UI thread.
     /// </summary>
-    private (float? Value, bool Pending) ReadRyzenAdjTemperatureCached()
+    private (float? Value, bool Pending, float? LastGood) ReadRyzenAdjTemperatureCached()
     {
         lock (smuLock)
         {
@@ -289,7 +299,7 @@ internal sealed class MonitoringService : IDisposable
                 _ = Task.Run(ReadSmuInBackground);
             }
             float? value = age <= Math.Max(10, retryAfter + 10) ? smuTemperature : null;
-            return (value, !smuAttempted && value is null);
+            return (value, !smuAttempted && value is null, smuTemperature);
         }
     }
 
