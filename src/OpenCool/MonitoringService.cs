@@ -1,5 +1,6 @@
 using System.Diagnostics;
 using System.Management;
+using System.Runtime.InteropServices;
 using System.Text.RegularExpressions;
 using LibreHardwareMonitor.Hardware;
 using Microsoft.VisualBasic.Devices;
@@ -38,6 +39,7 @@ internal sealed class MonitoringService : IDisposable
     private readonly Queue<float> cpuHistory = new();
     private readonly object smuLock = new();
     private float? smuTemperature;
+    private bool smuFromSpawn;
     private long smuTimestamp;
     private bool smuReading;
     private bool smuAttempted;
@@ -97,12 +99,13 @@ internal sealed class MonitoringService : IDisposable
             if (snapshot.CpuName.Contains("AMD", StringComparison.OrdinalIgnoreCase) &&
                 cpu.Confidence != TemperatureConfidence.High)
             {
-                (float? smu, bool smuPending, float? lastGood) = ReadRyzenAdjTemperatureCached();
-                if (AntiCheatGuard.IsRunning())
+                (float? smu, bool smuPending, float? lastGood, bool fromSpawn) = ReadRyzenAdjTemperatureCached();
+                if (AntiCheatGuard.IsRunning() && fromSpawn)
                 {
-                    // Never spawn ryzenadj.exe while anti-cheat is running.
-                    // Keep showing the last real SMU temperature (labelled as
-                    // paused) instead of dropping to the stale ACPI zone.
+                    // The spawn fallback must never run while anti-cheat is
+                    // active. Keep showing the last real SMU temperature
+                    // (labelled as paused) instead of the stale ACPI zone.
+                    // In-process library reads are unaffected and stay live.
                     if (lastGood is > 0 and < 120)
                         (reading, source) = (lastGood, "AMD SMU (paused by anti-cheat)");
                     else
@@ -281,7 +284,7 @@ internal sealed class MonitoringService : IDisposable
     /// Spawning ryzenadj takes tens to hundreds of milliseconds (up to the
     /// timeout), which must never block the UI thread.
     /// </summary>
-    private (float? Value, bool Pending, float? LastGood) ReadRyzenAdjTemperatureCached()
+    private (float? Value, bool Pending, float? LastGood, bool FromSpawn) ReadRyzenAdjTemperatureCached()
     {
         lock (smuLock)
         {
@@ -299,14 +302,15 @@ internal sealed class MonitoringService : IDisposable
                 _ = Task.Run(ReadSmuInBackground);
             }
             float? value = age <= Math.Max(10, retryAfter + 10) ? smuTemperature : null;
-            return (value, !smuAttempted && value is null, smuTemperature);
+            return (value, !smuAttempted && value is null, smuTemperature, smuFromSpawn);
         }
     }
 
     private void ReadSmuInBackground()
     {
         float? value = null;
-        try { value = ReadRyzenAdjTemperature(); }
+        bool fromSpawn = true;
+        try { (value, fromSpawn) = ReadRyzenAdjTemperature(); }
         finally
         {
             lock (smuLock)
@@ -314,6 +318,7 @@ internal sealed class MonitoringService : IDisposable
                 if (value is > 0 and < 120)
                 {
                     smuTemperature = value;
+                    smuFromSpawn = fromSpawn;
                     smuFailures = 0;
                 }
                 else
@@ -328,7 +333,115 @@ internal sealed class MonitoringService : IDisposable
         }
     }
 
-    private static float? ReadRyzenAdjTemperature()
+    /// <summary>
+    /// Reads the SMU temperature. Prefers the in-process libryzenadj API (no
+    /// child process, so no ryzenadj.exe for anti-cheat to flag and no spawn
+    /// cost); falls back to the guarded ryzenadj.exe spawn only when the
+    /// library is unavailable. Read-only: no set_* settings are ever called.
+    /// </summary>
+    private static (float? Value, bool FromSpawn) ReadRyzenAdjTemperature()
+    {
+        float? inProcess = ReadSmuInProcess();
+        if (inProcess is > 0 and < 120)
+            return (inProcess, false);
+        return (ReadRyzenAdjTemperatureViaSpawn(), true);
+    }
+
+    // libryzenadj delegates (ryzenadj.h). The library handle is created once
+    // and only ever used from the background SMU thread.
+    private delegate IntPtr InitRyzenAdjDelegate();
+    private delegate void CleanupRyzenAdjDelegate(IntPtr handle);
+    private delegate int TableDelegate(IntPtr handle);
+    private delegate float GetCoreTempDelegate(IntPtr handle, uint core);
+
+    private static readonly object smuLibLock = new();
+    private static IntPtr smuLibrary;
+    private static IntPtr smuHandle;
+    private static bool smuLibTried;
+    private static TableDelegate? smuRefreshTable;
+    private static GetCoreTempDelegate? smuGetCoreTemp;
+    private static CleanupRyzenAdjDelegate? smuCleanup;
+
+    private static float? ReadSmuInProcess()
+    {
+        try
+        {
+            lock (smuLibLock)
+            {
+                if (!smuLibTried)
+                {
+                    smuLibTried = true;
+                    string directory = Path.Combine(AppContext.BaseDirectory, "RyzenAdj");
+                    string libraryPath = Path.Combine(directory, "libryzenadj.dll");
+                    if (!File.Exists(libraryPath))
+                        return null;
+                    // WinRing0 is a dependency of the library and lives in the
+                    // same folder; load it explicitly so resolution succeeds.
+                    NativeLibrary.Load(Path.Combine(directory, "WinRing0x64.dll"));
+                    smuLibrary = NativeLibrary.Load(libraryPath);
+                    smuHandle = Marshal.GetDelegateForFunctionPointer<InitRyzenAdjDelegate>(
+                        NativeLibrary.GetExport(smuLibrary, "init_ryzenadj"))();
+                    if (smuHandle == IntPtr.Zero)
+                        return null;
+                    var initTable = Marshal.GetDelegateForFunctionPointer<TableDelegate>(
+                        NativeLibrary.GetExport(smuLibrary, "init_table"));
+                    smuRefreshTable = Marshal.GetDelegateForFunctionPointer<TableDelegate>(
+                        NativeLibrary.GetExport(smuLibrary, "refresh_table"));
+                    smuGetCoreTemp = Marshal.GetDelegateForFunctionPointer<GetCoreTempDelegate>(
+                        NativeLibrary.GetExport(smuLibrary, "get_core_temp"));
+                    smuCleanup = Marshal.GetDelegateForFunctionPointer<CleanupRyzenAdjDelegate>(
+                        NativeLibrary.GetExport(smuLibrary, "cleanup_ryzenadj"));
+                    initTable(smuHandle);
+                }
+                if (smuHandle == IntPtr.Zero || smuRefreshTable is null || smuGetCoreTemp is null)
+                    return null;
+                if (smuRefreshTable(smuHandle) != 0)
+                    return null;
+
+                float best = 0;
+                bool any = false;
+                uint cores = (uint)Math.Min(16, Math.Max(1, Environment.ProcessorCount));
+                for (uint core = 0; core < cores; core++)
+                {
+                    float temperature = smuGetCoreTemp(smuHandle, core);
+                    if (temperature > 0 && temperature < 120 && !float.IsNaN(temperature))
+                    {
+                        best = any ? Math.Max(best, temperature) : temperature;
+                        any = true;
+                    }
+                }
+                return any ? best : null;
+            }
+        }
+        catch
+        {
+            // Library unavailable or SMU unreadable; the spawn fallback applies.
+            return null;
+        }
+    }
+
+    private static void CleanupSmuLibrary()
+    {
+        lock (smuLibLock)
+        {
+            try
+            {
+                if (smuHandle != IntPtr.Zero)
+                {
+                    smuCleanup?.Invoke(smuHandle);
+                    smuHandle = IntPtr.Zero;
+                }
+                if (smuLibrary != IntPtr.Zero)
+                {
+                    NativeLibrary.Free(smuLibrary);
+                    smuLibrary = IntPtr.Zero;
+                }
+            }
+            catch { /* cleanup is best effort */ }
+        }
+    }
+
+    private static float? ReadRyzenAdjTemperatureViaSpawn()
     {
         // Easy Anti-Cheat, BattlEye and Vanguard block ryzenadj.exe and close
         // protected games mid-match when it appears. Never spawn it while any
@@ -509,6 +622,7 @@ internal sealed class MonitoringService : IDisposable
     {
         timer.Stop();
         timer.Dispose();
+        CleanupSmuLibrary();
         try { computer.Close(); }
         catch { /* ignore */ }
     }
