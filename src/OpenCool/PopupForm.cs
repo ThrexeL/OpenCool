@@ -70,6 +70,7 @@ internal sealed class PopupForm : Form
     private CheckBox closeToTray = null!;
     private CheckBox pinPopup = null!;
     private CheckBox alertEnabled = null!;
+    private Label alertThresholdLabel = null!;
     private readonly NumericUpDown alertThreshold = new();
     private readonly Label systemBody = new();
     private readonly Label privacyBody = new();
@@ -383,6 +384,7 @@ internal sealed class PopupForm : Form
         {
             if (reloading) return;
             settings.UseFahrenheit = units.SelectedIndex == 1;
+            ApplyThresholdControl();
             Commit();
         };
         page.Controls.Add(units);
@@ -445,12 +447,15 @@ internal sealed class PopupForm : Form
         pinPopup.Checked = settings.PinPopup;
         pinPopup.CheckedChanged += (_, _) => { if (reloading) return; settings.PinPopup = pinPopup.Checked; Commit(); };
 
-        page.Controls.Add(AddLabel(page, "Alert threshold (°C)", 240, 274, 180, 20, 9f, false, Theme.Muted));
-        Numeric(page, alertThreshold, 240, 298, 140, 110);
-        alertThreshold.Minimum = 50;
-        alertThreshold.Value = Math.Clamp((decimal)settings.HighTempThresholdC,
-            alertThreshold.Minimum, alertThreshold.Maximum);
-        alertThreshold.ValueChanged += (_, _) => { if (reloading) return; settings.HighTempThresholdC = (double)alertThreshold.Value; Commit(); };
+        alertThresholdLabel = AddLabel(page, "Alert threshold (°C)", 240, 274, 180, 20, 9f, false, Theme.Muted);
+        Numeric(page, alertThreshold, 240, 298, 140, 200);
+        alertThreshold.ValueChanged += (_, _) =>
+        {
+            if (reloading) return;
+            settings.HighTempThresholdC = FromDisplay((double)alertThreshold.Value);
+            Commit();
+        };
+        ApplyThresholdControl();
 
         var export = MakeButton(page, "Export", 16, 360, 132, 36, 9f, false);
         export.Click += (_, _) => ExportSettings();
@@ -904,9 +909,16 @@ internal sealed class PopupForm : Form
     private void ExportSettings()
     {
         using var dialog = new SaveFileDialog { Filter = "JSON (*.json)|*.json", FileName = "opencool-settings.json" };
-        if (dialog.ShowDialog() == DialogResult.OK)
+        if (dialog.ShowDialog() != DialogResult.OK) return;
+        try
+        {
             File.WriteAllText(dialog.FileName, System.Text.Json.JsonSerializer.Serialize(settings,
                 new System.Text.Json.JsonSerializerOptions { WriteIndented = true }));
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
+        {
+            MessageBox.Show(ex.Message, "Export failed", MessageBoxButtons.OK, MessageBoxIcon.Error);
+        }
     }
 
     private void ImportSettings()
@@ -923,7 +935,7 @@ internal sealed class PopupForm : Form
             Commit();
             MessageBox.Show("Settings imported.", "OpenCool");
         }
-        catch (System.Text.Json.JsonException ex)
+        catch (Exception ex) when (ex is System.Text.Json.JsonException or IOException or UnauthorizedAccessException)
         {
             MessageBox.Show(ex.Message, "Invalid settings", MessageBoxButtons.OK, MessageBoxIcon.Error);
         }
@@ -942,12 +954,39 @@ internal sealed class PopupForm : Form
     }
 
     /// <summary>
+    /// Shows the alert threshold in the selected unit. The setting itself is
+    /// always stored in °C. Callers do not need to manage the reload guard.
+    /// </summary>
+    private void ApplyThresholdControl()
+    {
+        bool previous = reloading;
+        reloading = true;
+        try
+        {
+            bool fahrenheit = settings.UseFahrenheit;
+            alertThresholdLabel.Text = fahrenheit ? "Alert threshold (°F)" : "Alert threshold (°C)";
+            alertThreshold.Minimum = fahrenheit ? 122 : 50;
+            alertThreshold.Maximum = fahrenheit ? 230 : 110;
+            decimal shown = fahrenheit
+                ? (decimal)(settings.HighTempThresholdC * 9 / 5 + 32)
+                : (decimal)settings.HighTempThresholdC;
+            alertThreshold.Value = Math.Clamp(shown, alertThreshold.Minimum, alertThreshold.Maximum);
+        }
+        finally
+        {
+            reloading = previous;
+        }
+    }
+
+    private double FromDisplay(double shown) =>
+        settings.UseFahrenheit ? (shown - 32) * 5 / 9 : shown;
+
+    /// <summary>
     /// Re-applies the settings object to every popup control after Import or
     /// Reset. Event handlers are suppressed while the controls are updated so
     /// none of them writes a half-applied state back into the settings.
     /// </summary>
-    private void ReloadControlsFromSettings()
-    {
+    private void ReloadControlsFromSettings()    {
         reloading = true;
         try
         {
@@ -958,8 +997,7 @@ internal sealed class PopupForm : Form
             closeToTray.Checked = settings.CloseToTray;
             pinPopup.Checked = settings.PinPopup;
             alertEnabled.Checked = settings.HighTempAlertEnabled;
-            alertThreshold.Value = Math.Clamp((decimal)settings.HighTempThresholdC,
-                alertThreshold.Minimum, alertThreshold.Maximum);
+            ApplyThresholdControl();
             autopilotEnabled.Checked = settings.AutopilotEnabled;
             overlayEnabled.Checked = settings.OverlayEnabled;
             opacity.Value = Math.Clamp((int)Math.Round(settings.OverlayOpacity * 100),
@@ -998,7 +1036,16 @@ internal sealed class PopupForm : Form
     private void UpdateRegion()
     {
         using GraphicsPath path = RoundedPath(new Rectangle(0, 0, Width, Height), 18);
+        Region? previous = Region;
         Region = new Region(path);
+        previous?.Dispose();
+    }
+
+    protected override void OnResize(EventArgs e)
+    {
+        base.OnResize(e);
+        if (Width > 0 && Height > 0)
+            UpdateRegion();
     }
 
     /// <summary>Fades and slides the popup in from below.</summary>
@@ -1060,8 +1107,22 @@ internal sealed class PopupForm : Form
         animationTimer = null;
     }
 
+    protected override void OnFormClosing(FormClosingEventArgs e)
+    {
+        // Alt+F4 or the taskbar Close must not dispose the popup: the tray
+        // keeps it alive and reopens it. Hide instead.
+        if (e.CloseReason == CloseReason.UserClosing)
+        {
+            e.Cancel = true;
+            HideAnimated();
+            return;
+        }
+        base.OnFormClosing(e);
+    }
+
     protected override void OnFormClosed(FormClosedEventArgs e)
     {
+        StopAnimation();
         if (hotkeyRegistered) UnregisterHotKey(Handle, HotkeyId);
         base.OnFormClosed(e);
     }
@@ -1070,7 +1131,11 @@ internal sealed class PopupForm : Form
     {
         if (m.Msg == WmHotkey && m.WParam.ToInt32() == HotkeyId)
         {
-            overlayChanged(!settings.OverlayEnabled);
+            bool enabled = !settings.OverlayEnabled;
+            overlayChanged(enabled);
+            reloading = true;
+            try { overlayEnabled.Checked = enabled; }
+            finally { reloading = false; }
             return;
         }
         base.WndProc(ref m);

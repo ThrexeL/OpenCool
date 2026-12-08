@@ -38,8 +38,9 @@ internal sealed class MonitoringService : IDisposable
     private readonly Queue<float> cpuHistory = new();
     private readonly object smuLock = new();
     private float? smuTemperature;
-    private DateTime smuTimestamp = DateTime.MinValue;
+    private long smuTimestamp = long.MinValue;
     private bool smuReading;
+    private int smuFailures;
     private float peakCpuClock;
     private DateTime lastAlert = DateTime.MinValue;
     private DateTime lastDiagnostic = DateTime.MinValue;
@@ -138,7 +139,7 @@ internal sealed class MonitoringService : IDisposable
         snapshot.DeviceTemperatures = SensorSelection.SelectDeviceTemperatures(snapshot.Temperatures);
         snapshot.GpuTemp = SensorSelection.SelectGpuTemperature(snapshot.Temperatures) ?? snapshot.GpuTemp;
 
-        if ((DateTime.Now - lastDiagnostic).TotalSeconds > 5)
+        if ((DateTime.Now - lastDiagnostic).TotalSeconds > 30)
         {
             lastDiagnostic = DateTime.Now;
             WriteDiagnostics(snapshot);
@@ -156,9 +157,13 @@ internal sealed class MonitoringService : IDisposable
 
     private static void Walk(IHardware hardware, SensorSnapshot snapshot)
     {
-        hardware.Update();
+        try { hardware.Update(); }
+        catch { /* one failing device must not drop the others */ }
         foreach (IHardware sub in hardware.SubHardware)
-            Walk(sub, snapshot);
+        {
+            try { Walk(sub, snapshot); }
+            catch { /* keep the rest of the tree */ }
+        }
 
         bool isCpu = hardware.HardwareType == HardwareType.Cpu;
         bool isGpu = hardware.HardwareType is HardwareType.GpuNvidia
@@ -264,13 +269,18 @@ internal sealed class MonitoringService : IDisposable
     {
         lock (smuLock)
         {
-            double age = (DateTime.Now - smuTimestamp).TotalSeconds;
-            if (!smuReading && age > 2)
+            double age = (Environment.TickCount64 - smuTimestamp) / 1000.0;
+            // Back off after failures so an unavailable SMU is not retried
+            // (and all processes enumerated) every two seconds forever.
+            double retryAfter = smuFailures == 0
+                ? 2
+                : Math.Min(30, Math.Pow(2, Math.Min(smuFailures, 5)));
+            if (!smuReading && age > retryAfter)
             {
                 smuReading = true;
                 _ = Task.Run(ReadSmuInBackground);
             }
-            return age <= 10 ? smuTemperature : null;
+            return age <= Math.Max(10, retryAfter + 10) ? smuTemperature : null;
         }
     }
 
@@ -282,8 +292,17 @@ internal sealed class MonitoringService : IDisposable
         {
             lock (smuLock)
             {
-                smuTemperature = value;
-                smuTimestamp = DateTime.Now;
+                if (value is > 0 and < 120)
+                {
+                    smuTemperature = value;
+                    smuFailures = 0;
+                }
+                else
+                {
+                    // Keep the last good value; it stays valid for a while.
+                    smuFailures = Math.Min(smuFailures + 1, 6);
+                }
+                smuTimestamp = Environment.TickCount64;
                 smuReading = false;
             }
         }
@@ -458,7 +477,6 @@ internal sealed class MonitoringService : IDisposable
             {
                 if (hw.HardwareType != HardwareType.Cpu)
                     continue;
-            hw.Update();
                 foreach (ISensor sensor in hw.Sensors)
                     lines.Add($"  {sensor.SensorType} | {sensor.Name} = {sensor.Value?.ToString() ?? "null"}");
             }

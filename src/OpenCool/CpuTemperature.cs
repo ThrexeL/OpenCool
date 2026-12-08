@@ -92,7 +92,7 @@ internal static class CpuTemperature
         if (n.Contains("ccd")) return new(85, TemperatureConfidence.High);
         if (n.Contains("core max")) return new(78, TemperatureConfidence.Medium);
         if (n.Contains("core average")) return new(72, TemperatureConfidence.Medium);
-        if (n.Contains("atom")) return new(68, TemperatureConfidence.Medium);
+        if (n.Contains("atom")) return new(70, TemperatureConfidence.Medium);
         if (n.Contains("core")) return new(70, TemperatureConfidence.Medium);
         if (n.Contains("diode")) return new(60, TemperatureConfidence.Medium);
         if (IsBoardLevel(n)) return new(10, TemperatureConfidence.Low);

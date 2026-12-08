@@ -21,55 +21,78 @@ internal static class Uninstaller
     /// Cleans up an installation. <paramref name="delayFolderDeletion"/> must be
     /// true when the folder contains the running executable: a detached shell
     /// then removes it after this process exits.
-    /// Returns false when files could not be removed.
+    /// Returns false when the installation folder could not be removed.
     /// </summary>
     public static bool Cleanup(string directory, bool delayFolderDeletion)
     {
         directory = Path.GetFullPath(directory);
 
+        StopRunningApp();
         RestorePowerPlan();
         DeleteShortcuts();
         DisableStartup();
-        try { Registry.CurrentUser.DeleteSubKeyTree(UninstallKey, false); }
-        catch { /* best effort */ }
-        DeleteSettings();
 
+        bool folderRemoved;
         if (!Directory.Exists(directory))
-            return true;
-        if (!IsSafeToDelete(directory))
-            return false;
+            folderRemoved = true;
+        else if (!IsSafeToDelete(directory))
+            folderRemoved = false;
+        else if (delayFolderDeletion)
+            folderRemoved = ScheduleFolderDeletion(directory);
+        else
+            folderRemoved = DeleteFolder(directory);
 
-        if (delayFolderDeletion)
+        // The uninstall entry stays while the folder remains, so the user can
+        // still see the broken installation and retry.
+        if (folderRemoved)
         {
-            // ping is used as the delay: `timeout` fails when its input is
-            // redirected, which would start rmdir while the exe is still exiting.
-            var start = new ProcessStartInfo("cmd.exe",
-                $"/c ping -n 3 127.0.0.1 >nul & rmdir /s /q \"{directory}\"")
+            try { Registry.CurrentUser.DeleteSubKeyTree(UninstallKey, false); }
+            catch { /* best effort */ }
+            DeleteSettings();
+        }
+        return folderRemoved;
+    }
+
+    /// <summary>
+    /// Stops other OpenCool instances (never this process) so their files can
+    /// be replaced or deleted. Returns false if one is still running, which
+    /// happens when an unelevated caller meets the elevated tray app.
+    /// </summary>
+    public static bool StopRunningApp()
+    {
+        int self = Environment.ProcessId;
+        foreach (Process process in Process.GetProcessesByName("OpenCool"))
+        {
+            using (process)
             {
-                CreateNoWindow = true,
-                UseShellExecute = false,
-                WindowStyle = ProcessWindowStyle.Hidden,
-            };
-            try
-            {
-                Process.Start(start);
-                return true;
-            }
-            catch
-            {
-                return false;
+                if (process.Id == self)
+                    continue;
+                try
+                {
+                    process.CloseMainWindow();
+                    if (!process.WaitForExit(2000))
+                    {
+                        process.Kill(entireProcessTree: true);
+                        process.WaitForExit(5000);
+                    }
+                }
+                catch { /* access denied or already exited */ }
             }
         }
 
+        Process[] remaining = Process.GetProcessesByName("OpenCool");
         try
         {
-            Directory.Delete(directory, true);
+            foreach (Process process in remaining)
+                if (process.Id != self)
+                    return false;
+            return true;
         }
-        catch
+        finally
         {
-            // Locked files are left behind; the caller reports the failure.
+            foreach (Process process in remaining)
+                process.Dispose();
         }
-        return !Directory.Exists(directory);
     }
 
     /// <summary>Never delete a drive root or an unrelated folder.</summary>
@@ -79,8 +102,42 @@ internal static class Uninstaller
         string? root = Path.GetPathRoot(directory)?.TrimEnd(Path.DirectorySeparatorChar);
         if (string.IsNullOrEmpty(root) || string.Equals(trimmed, root, StringComparison.OrdinalIgnoreCase))
             return false;
-        return File.Exists(Path.Combine(directory, "OpenCool.exe")) ||
-               string.Equals(Path.GetFileName(trimmed), "OpenCool", StringComparison.OrdinalIgnoreCase);
+        if (File.Exists(Path.Combine(directory, "OpenCool.exe")))
+            return true;
+
+        string defaultDirectory = Path.Combine(
+            Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+            "Programs", "OpenCool").TrimEnd(Path.DirectorySeparatorChar);
+        return string.Equals(trimmed, defaultDirectory, StringComparison.OrdinalIgnoreCase);
+    }
+
+    private static bool DeleteFolder(string directory)
+    {
+        try { Directory.Delete(directory, true); }
+        catch { /* locked files are left behind */ }
+        return !Directory.Exists(directory);
+    }
+
+    private static bool ScheduleFolderDeletion(string directory)
+    {
+        // ping is used as the delay: `timeout` fails when its input is
+        // redirected, which would start rmdir while the exe is still exiting.
+        var start = new ProcessStartInfo("cmd.exe",
+            $"/c ping -n 3 127.0.0.1 >nul & rmdir /s /q \"{directory}\"")
+        {
+            CreateNoWindow = true,
+            UseShellExecute = false,
+            WindowStyle = ProcessWindowStyle.Hidden,
+        };
+        try
+        {
+            Process.Start(start);
+            return true;
+        }
+        catch
+        {
+            return false;
+        }
     }
 
     /// <summary>

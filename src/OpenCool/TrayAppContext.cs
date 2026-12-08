@@ -27,6 +27,8 @@ internal sealed class TrayAppContext : ApplicationContext
     {
         try { PowerScheme.CleanupOrphanedDuplicateSchemes(); }
         catch { /* cleanup is best-effort */ }
+        try { StartupHelper.MigrateLegacyEntry(); }
+        catch { /* startup migration is best-effort */ }
 
         cooling = new CoolingController(settings);
         monitor = new MonitoringService(settings);
@@ -88,7 +90,7 @@ internal sealed class TrayAppContext : ApplicationContext
 
     private void ShowPopup()
     {
-        var area = Screen.PrimaryScreen!.WorkingArea;
+        Rectangle area = Screen.FromPoint(Cursor.Position).WorkingArea;
         popup.Location = new Point(area.Right - popup.Width - 14, area.Bottom - popup.Height - 12);
         popup.TopMost = settings.PinPopup;
         popup.ShowAnimated();
