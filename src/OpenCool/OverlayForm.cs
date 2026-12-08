@@ -1,4 +1,5 @@
 using System.Drawing;
+using System.Drawing.Drawing2D;
 using System.Windows.Forms;
 
 namespace OpenCool;
@@ -27,6 +28,7 @@ internal sealed class OverlayForm : Form
         Opacity = settings.OverlayOpacity;
         Location = new Point(settings.OverlayX, settings.OverlayY);
         Size = new Size(176, 168);
+        Region = RoundedRegion(new Rectangle(0, 0, Width, Height), 12);
 
         cpuTemp = MakeLine(8);
         cpuLoad = MakeLine(34);
@@ -66,6 +68,32 @@ internal sealed class OverlayForm : Form
 
         monitor.Updated += (_, s) => UpdateReadings(s);
         ApplySettings();
+    }
+
+    protected override void OnPaint(PaintEventArgs e)
+    {
+        base.OnPaint(e);
+        using var path = RoundedPath(new Rectangle(0, 0, Width - 1, Height - 1), 11);
+        using var border = new Pen(Color.FromArgb(70, 83, 104), 1f);
+        e.Graphics.DrawPath(border, path);
+    }
+
+    private static GraphicsPath RoundedPath(Rectangle rect, int radius)
+    {
+        var path = new GraphicsPath();
+        int r = Math.Min(radius, Math.Min(rect.Width, rect.Height) / 2);
+        path.AddArc(rect.X, rect.Y, r, r, 180, 90);
+        path.AddArc(rect.Right - r, rect.Y, r, r, 270, 90);
+        path.AddArc(rect.Right - r, rect.Bottom - r, r, r, 0, 90);
+        path.AddArc(rect.X, rect.Bottom - r, r, r, 90, 90);
+        path.CloseFigure();
+        return path;
+    }
+
+    private static Region RoundedRegion(Rectangle rect, int radius)
+    {
+        using GraphicsPath path = RoundedPath(rect, radius);
+        return new Region(path);
     }
 
     private Label MakeLine(int y)

@@ -34,6 +34,7 @@ internal sealed class PopupForm : Form
     private bool hotkeyRegistered;
     private System.Windows.Forms.Timer? animationTimer;
     private readonly List<(Control Control, int Radius)> roundedControls = new();
+    private readonly System.Windows.Forms.ToolTip toolTip = new();
     private Button pinButton = null!;
 
     // Dashboard controls
@@ -138,6 +139,7 @@ internal sealed class PopupForm : Form
             UpdatePinButton();
         };
         header.Controls.Add(pinButton);
+        toolTip.SetToolTip(pinButton, "Pin popup above other windows");
         var gear = MakeIconButton("settings", Width - 128, 16, 32);
         gear.Name = "SettingsButton";
         gear.AccessibleName = "Settings";
@@ -250,6 +252,7 @@ internal sealed class PopupForm : Form
             12f, true, Theme.Text));
         coolingPlan = AddLabel(coolingCard, "", 68, 38, 360, 20, 9.5f, false, Theme.Muted);
         coolingInfo = AddIcon(coolingCard, "info", 235, 41, 14);
+        toolTip.SetToolTip(coolingInfo, "Your original plan is restored when Cooling Mode is off.");
         coolingState = AddLabel(coolingCard, "", 68, 60, 44, 18, 8f, true, Theme.Muted);
         coolingState.TextAlign = ContentAlignment.MiddleCenter;
         coolingState.BackColor = Color.FromArgb(42, 54, 72);
@@ -342,6 +345,8 @@ internal sealed class PopupForm : Form
         page.Controls.Add(AddLabel(page, "Opacity", 16, 92, 100, 20, 9f, false, Theme.Muted));
         opacity.Minimum = 30;
         opacity.Maximum = 100;
+        opacity.TickStyle = TickStyle.None;
+        opacity.BackColor = Theme.Background;
         opacity.Value = (int)(settings.OverlayOpacity * 100);
         opacity.Location = new Point(16, 116);
         opacity.Size = new Size(300, 40);
@@ -510,8 +515,17 @@ internal sealed class PopupForm : Form
                 $"GPU load  {Theme.FormatNumber(s.GpuLoad, "%")}\n\n" +
                 $"Memory    {s.MemoryUsedGb:0.0} / {s.MemoryTotalGb:0.0} GB\n" +
                 $"Fan       {Theme.FormatNumber(s.FanRpm, " RPM")}\n" +
-                $"OS        {Environment.OSVersion.VersionString}";
+                $"OS        {FriendlyOs()}";
         };
+    }
+
+    private static string FriendlyOs()
+    {
+        Version os = Environment.OSVersion.Version;
+        string name = os.Major >= 10
+            ? os.Build >= 22000 ? "Windows 11" : "Windows 10"
+            : Environment.OSVersion.VersionString;
+        return $"{name} (build {os.Build})";
     }
 
     private void BuildPrivacy()
@@ -524,8 +538,8 @@ internal sealed class PopupForm : Form
             "• No network requests of any kind.\n" +
             "• Settings stay in a JSON file in your user profile.\n" +
             "• No kernel driver is installed persistently.\n" +
-            "• RyzenAdj loads WinRing0 only while reading the CPU temperature,\n" +
-            "   and is paused while anti-cheat software runs.\n" +
+            "• CPU temperature is read in-process via libryzenadj (read-only);\n" +
+            "   no helper process is spawned.\n" +
             "• Administrator rights are used for hardware sensors and\n" +
             "   power-plan changes; uninstall runs unelevated.\n" +
             "• Power changes are reversible.\n\n" +
@@ -1223,7 +1237,7 @@ internal sealed class PopupForm : Form
         using (var separator = new Pen(Color.FromArgb(30, 43, 60), 1f))
             g.DrawLine(separator, 18, 63, Width - 18, 63);
 
-        using (var outerGlow = new Pen(Color.FromArgb(18, 45, 212, 191), 3f))
+        using (var outerGlow = new Pen(Color.FromArgb(10, 45, 212, 191), 2f))
         using (var glowPath = RoundedPath(new Rectangle(2, 2, Width - 5, Height - 5), 18))
             g.DrawPath(outerGlow, glowPath);
         using var border = new Pen(Color.FromArgb(58, 75, 96), 1f);
