@@ -3,7 +3,11 @@ using System.Drawing.Drawing2D;
 
 namespace OpenCool;
 
-/// <summary>Small vector-style icons drawn locally (no external assets).</summary>
+/// <summary>
+/// Small vector-style icons drawn locally on a 24-unit grid (no external
+/// assets). Coordinates are expressed as fractions of the requested size so
+/// every icon stays optically consistent from 14px row icons to the header.
+/// </summary>
 internal static class Glyph
 {
     public static Image Get(string name, Color color, int size = 22)
@@ -12,140 +16,196 @@ internal static class Glyph
         using Graphics g = Graphics.FromImage(bitmap);
         g.SmoothingMode = SmoothingMode.AntiAlias;
         g.Clear(Color.Transparent);
-        using var pen = new Pen(color, Math.Max(1.25f, size / 12f));
+        using var pen = new Pen(color, Math.Max(1.3f, size / 11f));
         pen.StartCap = LineCap.Round;
         pen.EndCap = LineCap.Round;
         pen.LineJoin = LineJoin.Round;
+        using var brush = new SolidBrush(color);
+
+        float F(float fraction) => fraction * size;
+        PointF P(float x, float y) => new(F(x), F(y));
 
         switch (name)
         {
             case "brand":
-                g.DrawArc(pen, 2, 3, size - 4, size - 5, 35, 290);
-                g.DrawLine(pen, size * 0.5f, size * 0.54f, size * 0.72f, size * 0.29f);
-                g.FillEllipse(new SolidBrush(color), size * 0.44f, size * 0.48f, size * 0.13f, size * 0.13f);
+            {
+                // Gauge: 240-degree arc opening at the bottom, needle up-right, hub centred.
+                g.DrawArc(pen, F(0.14f), F(0.14f), F(0.72f), F(0.72f), 150, 240);
+                double angle = -50 * Math.PI / 180;
+                var tip = new PointF(
+                    F(0.5f) + F(0.30f) * (float)Math.Cos(angle),
+                    F(0.5f) + F(0.30f) * (float)Math.Sin(angle));
+                g.DrawLine(pen, F(0.5f), F(0.5f), tip.X, tip.Y);
+                g.FillEllipse(brush, F(0.45f), F(0.45f), F(0.10f), F(0.10f));
                 break;
+            }
             case "dashboard":
+            {
+                // House outline with a door.
                 g.DrawLines(pen, new[]
                 {
-                    new PointF(size * 0.14f, size * 0.46f),
-                    new PointF(size * 0.5f, size * 0.13f),
-                    new PointF(size * 0.86f, size * 0.46f),
+                    P(0.50f, 0.20f), P(0.82f, 0.48f), P(0.73f, 0.48f),
+                    P(0.73f, 0.82f), P(0.27f, 0.82f), P(0.27f, 0.48f),
+                    P(0.18f, 0.48f), P(0.50f, 0.20f),
                 });
                 g.DrawLines(pen, new[]
                 {
-                    new PointF(size * 0.23f, size * 0.4f),
-                    new PointF(size * 0.23f, size * 0.86f),
-                    new PointF(size * 0.77f, size * 0.86f),
-                    new PointF(size * 0.77f, size * 0.4f),
+                    P(0.42f, 0.82f), P(0.42f, 0.60f), P(0.58f, 0.60f), P(0.58f, 0.82f),
                 });
-                g.DrawRoundedRect(pen, size * 0.43f, size * 0.61f, size * 0.16f, size * 0.25f, 1);
                 break;
+            }
             case "autopilot":
-                g.DrawArc(pen, 3, 4, size - 6, size - 7, 180, 220);
-                g.DrawLine(pen, size * 0.5f, size * 0.55f, size * 0.7f, size * 0.31f);
-                g.FillEllipse(new SolidBrush(color), size * 0.45f, size * 0.5f, size * 0.1f, size * 0.1f);
+            {
+                // Orbit arrow around a centre dot.
+                const float start = -30f;
+                const float sweep = 270f;
+                g.DrawArc(pen, F(0.20f), F(0.20f), F(0.60f), F(0.60f), start, sweep);
+                double end = (start + sweep) * Math.PI / 180;
+                var tip = new PointF(
+                    F(0.5f) + F(0.30f) * (float)Math.Cos(end),
+                    F(0.5f) + F(0.30f) * (float)Math.Sin(end));
+                // Arrowhead: two short strokes swept back from the tip.
+                foreach (double back in new[] { -55d, 55d })
+                {
+                    double a = end + Math.PI + back * Math.PI / 180;
+                    var wing = new PointF(
+                        tip.X + F(0.13f) * (float)Math.Cos(a),
+                        tip.Y + F(0.13f) * (float)Math.Sin(a));
+                    g.DrawLine(pen, tip, wing);
+                }
+                g.FillEllipse(brush, F(0.44f), F(0.44f), F(0.12f), F(0.12f));
                 break;
+            }
             case "overlay":
-                g.DrawRoundedRect(pen, 3, 4, size - 6, 5, 2);
-                g.DrawRoundedRect(pen, 3, size * 0.46f, size - 6, 5, 2);
-                g.DrawRoundedRect(pen, 3, size - 9, size - 6, 5, 2);
+            {
+                // Stacked layers.
+                g.DrawPolygon(pen, new[]
+                {
+                    P(0.50f, 0.18f), P(0.84f, 0.36f), P(0.50f, 0.54f), P(0.16f, 0.36f), P(0.50f, 0.18f),
+                });
+                g.DrawLines(pen, new[] { P(0.24f, 0.55f), P(0.50f, 0.69f), P(0.76f, 0.55f) });
+                g.DrawLines(pen, new[] { P(0.24f, 0.69f), P(0.50f, 0.83f), P(0.76f, 0.69f) });
                 break;
+            }
             case "settings":
+            {
                 DrawGear(g, pen, size);
                 break;
+            }
             case "system":
-                g.DrawRoundedRect(pen, 5, 5, size - 10, size - 10, 2);
-                g.DrawRectangle(pen, 8, 8, size - 16, size - 16);
-                for (int i = 0; i < 3; i++)
-                {
-                    float p = 7 + i * (size - 14) / 2f;
-                    g.DrawLine(pen, p, 1, p, 5);
-                    g.DrawLine(pen, p, size - 5, p, size - 1);
-                    g.DrawLine(pen, 1, p, 5, p);
-                    g.DrawLine(pen, size - 5, p, size - 1, p);
-                }
+            case "cpu":
+            {
+                DrawChip(g, pen, brush, size, filledCenter: name == "cpu");
                 break;
+            }
             case "privacy":
-                g.DrawLines(pen, new[]
+            {
+                g.DrawPolygon(pen, new[]
                 {
-                    new PointF(size * 0.5f, 2),
-                    new PointF(size * 0.84f, size * 0.2f),
-                    new PointF(size * 0.8f, size * 0.58f),
-                    new PointF(size * 0.68f, size * 0.77f),
-                    new PointF(size * 0.5f, size - 2),
-                    new PointF(size * 0.32f, size * 0.77f),
-                    new PointF(size * 0.2f, size * 0.58f),
-                    new PointF(size * 0.16f, size * 0.2f),
-                    new PointF(size * 0.5f, 2),
+                    P(0.50f, 0.14f), P(0.80f, 0.26f), P(0.78f, 0.58f),
+                    P(0.50f, 0.86f), P(0.22f, 0.58f), P(0.20f, 0.26f), P(0.50f, 0.14f),
                 });
+                g.DrawLines(pen, new[] { P(0.38f, 0.51f), P(0.47f, 0.60f), P(0.64f, 0.41f) });
                 break;
+            }
             case "thermometer":
-                g.DrawRoundedRect(pen, size * 0.4f, 2, size * 0.2f, size * 0.56f, size * 0.1f);
-                g.DrawEllipse(pen, size * 0.29f, size * 0.51f, size * 0.42f, size * 0.42f);
-                g.DrawLine(pen, size * 0.5f, size * 0.18f, size * 0.5f, size * 0.66f);
+            {
+                g.DrawRoundedRect(pen, F(0.40f), F(0.10f), F(0.20f), F(0.54f), F(0.10f));
+                g.DrawEllipse(pen, F(0.30f), F(0.56f), F(0.40f), F(0.34f));
+                g.DrawLine(pen, F(0.50f), F(0.30f), F(0.50f), F(0.72f));
+                g.FillEllipse(brush, F(0.43f), F(0.66f), F(0.14f), F(0.14f));
                 break;
+            }
             case "snowflake":
                 DrawSnowflake(g, pen, size);
                 break;
             case "info":
-                g.DrawEllipse(pen, 2, 2, size - 4, size - 4);
-                g.FillEllipse(new SolidBrush(color), size * 0.45f, size * 0.27f, size * 0.1f, size * 0.1f);
-                g.DrawLine(pen, size * 0.5f, size * 0.43f, size * 0.5f, size * 0.73f);
-                break;
-            case "cpu":
-                g.DrawRoundedRect(pen, 4, 4, size - 8, size - 8, 2);
-                g.DrawRectangle(pen, 8, 8, size - 16, size - 16);
-                for (int i = 0; i < 3; i++)
-                {
-                    float p = 7 + i * (size - 14) / 2f;
-                    g.DrawLine(pen, p, 1, p, 4);
-                    g.DrawLine(pen, p, size - 4, p, size - 1);
-                    g.DrawLine(pen, 1, p, 4, p);
-                    g.DrawLine(pen, size - 4, p, size - 1, p);
-                }
+                g.DrawEllipse(pen, F(0.16f), F(0.16f), F(0.68f), F(0.68f));
+                g.FillEllipse(brush, F(0.46f), F(0.32f), F(0.08f), F(0.08f));
+                g.DrawLine(pen, F(0.50f), F(0.46f), F(0.50f), F(0.68f));
                 break;
             case "drive":
-                g.DrawRoundedRect(pen, 3, 5, size - 6, size - 10, 2);
-                g.DrawLine(pen, 3, 9, size - 3, 9);
-                g.FillEllipse(new SolidBrush(color), 6, 7, 2, 2);
-                g.DrawLine(pen, size * 0.5f, size - 2, size * 0.5f, size - 5);
+            {
+                // SSD stick: body, label line, screw dot, edge fingers.
+                g.DrawRoundedRect(pen, F(0.14f), F(0.34f), F(0.72f), F(0.30f), F(0.06f));
+                g.DrawLine(pen, F(0.24f), F(0.49f), F(0.52f), F(0.49f));
+                g.FillEllipse(brush, F(0.74f), F(0.45f), F(0.07f), F(0.07f));
+                foreach (float x in new[] { 0.30f, 0.42f, 0.54f, 0.66f })
+                    g.DrawLine(pen, F(x), F(0.64f), F(x), F(0.74f));
                 break;
+            }
             case "gpu":
-                g.DrawRoundedRect(pen, 2, 6, size - 4, size - 11, 2);
-                g.DrawEllipse(pen, size * 0.32f, size * 0.34f, size * 0.36f, size * 0.36f);
-                g.DrawLine(pen, 5, size - 2, size - 5, size - 2);
+            {
+                // Graphics card: body, fan ring with hub, bracket and fingers.
+                g.DrawRoundedRect(pen, F(0.30f), F(0.34f), F(0.58f), F(0.30f), F(0.05f));
+                g.DrawEllipse(pen, F(0.44f), F(0.40f), F(0.20f), F(0.18f));
+                g.FillEllipse(brush, F(0.50f), F(0.46f), F(0.08f), F(0.08f));
+                g.DrawLine(pen, F(0.22f), F(0.28f), F(0.22f), F(0.70f));
+                g.DrawLine(pen, F(0.22f), F(0.28f), F(0.30f), F(0.28f));
+                g.DrawLine(pen, F(0.22f), F(0.70f), F(0.30f), F(0.70f));
+                foreach (float x in new[] { 0.38f, 0.54f, 0.70f })
+                    g.DrawLine(pen, F(x), F(0.64f), F(x), F(0.72f));
                 break;
+            }
             case "memory":
-                g.DrawRoundedRect(pen, 3, 5, size - 6, size - 10, 2);
-                for (int i = 0; i < 4; i++)
-                {
-                    float x = 6 + i * (size - 12) / 3f;
-                    g.DrawLine(pen, x, 9, x, size - 6);
-                }
-                g.DrawLine(pen, 6, size - 2, 7, size - 2);
-                g.DrawLine(pen, size - 7, size - 2, size - 6, size - 2);
+            {
+                // RAM stick: body, chip dividers, contact pins.
+                g.DrawRoundedRect(pen, F(0.14f), F(0.34f), F(0.72f), F(0.32f), F(0.05f));
+                foreach (float x in new[] { 0.32f, 0.46f, 0.60f, 0.74f })
+                    g.DrawLine(pen, F(x), F(0.34f), F(x), F(0.52f));
+                foreach (float x in new[] { 0.22f, 0.34f, 0.46f, 0.58f, 0.70f, 0.80f })
+                    g.DrawLine(pen, F(x), F(0.66f), F(x), F(0.76f));
                 break;
+            }
             case "fan":
-                g.DrawEllipse(pen, size * 0.38f, size * 0.38f, size * 0.24f, size * 0.24f);
-                for (int i = 0; i < 4; i++)
+            {
+                // Hub with three curved blades.
+                g.DrawEllipse(pen, F(0.41f), F(0.41f), F(0.18f), F(0.18f));
+                g.FillEllipse(brush, F(0.46f), F(0.46f), F(0.08f), F(0.08f));
+                foreach (double degrees in new[] { -90d, 30d, 150d })
                 {
-                    double angle = i * Math.PI / 2;
-                    float x1 = size * 0.5f + (float)Math.Cos(angle) * size * 0.18f;
-                    float y1 = size * 0.5f + (float)Math.Sin(angle) * size * 0.18f;
-                    float x2 = size * 0.5f + (float)Math.Cos(angle + 0.45) * size * 0.4f;
-                    float y2 = size * 0.5f + (float)Math.Sin(angle + 0.45) * size * 0.4f;
-                    g.DrawLine(pen, x1, y1, x2, y2);
+                    double a = degrees * Math.PI / 180;
+                    PointF At(double radius, double angle) => new(
+                        F(0.5f) + F((float)radius) * (float)Math.Cos(angle),
+                        F(0.5f) + F((float)radius) * (float)Math.Sin(angle));
+                    g.DrawBezier(pen, At(0.10, a), At(0.24, a + 0.7), At(0.34, a + 0.9), At(0.36, a + 0.35));
                 }
+                break;
+            }
+            case "pin":
+            {
+                // Pushpin viewed from the side.
+                g.DrawRoundedRect(pen, F(0.34f), F(0.14f), F(0.32f), F(0.22f), F(0.07f));
+                g.DrawLine(pen, F(0.34f), F(0.50f), F(0.66f), F(0.50f));
+                g.DrawLine(pen, F(0.50f), F(0.50f), F(0.50f), F(0.86f));
+                break;
+            }
+            case "minimize":
+                g.DrawLine(pen, F(0.30f), F(0.54f), F(0.70f), F(0.54f));
                 break;
             case "close":
-                g.DrawLine(pen, size * 0.28f, size * 0.28f, size * 0.72f, size * 0.72f);
-                g.DrawLine(pen, size * 0.72f, size * 0.28f, size * 0.28f, size * 0.72f);
-                break;
-            case "minimize":
-                g.DrawLine(pen, size * 0.3f, size * 0.55f, size * 0.7f, size * 0.55f);
+                g.DrawLine(pen, F(0.30f), F(0.30f), F(0.70f), F(0.70f));
+                g.DrawLine(pen, F(0.70f), F(0.30f), F(0.30f), F(0.70f));
                 break;
         }
         return bitmap;
+    }
+
+    private static void DrawChip(Graphics g, Pen pen, Brush brush, int size, bool filledCenter)
+    {
+        float F(float fraction) => fraction * size;
+        g.DrawRoundedRect(pen, F(0.30f), F(0.30f), F(0.40f), F(0.40f), F(0.07f));
+        if (filledCenter)
+            g.FillRectangle(brush, F(0.44f), F(0.44f), F(0.12f), F(0.12f));
+        else
+            g.DrawRectangle(pen, F(0.42f), F(0.42f), F(0.16f), F(0.16f));
+        foreach (float p in new[] { 0.39f, 0.50f, 0.61f })
+        {
+            g.DrawLine(pen, F(p), F(0.18f), F(p), F(0.30f));
+            g.DrawLine(pen, F(p), F(0.70f), F(p), F(0.82f));
+            g.DrawLine(pen, F(0.18f), F(p), F(0.30f), F(p));
+            g.DrawLine(pen, F(0.70f), F(p), F(0.82f), F(p));
+        }
     }
 
     private static void DrawSnowflake(Graphics g, Pen pen, int size)
@@ -154,7 +214,7 @@ internal static class Glyph
         float radius = size * 0.38f;
         for (int i = 0; i < 3; i++)
         {
-            double angle = i * Math.PI / 3;
+            double angle = i * Math.PI / 3 - Math.PI / 2;
             float dx = (float)Math.Cos(angle) * radius;
             float dy = (float)Math.Sin(angle) * radius;
             g.DrawLine(pen, center - dx, center - dy, center + dx, center + dy);
@@ -175,17 +235,19 @@ internal static class Glyph
 
     private static void DrawGear(Graphics g, Pen pen, int size)
     {
-        var points = new PointF[32];
-        float center = size / 2f;
-        for (int i = 0; i < points.Length; i++)
+        float F(float fraction) => fraction * size;
+        float center = F(0.5f);
+        for (int i = 0; i < 8; i++)
         {
-            double angle = i * Math.PI / 16 - Math.PI / 2;
-            float radius = i % 4 is 1 or 2 ? size * 0.43f : size * 0.34f;
-            points[i] = new PointF(center + (float)Math.Cos(angle) * radius,
-                center + (float)Math.Sin(angle) * radius);
+            double angle = (i * 45 + 22) * Math.PI / 180;
+            float cos = (float)Math.Cos(angle);
+            float sin = (float)Math.Sin(angle);
+            g.DrawLine(pen,
+                center + F(0.21f) * cos, center + F(0.21f) * sin,
+                center + F(0.33f) * cos, center + F(0.33f) * sin);
         }
-        g.DrawPolygon(pen, points);
-        g.DrawEllipse(pen, size * 0.37f, size * 0.37f, size * 0.26f, size * 0.26f);
+        g.DrawEllipse(pen, F(0.31f), F(0.31f), F(0.38f), F(0.38f));
+        g.DrawEllipse(pen, F(0.44f), F(0.44f), F(0.12f), F(0.12f));
     }
 }
 
@@ -197,8 +259,8 @@ internal static class GraphicsExtensions
         float radius = Math.Min(r, Math.Min(w, h) / 2);
         path.AddArc(x, y, radius, radius, 180, 90);
         path.AddArc(x + w - radius, y, radius, radius, 270, 90);
-        path.AddArc(x + w - radius, y + h - radius, radius, radius, 0, 90);
-        path.AddArc(x, y + h - radius, radius, radius, 90, 90);
+        path.AddArc(x, y + h - radius, radius, radius, 0, 90);
+        path.AddArc(x + w - radius, y + h - radius, radius, radius, 90, 90);
         path.CloseFigure();
         g.DrawPath(pen, path);
     }

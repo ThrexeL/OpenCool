@@ -17,7 +17,7 @@ foreach ($size in $sizes) {
     $pen.StartCap = [System.Drawing.Drawing2D.LineCap]::Round
     $pen.EndCap = [System.Drawing.Drawing2D.LineCap]::Round
     $arcMargin = $size * 0.28
-    $g.DrawArc($pen, $arcMargin, $arcMargin, $size - 2 * $arcMargin, $size - 2 * $arcMargin, 35, 290)
+    $g.DrawArc($pen, $arcMargin, $arcMargin, $size - 2 * $arcMargin, $size - 2 * $arcMargin, 150, 240)
     $center = $size / 2
     $g.DrawLine($pen, $center, $center, $center + $size * 0.20, $center - $size * 0.20)
 

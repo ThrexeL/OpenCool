@@ -34,9 +34,11 @@ internal sealed class PopupForm : Form
     private bool hotkeyRegistered;
     private System.Windows.Forms.Timer? animationTimer;
     private readonly List<(Control Control, int Radius)> roundedControls = new();
+    private Button pinButton = null!;
 
     // Dashboard controls
     private Label cpuName = null!;
+    private Label cpuSource = null!;
     private Label cpuTempValue = null!;
     private Label cpuTempUnit = null!;
     private Label cpuLive = null!;
@@ -127,6 +129,15 @@ internal sealed class PopupForm : Form
         AddLabel(header, "OpenCool", 56, 10, 180, 24, 14f, true, Theme.Text);
         AddLabel(header, "System monitor", 56, 34, 200, 18, 9f, false, Theme.Muted);
 
+        pinButton = MakeIconButton("pin", Width - 168, 16, 32);
+        pinButton.Name = "PinButton";
+        pinButton.Click += (_, _) =>
+        {
+            settings.PinPopup = !settings.PinPopup;
+            Commit();
+            UpdatePinButton();
+        };
+        header.Controls.Add(pinButton);
         var gear = MakeIconButton("settings", Width - 128, 16, 32);
         gear.Name = "SettingsButton";
         gear.AccessibleName = "Settings";
@@ -193,6 +204,7 @@ internal sealed class PopupForm : Form
         cooling.StateChanged += (_, _) => UpdateCooling();
         monitor.Updated += (_, s) => UpdateDashboard(s);
         UpdateCooling();
+        UpdatePinButton();
         ShowPage("dashboard");
 
         // Register now so Ctrl+Shift+O works before the popup is first
@@ -212,6 +224,7 @@ internal sealed class PopupForm : Form
         graphCard.Controls.Add(AddLabel(graphCard, "CPU TEMPERATURE", 62, 16, 240, 18,
             8f, true, Theme.Muted));
         cpuName = AddLabel(graphCard, "Detecting CPU…", 62, 42, 340, 22, 10f, false, Theme.Text);
+        cpuSource = AddLabel(graphCard, "", 62, 66, 340, 16, 8f, false, Theme.Muted);
         cpuLive = AddLabel(graphCard, "● Live", 572, 16, 64, 22, 7.5f, true, Theme.Accent);
         cpuLive.TextAlign = ContentAlignment.MiddleCenter;
         cpuLive.BackColor = Color.FromArgb(17, 57, 56);
@@ -289,6 +302,7 @@ internal sealed class PopupForm : Form
         var editor = MakeCard(page, 292, 82, 144, 232);
         ruleEnabled.Text = "Rule active";
         Check(editor, ruleEnabled, 12, 12);
+        ruleEnabled.BackColor = Color.Transparent;
         editor.Controls.Add(AddLabel(editor, "ON delay (s)", 12, 46, 120, 18, 8f, false, Theme.Muted));
         Numeric(editor, onDelay, 12, 68, 120, 3600);
         editor.Controls.Add(AddLabel(editor, "OFF delay (s)", 12, 108, 120, 18, 8f, false, Theme.Muted));
@@ -755,6 +769,20 @@ internal sealed class PopupForm : Form
         coolingInfo.Location = new Point(Math.Min(540, 68 + planWidth + 8), 41);
     }
 
+    private void UpdatePinButton()
+    {
+        Image? previous = pinButton.Image;
+        pinButton.Image = Glyph.Get("pin",
+            settings.PinPopup ? Theme.Accent : Theme.Muted, 18);
+        pinButton.BackColor = settings.PinPopup
+            ? Color.FromArgb(17, 57, 56)
+            : Theme.Background;
+        pinButton.AccessibleName = settings.PinPopup
+            ? "Unpin popup"
+            : "Pin popup above other windows";
+        previous?.Dispose();
+    }
+
     private void UpdateDashboard(SensorSnapshot s)
     {
         SuspendLayout();
@@ -762,6 +790,11 @@ internal sealed class PopupForm : Form
         {
             if (cpuName.Text != s.CpuName)
                 cpuName.Text = s.CpuName;
+            string sourceText = s.CpuTemp is null
+                ? "Source unavailable"
+                : $"Source: {s.CpuTemperatureSource}";
+            if (cpuSource.Text != sourceText)
+                cpuSource.Text = sourceText;
 
             // CpuTemp already went through the full selection chain
             // (die sensor, RyzenAdj, ACPI); do not substitute an arbitrary
@@ -999,6 +1032,7 @@ internal sealed class PopupForm : Form
             startMinimized.Checked = settings.StartMinimized;
             closeToTray.Checked = settings.CloseToTray;
             pinPopup.Checked = settings.PinPopup;
+            UpdatePinButton();
             alertEnabled.Checked = settings.HighTempAlertEnabled;
             ApplyThresholdControl();
             autopilotEnabled.Checked = settings.AutopilotEnabled;
