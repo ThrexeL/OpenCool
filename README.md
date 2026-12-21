@@ -112,4 +112,4 @@ OpenCool's RyzenAdj temperature reader conflicts with Easy Anti-Cheat: a protect
 
 ## Licenses
 
-OpenCool: MIT. LibreHardwareMonitorLib: MPL-2.0. Independent implementation from observed behaviour; no Camomile code or assets included.
+OpenCool: MIT. LibreHardwareMonitorLib: MPL-2.0. RyzenAdj: LGPL-3.0. WinRing0: GPL-3.0; its copyright/source notice and full license are in `src/OpenCool/licenses/WinRing0-NOTICE.txt` and `WinRing0-GPL-3.0.txt`. Independent implementation from observed behaviour; no Camomile code or assets included.

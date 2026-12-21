@@ -23,6 +23,8 @@
     <EmbeddedResource Include="..\OpenCool\RyzenAdj\WinRing0x64.dll" LogicalName="WinRing0x64.dll" />
     <EmbeddedResource Include="..\OpenCool\RyzenAdj\WinRing0x64.sys" LogicalName="WinRing0x64.sys" />
     <EmbeddedResource Include="..\OpenCool\licenses\RyzenAdj-LGPL-3.0.txt" LogicalName="RyzenAdj-LGPL-3.0.txt" />
+    <EmbeddedResource Include="..\OpenCool\licenses\WinRing0-NOTICE.txt" LogicalName="WinRing0-NOTICE.txt" />
+    <EmbeddedResource Include="..\OpenCool\licenses\WinRing0-GPL-3.0.txt" LogicalName="WinRing0-GPL-3.0.txt" />
     <EmbeddedResource Include="..\OpenCool\licenses\LibreHardwareMonitor-MPL-2.0.txt" LogicalName="LibreHardwareMonitor-MPL-2.0.txt" />
   </ItemGroup>
 

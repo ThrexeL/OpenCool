@@ -61,6 +61,8 @@ internal static class Installer
         ("WinRing0x64.dll", @"RyzenAdj\WinRing0x64.dll"),
         ("WinRing0x64.sys", @"RyzenAdj\WinRing0x64.sys"),
         ("RyzenAdj-LGPL-3.0.txt", "RyzenAdj-LGPL-3.0.txt"),
+        ("WinRing0-NOTICE.txt", "WinRing0-NOTICE.txt"),
+        ("WinRing0-GPL-3.0.txt", "WinRing0-GPL-3.0.txt"),
         ("LibreHardwareMonitor-MPL-2.0.txt", "LibreHardwareMonitor-MPL-2.0.txt"),
     };
 

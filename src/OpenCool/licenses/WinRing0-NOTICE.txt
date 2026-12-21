@@ -1,0 +1,14 @@
+WinRing0
+========
+
+The bundled WinRing0x64.dll and WinRing0x64.sys files are from the WinRing0
+hardware access library for Windows.
+
+Copyright (c) 2007-2009 hiyohiyo
+Copyright (c) 2019-2024 GermanAizek
+
+Upstream source and contributor notices:
+https://github.com/GermanAizek/WinRing0
+
+License: GNU General Public License, version 3.0.
+The complete license text is included in WinRing0-GPL-3.0.txt.
